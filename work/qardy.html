@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qardy Customer Portal, case study by Adel Haitham</title>
+<meta name="description" content="Qardy: a business financing app for iOS and Android, and its web portal. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Qardy Customer Portal, case study by Adel Haitham">
+<meta property="og:description" content="Qardy: a business financing app for iOS and Android, and its web portal. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelh-design.github.io/work/qardy.html">
+<meta property="og:url" content="https://adelh-design.github.io/work/qardy.html">
+<meta property="og:image" content="https://adelh-design.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+.q-trio{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,32px)}
+.q-trio .phone{max-width:250px}
+.q-trio .phone:nth-child(2){transform:translateY(-24px)}
+.q-hund{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px);background:var(--stage);border-radius:var(--r);padding:clamp(22px,4vw,48px)}
+.q-hund figure{margin:0}
+.q-hund figcaption{display:flex;align-items:baseline;gap:12px;font-size:17px;color:var(--ink2);margin-bottom:20px}
+.q-hund b{font-family:var(--serif,"Crimson Text",Georgia,serif);font-weight:600;font-size:clamp(50px,6vw,76px);line-height:1;color:var(--ink)}
+.q-hund figure+figure b{color:var(--blue)}
+.q-hund svg{display:block;width:100%;height:auto}
+.q-hund circle{fill:#D9CCB6}.q-hund .on{fill:var(--ink)}.q-hund figure+figure .on{fill:var(--blue)}
+.q-res{list-style:none;margin:clamp(44px,5vw,60px) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,4vw,48px) clamp(24px,5vw,72px)}
+.q-res h3,.q-time h3{font-size:20px;font-weight:600;line-height:1.3}
+.q-res li>p{margin-top:6px;font-size:16px;line-height:1.5;color:var(--ink2)}
+.q-res dl{margin:16px 0 0;display:grid;gap:8px}
+.q-res dl div{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;font-size:15px;color:var(--ink2)}
+.q-res dd{margin:0;display:flex;align-items:center;gap:10px;font-weight:560;color:var(--ink);white-space:nowrap}
+.q-res dd::before{content:"";height:28px;border-radius:5px;background:#DCCFB9;width:calc((100% - 84px)*var(--v))}
+.q-res div+div dd::before{background:var(--blue)}
+.q-big{display:block;font-family:var(--serif,"Crimson Text",Georgia,serif);font-weight:600;font-size:clamp(50px,5.4vw,68px);line-height:1;color:var(--blue);margin-bottom:10px}
+.q-time{margin-top:clamp(44px,5vw,60px)}
+.q-tb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;margin-top:18px}
+.q-tb span{background:var(--blue);color:#fff;border-radius:8px;padding:16px 18px;font-size:16px;line-height:1.4}
+.q-tb span+span{background:#5C5CFF}.q-tb b{display:block;font-weight:600;font-size:20px}
+.q-time p{margin-top:14px;font-size:16px;line-height:1.55;color:var(--ink2);max-width:42em}
+@media(max-width:700px){.q-hund,.q-res{grid-template-columns:minmax(0,1fr)}.q-tb span{padding:13px 14px;font-size:15px}}
+.q-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.q-sum h2{font-size:16px;font-weight:600}
+.q-sum p{margin-top:6px;font-size:16px;color:var(--ink2);line-height:1.55}
+@media(max-width:760px){.q-sum{grid-template-columns:minmax(0,1fr)}.q-trio .phone:nth-child(3){display:none}.q-trio .phone:nth-child(2){transform:none}}
+/* both flows at one scale */
+.q-flows{margin-top:28px;background:var(--stage);border-radius:var(--r);padding:clamp(18px,3vw,36px)}
+.q-flow+.q-flow{margin-top:clamp(36px,4vw,52px);padding-top:clamp(28px,3vw,36px);border-top:1px solid var(--line2)}
+.q-flow h3{font-size:19px;font-weight:600}
+.q-flow>p{font-size:15px;color:var(--ink2);margin-top:4px;max-width:44em}
+.q-flow ol{list-style:none;margin:20px 0 0;padding:4px;display:grid;grid-template-columns:repeat(7,minmax(0,104px));justify-content:space-between;gap:12px;align-items:start}
+.q-flow li span{display:block;font-size:13px;line-height:1.3;color:var(--ink2);min-height:2.6em;margin-bottom:8px;display:flex;align-items:flex-end}
+.q-flow li img{width:100%;height:auto;border-radius:9px;box-shadow:0 0 0 1px var(--line2)}
+.q-flow li.up span{color:#9A5B00;font-weight:560}.q-flow li.up img{box-shadow:0 0 0 2px #D9982F}
+.q-flow li.fit span{color:var(--blue);font-weight:560}.q-flow li.fit img{box-shadow:0 0 0 3px var(--blue)}
+@media(max-width:760px){.q-flow ol{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:124px;overflow-x:auto;margin:6px -18px 0;padding-inline:18px;scroll-padding-inline:18px;scroll-snap-type:x proximity;scrollbar-width:none}.q-flow li{scroll-snap-align:start}}
+.q-tab{margin-top:20px;width:100%;border-collapse:collapse;font-size:16px}
+.q-tab th,.q-tab td{text-align:left;padding:14px 16px 14px 0;border-bottom:1px solid var(--line2);font-weight:400;vertical-align:top}
+.q-tab thead th{font-size:14px;color:var(--mute)}
+.q-tab tbody th{color:var(--ink2)}
+.q-tab td{font-weight:560;font-variant-numeric:tabular-nums;width:25%}
+.q-tab td:last-child{color:var(--blue)}
+/* journey stepper */
+.q-walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.q-walk .hold{display:grid;place-items:center}.q-walk .phone{max-width:280px}
+.q-side{display:grid;gap:16px}
+.q-side ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.q-side ol button{width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:8px;font-size:15px;color:var(--ink2);display:flex;gap:10px}
+.q-side ol button span{width:16px;color:var(--mute);font-variant-numeric:tabular-nums}
+.q-side ol button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+.q-side ol button[aria-pressed=true] span{color:var(--pin)}
+.q-side [data-note]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:16px;color:var(--ink2);min-height:8.6em}
+.q-side [data-note] b{display:block;color:var(--ink);font-weight:560;margin-bottom:4px}
+@media(max-width:760px){.q-walk{grid-template-columns:minmax(0,1fr)}}
+/* live matching */
+.q-demo{margin-top:28px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.q-in{padding:clamp(18px,2.6vw,30px);border-right:1px solid var(--line);display:grid;gap:24px;align-content:start}
+.q-in fieldset{border:0;margin:0;padding:0}
+.q-in legend,.q-in label{font-size:15px;font-weight:560;padding:0;display:block;margin-bottom:10px}
+.q-ch{display:flex;flex-wrap:wrap;gap:8px}
+.q-ch button{border:1px solid var(--line2);background:none;border-radius:999px;min-height:36px;padding:0 13px;font-size:14px;color:var(--ink)}
+.q-ch button:hover{border-color:var(--ink)}
+.q-ch button[aria-pressed=true]{background:#0D436A;border-color:#0D436A;color:#fff}
+.q-in label output{float:right;font-variant-numeric:tabular-nums}
+.q-in input[type=range]{width:100%;accent-color:#0D436A;height:28px;margin:0}
+.q-in button:focus-visible,.q-in input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.q-out{padding:clamp(18px,2.6vw,30px);background:#F2F6F9}
+.q-top{background:#fff;border-radius:14px;padding:18px;box-shadow:0 0 0 1.5px #0D436A}
+.q-tag{display:inline-block;font-size:13px;font-weight:500;padding:3px 9px;border-radius:6px;white-space:nowrap;flex:none}
+.q-tag.best{background:#E4F2E4;color:#1B6E1B}.q-tag.may{background:#E3EBF1;color:#0D436A}.q-tag.review{background:#FBF0DA;color:#7F5107}
+.q-top h3{font-size:19px;font-weight:600;margin-top:10px;color:#10202E}
+.q-top .r{font-size:14px;color:#566676;margin-top:2px}
+.q-top ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;font-size:15px;color:#22323F}
+.q-top li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;line-height:1.4}
+.q-top li::before{content:"";width:16px;height:16px;margin-top:3px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 5' fill='none' stroke='%231B7E1B' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.q-top li.no::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 4v5M8 11.6v.1' fill='none' stroke='%239A5B00' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.q-rest{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.q-rest li{background:#fff;border-radius:10px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.q-rest b{display:block;font-size:15px;font-weight:560;color:#10202E}
+.q-rest small{display:block;font-size:13.5px;color:#566676;line-height:1.4;margin-top:1px}
+.q-foot{font-size:13.5px;color:#566676;margin-top:14px}
+@media(max-width:860px){.q-demo{grid-template-columns:minmax(0,1fr)}.q-in{border-right:0;border-bottom:1px solid var(--line)}}
+/* phone beside text */
+.q-pp{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.q-pp .phone{max-width:280px}
+.q-pp h3{font-size:21px;font-weight:600}
+.q-pp p{color:var(--ink2);margin-top:8px;font-size:16.5px;max-width:32em}
+@media(max-width:760px){.q-pp{grid-template-columns:minmax(0,1fr)}}
+.q-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:28px}
+.q-two figure{margin:0}
+.q-two .stage{padding-block:clamp(24px,3vw,40px) 0;overflow:hidden;height:clamp(420px,44vw,560px)}
+.q-two .phone{max-width:270px}
+.q-two figcaption{margin-top:16px;font-size:16px;color:var(--ink2)}
+.q-two figcaption b{display:block;color:var(--ink);font-size:18px;font-weight:600;margin-bottom:4px}
+@media(max-width:700px){.q-two{grid-template-columns:minmax(0,1fr)}.q-two .stage{height:480px}}
+.q-lang{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,20px);margin-top:28px;max-width:720px}
+.q-lang img{width:100%;height:auto;border-radius:18px}
+/* app and web, same moment */
+.q-duo{position:relative;padding-right:9%;padding-bottom:5%}
+.q-duo .browser img{width:100%;height:auto;display:block}
+.q-duo .phone{position:absolute;right:0;bottom:0;width:21%;max-width:none;margin:0;border-radius:clamp(14px,2.2vw,28px);padding:clamp(3px,.5vw,6px)}
+.q-duo .phone img{border-radius:clamp(11px,1.8vw,23px);display:block;height:auto}
+.q-duo+p{margin-top:22px;font-size:16.5px;color:var(--ink2);max-width:42em}
+.q-duo+p b{color:var(--ink);font-weight:560}
+@media(max-width:600px){.q-duo{padding-right:4%;padding-bottom:14%}.q-duo .phone{width:29%}}
+.q-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.q-notes h3{font-size:17px;font-weight:600}
+.q-notes p{font-size:16px;color:var(--ink2);margin-top:4px}
+@media(max-width:760px){.q-notes{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#order">The wrong order</a></li>
+      <li><a href="#journey">The new journey</a></li>
+      <li><a href="#match">Try the matching</a></li>
+      <li><a href="#after">After you apply</a></li>
+      <li><a href="#company">The whole company</a></li>
+      <li><a href="#arabic">Arabic and English</a></li>
+      <li><a href="#web">The web portal</a></li>
+      <li><a href="#impact">Impact</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>Qardy Customer Portal</h1>
+      <p class="sub">A business financing app that shows you what fits before it asks for your paperwork.</p>
+      <p class="intro tell">Qardy is an Egyptian fintech that finances small and medium businesses. I designed the side its customers use: the mobile app, from first sign-up to the last installment, and then the web portal that carries the same account to a desk.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Brand and product design lead</dd></div>
+        <div><dt>Status</dt><dd>Released in 2026, on the App Store and Google Play</dd></div>
+        <div><dt>Platforms</dt><dd>iOS, Android, web portal</dd></div>
+        <div><dt>Languages</dt><dd>Arabic and English</dd></div>
+        <div><dt>Iterations</dt><dd>Three versions, then the final</dd></div>
+      </dl>
+      <div class="stage"><div class="q-trio">
+        <div class="phone"><img class="zoomable" src="../assets/img/qardy/app/home-new.webp" width="780" height="1688" alt="Home for a new account"></div>
+        <div class="phone"><img class="zoomable" src="../assets/img/qardy/app/matches.webp" width="780" height="1688" alt="Products that best fit your business, with reasons"></div>
+        <div class="phone"><img class="zoomable" src="../assets/img/qardy/app/home-active.webp" width="780" height="1688" alt="Home with an active loan"></div>
+      </div></div>
+      <div class="q-sum">
+        <div><h2>The problem</h2><p>Owners had to pick a loan, fill in every form and gather their documents before they knew whether the loan suited them. Only 6 in 100 finished.</p></div>
+        <div><h2>The decision</h2><p>Turn the order around. Ask about the business, show what fits and why, and only then ask for paperwork.</p></div>
+        <div><h2>The result</h2><p>Five times as many people finish an application, 30 in 100. What used to take days now takes about six minutes.</p></div>
+      </div>
+    </header>
+
+    <section class="blk" id="order">
+      <h2>The app was asking in the wrong order</h2>
+      <p class="lead tell">Here are the old SME application and the new one, drawn at the same scale. They ask for nearly the same amount. What changed is the order, and what you get back along the way.</p>
+      <div class="q-flows">
+        <div class="q-flow">
+          <h3>Before</h3>
+          <p>You chose the loan first, and judged the fit yourself from a description.</p>
+          <ol data-hs><li><span>Pick a loan</span><img src="../assets/img/qardy/app/s-old-home.webp" width="300" height="922" alt="" loading="lazy"></li><li><span>Loan details</span><img src="../assets/img/qardy/app/s-old-finance.webp" width="300" height="649" alt="" loading="lazy"></li><li><span>Company details</span><img src="../assets/img/qardy/app/s-old-company.webp" width="300" height="1842" alt="" loading="lazy"></li><li><span>Owner details</span><img src="../assets/img/qardy/app/s-old-owner.webp" width="300" height="1252" alt="" loading="lazy"></li><li class="up"><span>Upload documents</span><img src="../assets/img/qardy/app/s-old-docs.webp" width="300" height="1622" alt="" loading="lazy"></li></ol>
+        </div>
+        <div class="q-flow">
+          <h3>Now</h3>
+          <p>You describe the business and the need. The app works out the rest.</p>
+          <ol data-hs><li><span>Your business</span><img src="../assets/img/qardy/app/s-business.webp" width="300" height="956" alt="" loading="lazy"></li><li><span>Business size</span><img src="../assets/img/qardy/app/s-size.webp" width="300" height="1162" alt="" loading="lazy"></li><li><span>Location</span><img src="../assets/img/qardy/app/s-location.webp" width="300" height="798" alt="" loading="lazy"></li><li><span>What it’s for</span><img src="../assets/img/qardy/app/s-purpose.webp" width="300" height="824" alt="" loading="lazy"></li><li><span>How much</span><img src="../assets/img/qardy/app/s-amount.webp" width="300" height="650" alt="" loading="lazy"></li><li class="fit"><span>See what fits</span><img src="../assets/img/qardy/app/s-matches.webp" width="300" height="1155" alt="" loading="lazy"></li><li class="up"><span>Upload documents</span><img src="../assets/img/qardy/app/s-docs.webp" width="300" height="815" alt="" loading="lazy"></li></ol>
+        </div>
+      </div>
+      <table class="q-tab">
+        <thead><tr><th scope="col">Counted from the screens above</th><th scope="col">Before</th><th scope="col">Now</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Fields to fill in</th><td>35</td><td>29</td></tr>
+          <tr><th scope="row">Upload slots on the documents step</th><td>14, eight optional</td><td>6</td></tr>
+          <tr><th scope="row">When you see which products fit</th><td>You don’t</td><td>Before any upload</td></tr>
+        </tbody>
+      </table>
+      <p class="cap">Fields include optional and conditional ones. SME working capital application, old and new.</p>
+    </section>
+
+    <section class="blk" id="journey">
+      <h2>Answer a little, learn something</h2>
+      <p class="lead tell">A lender does need these answers, so cutting them wasn’t the way out. Instead, each group of questions gives something back before the next one starts.</p>
+      <div class="q-walk stage" data-steps>
+        <div class="hold"><div class="phone" data-step><img class="zoomable" src="../assets/img/qardy/app/intro.webp" width="780" height="1688" alt="App screen: The deal, upfront" style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/qardy/app/business.webp" width="780" height="1688" alt="App screen: Your business" loading=lazy style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/qardy/app/ready.webp" width="780" height="1688" alt="App screen: Profile ready" loading=lazy style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/qardy/app/purpose.webp" width="780" height="1688" alt="App screen: What it’s for" loading=lazy style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/qardy/app/matching.webp" width="780" height="1688" alt="App screen: Checking the fit" loading=lazy style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/qardy/app/matches.webp" width="780" height="1688" alt="App screen: Products that fit" loading=lazy style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/qardy/app/docs.webp" width="780" height="1688" alt="App screen: Documents, last" loading=lazy style="border-radius:31px"></div></div>
+        <div class="q-side">
+          <div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div>
+          <ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>The deal, upfront</button></li><li><button type="button" data-go="1"><span>2</span>Your business</button></li><li><button type="button" data-go="2"><span>3</span>Profile ready</button></li><li><button type="button" data-go="3"><span>4</span>What it’s for</button></li><li><button type="button" data-go="4"><span>5</span>Checking the fit</button></li><li><button type="button" data-go="5"><span>6</span>Products that fit</button></li><li><button type="button" data-go="6"><span>7</span>Documents, last</button></li></ol>
+          <div data-note><b>Say what it takes before asking for anything</b>Four steps, how long the first one takes, and the fact that no documents are needed yet. You can skip it and look around.</div><div data-note hidden><b>Leave no one at a dead end</b>“Is the business formally registered?” accepts No and In progress, and says you can still continue. Save and exit sits on every business step.</div><div data-note hidden><b>A checkpoint that belongs to the owner</b>The profile is saved and editable. It feeds the matching now, and the next application later.</div><div data-note hidden><b>Ask what the money is for, not which loan</b>Owners know they need to buy stock. They don’t always know that’s called working capital finance.</div><div data-note hidden><b>Show the four things being checked</b>The wait explains itself, and says plainly that this is a preliminary check, not a credit decision.</div><div data-note hidden><b>Give reasons with every match</b>Range, duration, and why it may fit your business. Everything else stays visible underneath.</div><div data-note hidden><b>Ask only for what this product needs</b>Six documents for the product you chose. Anything the app already has is marked as uploaded.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk" id="match">
+      <h2>Never a bare “no”</h2>
+      <p class="lead tell">Matching could easily have become a wall of rejections. So products are ranked, never hidden, and the weakest label is “Needs review”. Change the need below and watch the reasons change with it.</p>
+      <div class="q-demo" id="qdemo">
+        <div class="q-in">
+          <fieldset><legend>What is the money for?</legend><div class="q-ch" data-k="purpose"></div></fieldset>
+          <div><label for="q-amt">How much? <output id="q-amt-o" for="q-amt"></output></label><input type="range" id="q-amt" min="0" max="100" step="1"></div>
+          <fieldset><legend>For how long?</legend><div class="q-ch" data-k="tenor"></div></fieldset>
+        </div>
+        <div class="q-out" aria-live="polite"><div class="q-top"></div><ul class="q-rest"></ul><p class="q-foot">A preliminary check, not a credit decision.</p></div>
+      </div>
+      <p class="cap">This runs the same ranking rules as my web portal prototype, for a sample small manufacturer.</p>
+    </section>
+
+    <section class="blk" id="after">
+      <h2>After you apply, one question: what now?</h2>
+      <p class="lead tell">An owner opens the app for very different reasons in week one and month six. So the top of the screen always answers the question they have that day.</p>
+      <div class="tabs" data-tabs><div class="seg" role="tablist" aria-label="Account situation"><button type="button" role="tab" id="qs0" aria-controls="qsp0" aria-selected="true">Just joined</button><button type="button" role="tab" id="qs1" aria-controls="qsp1" aria-selected="false" tabindex="-1">Nearly there</button><button type="button" role="tab" id="qs2" aria-controls="qsp2" aria-selected="false" tabindex="-1">Sent back</button><button type="button" role="tab" id="qs3" aria-controls="qsp3" aria-selected="false" tabindex="-1">Repaying</button></div><div class="panelwrap stage"><div role="tabpanel" id="qsp0" aria-labelledby="qs0"><div class="q-pp"><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/home-new.webp" width="780" height="1688" alt="Home for a new account" loading=lazy></div><div><h3>Here’s how to start</h3><p>The card at the top is the whole journey in four lines, with one button. Products sit below for people who’d rather browse.</p></div></div></div><div role="tabpanel" id="qsp1" aria-labelledby="qs1" hidden><div class="q-pp"><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/home-started.webp" width="780" height="1688" alt="Home with three of four steps done" loading=lazy></div><div><h3>Here’s what’s left</h3><p>The same card, three steps ticked. Matches now appear on home, so the answers you gave keep paying you back.</p></div></div></div><div role="tabpanel" id="qsp2" aria-labelledby="qs2" hidden><div class="q-pp"><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/action.webp" width="780" height="1688" alt="Application details with rejected documents" loading=lazy></div><div><h3>Here’s what to fix</h3><p>Each rejected document gets its own reason and its own upload button, and new requests are kept apart from rejections.</p></div></div></div><div role="tabpanel" id="qsp3" aria-labelledby="qs3" hidden><div class="q-pp"><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/home-active.webp" width="780" height="1688" alt="Home with an active loan" loading=lazy></div><div><h3>Here’s what you owe</h3><p>The balance, the next installment and the days left, with Pay now beside it. Applying moves down the page because it’s no longer the main job.</p></div></div></div></div></div>
+    </section>
+
+    <section class="blk" id="company">
+      <h2>A company is more than one phone</h2>
+      <p class="lead tell">The owner signs, a finance manager prepares, an outside accountant only needs to look. The app had to know the difference, and stop asking for the same papers twice.</p>
+      <div class="q-two">
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/member.webp" width="780" height="1688" alt="A team member with the Preparer role and her permissions" loading=lazy></div></div><figcaption><b>Permissions in plain sentences</b>Sara can fill in applications and upload documents. She can’t sign an offer. Only verified signatories can.</figcaption></figure>
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/vault.webp" width="780" height="1688" alt="Documents vault with an expiry warning" loading=lazy></div></div><figcaption><b>Documents that outlive one application</b>Papers are kept once and reused. A commercial register about to expire gets flagged early, before it can stall an application.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="blk" id="arabic">
+      <h2>Arabic that sounds Egyptian</h2>
+      <p class="lead tell">The layout, progress bar and arrows all run right to left, and the words follow how people in Egypt talk rather than formal Arabic. These are the App Store previews.</p>
+      <div class="q-lang"><img class="zoomable" src="../assets/img/qardy/app/store-en.webp" width="645" height="1398" alt="App Store preview in English: Know what fits before you apply" loading="lazy"><img class="zoomable" src="../assets/img/qardy/app/store-ar.webp" width="645" height="1398" alt="App Store preview in Arabic, laid out right to left" loading="lazy"></div>
+    </section>
+
+    <section class="blk" id="web">
+      <h2>Then, the same account at a desk</h2>
+      <p class="lead tell">Bank statements and audited financials tend to live on a computer, and so does the work of preparing them. The web portal picks up the same account. I didn’t stretch the phone screens; I used the extra room for whatever the phone had to hide.</p>
+      <div class="tabs" data-tabs><div class="seg" role="tablist" aria-label="Moment to compare"><button type="button" role="tab" id="qw0" aria-controls="qwp0" aria-selected="true">Repaying</button><button type="button" role="tab" id="qw1" aria-controls="qwp1" aria-selected="false" tabindex="-1">Matches</button><button type="button" role="tab" id="qw2" aria-controls="qwp2" aria-selected="false" tabindex="-1">Documents</button><button type="button" role="tab" id="qw3" aria-controls="qwp3" aria-selected="false" tabindex="-1">Sent back</button></div><div class="panelwrap"><div role="tabpanel" id="qwp0" aria-labelledby="qw0"><div class="q-duo"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class="zoomable" src="../assets/img/qardy/app/web-home-active.webp" width="2000" height="1250" alt="Web portal: home with an active loan" loading="lazy"></div><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/home-active.webp" width="780" height="1688" alt="The same moment in the app: home with an active loan" loading=lazy></div></div><p><b>Same first answer, more of the schedule.</b> The balance leads on both. The desktop has room for the next three installments and an expiring-document warning, so they’re there without a tap.</p></div><div role="tabpanel" id="qwp1" aria-labelledby="qw1" hidden><div class="q-duo"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class="zoomable" src="../assets/img/qardy/app/web-results.webp" width="2000" height="1250" alt="Web portal: products that fit" loading="lazy"></div><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/matches.webp" width="780" height="1688" alt="The same moment in the app: products that fit" loading=lazy></div></div><p><b>Side by side, because that’s how people compare.</b> The phone stacks the two best matches. The portal puts them next to each other and keeps the full application in a rail on the left.</p></div><div role="tabpanel" id="qwp2" aria-labelledby="qw2" hidden><div class="q-duo"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class="zoomable" src="../assets/img/qardy/app/web-documents.webp" width="2000" height="1250" alt="Web portal: required documents" loading="lazy"></div><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/docs.webp" width="780" height="1688" alt="The same moment in the app: required documents" loading=lazy></div></div><p><b>The files are already on this machine.</b> A running summary of your answers stays open beside the list, and the tax card is already in place, reused from the company’s document vault.</p></div><div role="tabpanel" id="qwp3" aria-labelledby="qw3" hidden><div class="q-duo"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class="zoomable" src="../assets/img/qardy/app/web-action.webp" width="2000" height="1250" alt="Web portal: rejected documents" loading="lazy"></div><div class="phone"><img class="zoomable" src="../assets/img/qardy/app/action.webp" width="780" height="1688" alt="The same moment in the app: rejected documents" loading=lazy></div></div><p><b>The reason and the status together.</b> On the phone you scroll from one to the other. Here, whoever is fixing the file can see where the application stands while they do it.</p></div></div></div>
+      <div class="q-notes">
+        <div><h3>It starts on the phone</h3><p>Accounts are opened in the app, where the camera can check an ID and a face. The portal uses the same sign-in.</p></div>
+        <div><h3>Designed in code</h3><p>I delivered the portal as a working HTML, CSS and JavaScript prototype, with the real flows and matching rules in it.</p></div>
+        <div><h3>Six account states built in</h3><p>From a brand new user to an active loan with a second application open, so every version of home can be opened and tried.</p></div>
+      </div>
+    </section>
+
+    <section class="blk" id="impact">
+      <h2>Five times as many people finish</h2>
+      <p class="lead">Two months after release, out of every 100 people who start an application, including those just looking around.</p>
+      <div class="q-hund">
+        <figure><figcaption><b>6</b> finished before</figcaption><svg viewBox="0 0 400 100" aria-hidden="true"><circle cx="10" cy="10" r="7" class="on"/><circle cx="10" cy="30" r="7" class="on"/><circle cx="10" cy="50" r="7" class="on"/><circle cx="10" cy="70" r="7" class="on"/><circle cx="10" cy="90" r="7" class="on"/><circle cx="30" cy="10" r="7" class="on"/><circle cx="30" cy="30" r="7"/><circle cx="30" cy="50" r="7"/><circle cx="30" cy="70" r="7"/><circle cx="30" cy="90" r="7"/><circle cx="50" cy="10" r="7"/><circle cx="50" cy="30" r="7"/><circle cx="50" cy="50" r="7"/><circle cx="50" cy="70" r="7"/><circle cx="50" cy="90" r="7"/><circle cx="70" cy="10" r="7"/><circle cx="70" cy="30" r="7"/><circle cx="70" cy="50" r="7"/><circle cx="70" cy="70" r="7"/><circle cx="70" cy="90" r="7"/><circle cx="90" cy="10" r="7"/><circle cx="90" cy="30" r="7"/><circle cx="90" cy="50" r="7"/><circle cx="90" cy="70" r="7"/><circle cx="90" cy="90" r="7"/><circle cx="110" cy="10" r="7"/><circle cx="110" cy="30" r="7"/><circle cx="110" cy="50" r="7"/><circle cx="110" cy="70" r="7"/><circle cx="110" cy="90" r="7"/><circle cx="130" cy="10" r="7"/><circle cx="130" cy="30" r="7"/><circle cx="130" cy="50" r="7"/><circle cx="130" cy="70" r="7"/><circle cx="130" cy="90" r="7"/><circle cx="150" cy="10" r="7"/><circle cx="150" cy="30" r="7"/><circle cx="150" cy="50" r="7"/><circle cx="150" cy="70" r="7"/><circle cx="150" cy="90" r="7"/><circle cx="170" cy="10" r="7"/><circle cx="170" cy="30" r="7"/><circle cx="170" cy="50" r="7"/><circle cx="170" cy="70" r="7"/><circle cx="170" cy="90" r="7"/><circle cx="190" cy="10" r="7"/><circle cx="190" cy="30" r="7"/><circle cx="190" cy="50" r="7"/><circle cx="190" cy="70" r="7"/><circle cx="190" cy="90" r="7"/><circle cx="210" cy="10" r="7"/><circle cx="210" cy="30" r="7"/><circle cx="210" cy="50" r="7"/><circle cx="210" cy="70" r="7"/><circle cx="210" cy="90" r="7"/><circle cx="230" cy="10" r="7"/><circle cx="230" cy="30" r="7"/><circle cx="230" cy="50" r="7"/><circle cx="230" cy="70" r="7"/><circle cx="230" cy="90" r="7"/><circle cx="250" cy="10" r="7"/><circle cx="250" cy="30" r="7"/><circle cx="250" cy="50" r="7"/><circle cx="250" cy="70" r="7"/><circle cx="250" cy="90" r="7"/><circle cx="270" cy="10" r="7"/><circle cx="270" cy="30" r="7"/><circle cx="270" cy="50" r="7"/><circle cx="270" cy="70" r="7"/><circle cx="270" cy="90" r="7"/><circle cx="290" cy="10" r="7"/><circle cx="290" cy="30" r="7"/><circle cx="290" cy="50" r="7"/><circle cx="290" cy="70" r="7"/><circle cx="290" cy="90" r="7"/><circle cx="310" cy="10" r="7"/><circle cx="310" cy="30" r="7"/><circle cx="310" cy="50" r="7"/><circle cx="310" cy="70" r="7"/><circle cx="310" cy="90" r="7"/><circle cx="330" cy="10" r="7"/><circle cx="330" cy="30" r="7"/><circle cx="330" cy="50" r="7"/><circle cx="330" cy="70" r="7"/><circle cx="330" cy="90" r="7"/><circle cx="350" cy="10" r="7"/><circle cx="350" cy="30" r="7"/><circle cx="350" cy="50" r="7"/><circle cx="350" cy="70" r="7"/><circle cx="350" cy="90" r="7"/><circle cx="370" cy="10" r="7"/><circle cx="370" cy="30" r="7"/><circle cx="370" cy="50" r="7"/><circle cx="370" cy="70" r="7"/><circle cx="370" cy="90" r="7"/><circle cx="390" cy="10" r="7"/><circle cx="390" cy="30" r="7"/><circle cx="390" cy="50" r="7"/><circle cx="390" cy="70" r="7"/><circle cx="390" cy="90" r="7"/></svg></figure>
+        <figure><figcaption><b>30</b> finish now</figcaption><svg viewBox="0 0 400 100" aria-hidden="true"><circle cx="10" cy="10" r="7" class="on"/><circle cx="10" cy="30" r="7" class="on"/><circle cx="10" cy="50" r="7" class="on"/><circle cx="10" cy="70" r="7" class="on"/><circle cx="10" cy="90" r="7" class="on"/><circle cx="30" cy="10" r="7" class="on"/><circle cx="30" cy="30" r="7" class="on"/><circle cx="30" cy="50" r="7" class="on"/><circle cx="30" cy="70" r="7" class="on"/><circle cx="30" cy="90" r="7" class="on"/><circle cx="50" cy="10" r="7" class="on"/><circle cx="50" cy="30" r="7" class="on"/><circle cx="50" cy="50" r="7" class="on"/><circle cx="50" cy="70" r="7" class="on"/><circle cx="50" cy="90" r="7" class="on"/><circle cx="70" cy="10" r="7" class="on"/><circle cx="70" cy="30" r="7" class="on"/><circle cx="70" cy="50" r="7" class="on"/><circle cx="70" cy="70" r="7" class="on"/><circle cx="70" cy="90" r="7" class="on"/><circle cx="90" cy="10" r="7" class="on"/><circle cx="90" cy="30" r="7" class="on"/><circle cx="90" cy="50" r="7" class="on"/><circle cx="90" cy="70" r="7" class="on"/><circle cx="90" cy="90" r="7" class="on"/><circle cx="110" cy="10" r="7" class="on"/><circle cx="110" cy="30" r="7" class="on"/><circle cx="110" cy="50" r="7" class="on"/><circle cx="110" cy="70" r="7" class="on"/><circle cx="110" cy="90" r="7" class="on"/><circle cx="130" cy="10" r="7"/><circle cx="130" cy="30" r="7"/><circle cx="130" cy="50" r="7"/><circle cx="130" cy="70" r="7"/><circle cx="130" cy="90" r="7"/><circle cx="150" cy="10" r="7"/><circle cx="150" cy="30" r="7"/><circle cx="150" cy="50" r="7"/><circle cx="150" cy="70" r="7"/><circle cx="150" cy="90" r="7"/><circle cx="170" cy="10" r="7"/><circle cx="170" cy="30" r="7"/><circle cx="170" cy="50" r="7"/><circle cx="170" cy="70" r="7"/><circle cx="170" cy="90" r="7"/><circle cx="190" cy="10" r="7"/><circle cx="190" cy="30" r="7"/><circle cx="190" cy="50" r="7"/><circle cx="190" cy="70" r="7"/><circle cx="190" cy="90" r="7"/><circle cx="210" cy="10" r="7"/><circle cx="210" cy="30" r="7"/><circle cx="210" cy="50" r="7"/><circle cx="210" cy="70" r="7"/><circle cx="210" cy="90" r="7"/><circle cx="230" cy="10" r="7"/><circle cx="230" cy="30" r="7"/><circle cx="230" cy="50" r="7"/><circle cx="230" cy="70" r="7"/><circle cx="230" cy="90" r="7"/><circle cx="250" cy="10" r="7"/><circle cx="250" cy="30" r="7"/><circle cx="250" cy="50" r="7"/><circle cx="250" cy="70" r="7"/><circle cx="250" cy="90" r="7"/><circle cx="270" cy="10" r="7"/><circle cx="270" cy="30" r="7"/><circle cx="270" cy="50" r="7"/><circle cx="270" cy="70" r="7"/><circle cx="270" cy="90" r="7"/><circle cx="290" cy="10" r="7"/><circle cx="290" cy="30" r="7"/><circle cx="290" cy="50" r="7"/><circle cx="290" cy="70" r="7"/><circle cx="290" cy="90" r="7"/><circle cx="310" cy="10" r="7"/><circle cx="310" cy="30" r="7"/><circle cx="310" cy="50" r="7"/><circle cx="310" cy="70" r="7"/><circle cx="310" cy="90" r="7"/><circle cx="330" cy="10" r="7"/><circle cx="330" cy="30" r="7"/><circle cx="330" cy="50" r="7"/><circle cx="330" cy="70" r="7"/><circle cx="330" cy="90" r="7"/><circle cx="350" cy="10" r="7"/><circle cx="350" cy="30" r="7"/><circle cx="350" cy="50" r="7"/><circle cx="350" cy="70" r="7"/><circle cx="350" cy="90" r="7"/><circle cx="370" cy="10" r="7"/><circle cx="370" cy="30" r="7"/><circle cx="370" cy="50" r="7"/><circle cx="370" cy="70" r="7"/><circle cx="370" cy="90" r="7"/><circle cx="390" cy="10" r="7"/><circle cx="390" cy="30" r="7"/><circle cx="390" cy="50" r="7"/><circle cx="390" cy="70" r="7"/><circle cx="390" cy="90" r="7"/></svg></figure>
+      </div>
+      <ul class="q-res">
+        <li><h3>Paperwork stopped scaring people off</h3><p>People who leave at the documents step.</p><dl><div><dt>Before</dt><dd style="--v:1">70%</dd></div><div><dt>Now</dt><dd style="--v:.1428">under 10%</dd></div></dl></li>
+        <li><h3>Applications arrive complete</h3><p>Nothing missing on the first submission.</p><dl><div><dt>Before</dt><dd style="--v:.4444">40%</dd></div><div><dt>Now</dt><dd style="--v:1">90%+</dd></div></dl></li>
+      </ul>
+      <div class="q-time">
+        <h3>From days to about six minutes</h3>
+        <div class="q-tb"><span><b>3 min</b>Your business and what you need</span><span><b>2–3 min</b>Uploading, with documents at hand</span></div>
+        <p>The old list of documents was the same for everyone. Now it depends on the company, and anything else can be asked for later, only if the case needs it.</p>
+      </div>
+      <ul class="q-res">
+        <li><b class="q-big">90%</b><h3>of sent-back applications now get fixed</h3><p>Before, many people never knew they had to upload something again, and carried on over WhatsApp instead.</p></li>
+        <li><b class="q-big">72%</b><h3>fewer support contacts and tickets</h3><p>Every rejection now says what’s wrong, and every step says what comes next.</p></li>
+      </ul>
+    </section>
+
+    <a class="next" href="aspire.html"><div><span>Next case study</span><b>Aspire</b></div><span>AI-first learning and talent</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+(()=>{
+const D=document.getElementById('qdemo');if(!D)return;
+const P=[
+['Working Capital Finance',3e5,6e6,3,12,'EGP 300K to 6M','3 to 12 months','working inventory supplier'],
+['Short-Term Business Loan',1e5,7e6,3,12,'EGP 100K to 7M','3 to 12 months','working inventory supplier other'],
+['Medium-Term Business Loan',3e5,7e6,12,60,'EGP 300K to 7M','1 to 5 years','expansion equipment other'],
+['Overdraft / Revolving Credit',3e5,7e6,12,12,'EGP 300K to 7M','12 months, renewed yearly','working supplier'],
+['Financial Leasing',5e5,2e7,24,84,'Based on asset value','2 to 7 years','equipment expansion'],
+['Equipment / Machinery Finance',2e5,1.5e7,12,60,'EGP 200K to 15M','12 to 60 months','equipment'],
+['Factoring / Receivables Finance',1e5,7e6,1,6,'Up to EGP 7M','1 to 6 months','receivables'],
+['Invoice Discounting',1e5,5e6,1,6,'Based on invoice value','1 to 6 months','receivables'],
+['Microenterprise Finance',3e3,4e5,3,36,'EGP 3K to 400K','3 to 36 months','working inventory supplier receivables equipment expansion other',1]];
+const U=[['working','Working capital'],['inventory','Inventory'],['supplier','Supplier payments'],['receivables','Unpaid invoices'],['equipment','Equipment'],['expansion','Expansion']];
+const UL={working:'working capital',inventory:'inventory and raw materials',supplier:'supplier payments',receivables:'receivables and invoices',equipment:'equipment and machinery',expansion:'expansion'};
+const T=[[3,'3 months'],[6,'6 months'],[12,'1 year'],[24,'2 years'],[48,'4 years']];
+const s={purpose:'inventory',tenor:6,amt:1.5e6};
+const A=v=>{const a=5e4*Math.pow(300,v/100),st=a<1e6?5e4:a<5e6?1e5:5e5;return Math.round(a/st)*st};
+const short=n=>n>=1e6?(+(n/1e6).toFixed(1))+'M':Math.round(n/1e3)+'K';
+const TG={best:'Best match',may:'May fit',review:'Needs review'};
+function fit(p){const[,a,b,c,d,rg,du,pu,mi]=p,ok={p:pu.split(' ').includes(s.purpose),a:s.amt>=a&&s.amt<=b,t:s.tenor>=c&&s.tenor<=d};
+  let n=(ok.p?2:0)+ok.a+ok.t;if(mi)n=Math.min(n,2);
+  const tl=T.find(x=>x[0]===s.tenor)[1],up=x=>x[0].toUpperCase()+x.slice(1);
+  return{p,n,l:n===4?'best':n===3?'may':'review',r:[
+   [ok.a,`EGP ${short(s.amt)} is ${ok.a?'within':'outside'} its typical range`],
+   [ok.t,ok.t?`${up(tl)} fits its usual duration`:`It usually runs ${du}`],
+   [ok.p,ok.p?`Designed for ${UL[s.purpose]}`:`Not usually used for ${UL[s.purpose]}`]],
+   note:!ok.a?'The amount may need a review by our team':!ok.t?`Usually runs ${du}`:!ok.p?'Usually used for other needs':mi?'Made for micro businesses':`${rg}, ${du}`}}
+const top=D.querySelector('.q-top'),rest=D.querySelector('.q-rest'),amt=D.querySelector('#q-amt'),ao=D.querySelector('#q-amt-o');
+const tag=l=>`<span class="q-tag ${l}">${TG[l]}</span>`;
+function render(){
+  D.querySelectorAll('.q-ch').forEach(c=>c.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(s[c.dataset.k])===b.dataset.v)));
+  ao.textContent='EGP '+s.amt.toLocaleString('en-US');amt.setAttribute('aria-valuetext',ao.textContent);
+  const r=P.map(fit).sort((x,y)=>y.n-x.n),f=r[0];
+  top.innerHTML=`${tag(f.l)}<h3>${f.p[0]}</h3><p class="r">${f.p[5]}, ${f.p[6]}</p><ul>${f.r.map(x=>`<li class="${x[0]?'':'no'}">${x[1]}</li>`).join('')}</ul>`;
+  rest.innerHTML=r.slice(1,4).map(x=>`<li><div><b>${x.p[0]}</b><small>${x.note}</small></div>${tag(x.l)}</li>`).join('');
+}
+const mk=(k,a)=>{const c=D.querySelector(`[data-k=${k}]`);a.forEach(([v,t])=>{const b=document.createElement('button');b.type='button';b.dataset.v=v;b.textContent=t;b.onclick=()=>{s[k]=v;render()};c.append(b)})};
+mk('purpose',U);mk('tenor',T);
+amt.value=Math.round(Math.log(s.amt/5e4)/Math.log(300)*100);
+amt.addEventListener('input',()=>{s.amt=A(+amt.value);render()});
+render();
+})();
+</script>
+</body>
+</html>

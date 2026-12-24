@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discover Admin Portal, case study by Adel Haitham</title>
+<meta name="description" content="Discover Admin Portal: where a library configures search, AI agents, content and its own pages. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Discover Admin Portal, case study by Adel Haitham">
+<meta property="og:description" content="Discover Admin Portal: where a library configures search, AI agents, content and its own pages. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelh-design.github.io/work/discover-admin.html">
+<meta property="og:url" content="https://adelh-design.github.io/work/discover-admin.html">
+<meta property="og:image" content="https://adelh-design.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+
+.duo2{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;margin-top:20px;align-items:start}
+.duo2 figure{margin:0}
+@media(max-width:760px){.duo2{grid-template-columns:minmax(0,1fr)}}
+.hero-d{position:relative;padding-bottom:4%}
+.hero-d .browser{width:80%}
+.hero-d .drawer{position:absolute;right:0;top:9%;width:27%}
+
+
+.d-shot{aspect-ratio:1440/862;overflow:hidden;background:#FAFAFA}.d-shot img{display:block;width:100%;height:auto}.d-shot img[hidden]{display:none}
+.d-old{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(20px,3vw,36px);margin-top:28px;align-items:start}
+.d-old .annostack{margin-top:0}.nvo{border-radius:10px;overflow:hidden;box-shadow:var(--shadow);background:#fff}.nvo img{display:block;width:100%;height:auto}
+@media(max-width:1100px){.d-old{grid-template-columns:minmax(0,1fr)}.nvo{display:none}}
+.d-map{position:relative;display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);column-gap:clamp(56px,11vw,150px);margin-top:28px;background:var(--stage);border-radius:var(--r);padding:clamp(18px,2.6vw,32px)}
+.d-map svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.d-map svg path{fill:none;stroke:#C9BDA8;stroke-width:1.4;transition:stroke .15s,opacity .15s}.d-map.on svg path{opacity:.35}.d-map svg path.on{stroke:var(--blue);stroke-width:2.2;opacity:1}
+.d-map .hd{font-size:15px;color:var(--mute);margin:0 0 8px}
+.d-map .ol ul{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.d-map .ol .g{font-size:13.5px;color:var(--mute);padding:9px 0 2px 2px}.d-map .ol .g:first-child{padding-top:0}
+.d-map .ol button{width:100%;text-align:left;border:1px solid var(--line2);background:var(--card);border-radius:8px;padding:6px 12px;font-size:15px;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+.d-map .ol button:hover{border-color:var(--ink)}.d-map .ol button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.d-map .ol button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.d-map .nl{display:flex;flex-direction:column;gap:8px}.d-map .ml{font-size:13.5px;color:var(--mute);margin:8px 0 0}
+.d-map .ng{background:var(--card);border:1px solid var(--line2);border-radius:10px;padding:10px 14px 12px;transition:border-color .15s}
+.d-map .ng.on{border-color:var(--blue)}.d-map .ng b{display:block;font-size:16px;font-weight:600}
+.d-map .ng span{display:flex;flex-wrap:wrap;gap:3px 14px;margin-top:3px}.d-map .ng i{font-style:normal;font-size:14.5px;color:var(--ink2)}.d-map .ng i.on{color:var(--blue);font-weight:600}
+.d-map .wy{grid-column:1/-1;margin-top:18px;padding-top:16px;border-top:1px solid var(--line2);font-size:16px;color:var(--ink2);min-height:58px}.d-map .wy b{color:var(--ink);font-weight:600}
+@media(max-width:760px){.d-map svg{display:none}.d-map{grid-template-columns:minmax(0,1fr);row-gap:20px}.d-map .ol ul{display:flex;flex-wrap:wrap;gap:6px}.d-map .ol .g{width:100%}.d-map .ol button{width:auto}.d-map .wy{order:2;margin:0;min-height:0}.d-map .nl{order:3}}
+.d-h3{margin-top:clamp(44px,5vw,64px);font-size:20px;font-weight:600}
+.d-ver{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);margin-top:18px}
+.d-ver figure{margin:0}.d-ver .nv{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}.d-ver .nv img{display:block;width:100%;height:auto}
+.d-ver figure:nth-child(n+3) .nv{background:#F0F1F6}
+.d-ver figcaption{margin-top:12px;font-size:15px;line-height:1.45;color:var(--ink2)}.d-ver figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px}
+@media(max-width:900px){.d-ver{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+.d-ex{display:grid;grid-template-columns:212px minmax(0,1fr);margin-top:28px;background:#F0F1F6;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.d-ex nav{padding:18px 10px 16px;display:flex;flex-direction:column;gap:2px;background:#F0F1F6}
+.d-ex nav strong{font-size:17px;font-weight:600;padding:0 10px 8px}.d-ex nav p{font-size:13px;color:#6B6B7B;margin:8px 0 0;padding:12px 10px 2px;border-top:1px solid #DFE1EA}
+.d-ex .xh,.d-ex .xl button{width:100%;text-align:left;border:0;background:none;border-radius:7px;color:#33333F;cursor:pointer;font-size:15px}
+.d-ex .xh{font-weight:600;padding:8px 26px 8px 10px;position:relative}.d-ex .xh::after{content:"";position:absolute;right:11px;top:13px;width:6px;height:6px;border:solid #8A8A99;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}.d-ex .xh[aria-expanded=true]::after{transform:rotate(225deg);top:16px}
+.d-ex .xl button{padding:7px 10px 7px 22px;color:#4A4A58}.d-ex .xl button:hover,.d-ex .xh:hover{background:#E5E7F0}.d-ex .xl button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:600}
+.d-ex button:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.d-ex figure{margin:0;display:flex;flex-direction:column;min-width:0;background:#FAFAFA}.d-ex figure img{display:block;width:100%;height:auto;aspect-ratio:1119/862}
+.d-ex figcaption{background:var(--card);border-top:1px solid var(--line);padding:16px 22px 18px;font-size:16px;color:var(--ink2);flex:1}.d-ex figcaption b{display:block;color:var(--ink);font-weight:600;font-size:17px}
+@media(max-width:860px){.d-ex{grid-template-columns:minmax(0,1fr)}.d-ex nav{border-bottom:1px solid var(--line)}.d-ex .xl{display:flex;flex-wrap:wrap}.d-ex .xl[hidden]{display:none}.d-ex .xl button{width:auto;padding:7px 12px}}
+.tabs .cap b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#old">The old admin</a></li>
+      <li><a href="#ia">Information architecture</a></li>
+      <li><a href="#who">Two kinds of admin</a></li>
+      <li><a href="#product">The finished admin</a></li>
+      <li><a href="#agents">AI agents</a></li>
+      <li><a href="#cms">CMS builder</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#shell">One design system</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>Discover Admin Portal</h1>
+      <p class="sub">Where a library sets up its discovery platform: search, AI agents, content and its own pages.</p>
+      <p class="intro tell">Discover is MEDAD’s search platform for libraries. Readers see a search box. Behind it, library staff decide how search behaves, what the AI can do, who gets in and what every page says. This is where they do it, part of Naseej’s unified admin portal. I started with how it was organized, then designed each part, up to a builder for the library’s own pages.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Senior Product Designer</dd></div>
+        <div><dt>Company</dt><dd>Naseej</dd></div>
+        <div><dt>Platform</dt><dd>Web, Arabic and English</dd></div>
+        <div><dt>Iterations</dt><dd>Five versions</dd></div>
+      </dl>
+      <div class="stage"><div class="hero-d"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/discover/cms-widgets.webp" width="1440" height="862" alt="CMS builder with the widget menu"></div><div class="drawer zoomable" data-full="../assets/img/discover/ai-newmode.webp"><img src="../assets/img/discover/ai-newmode.webp" width="559" height="862" alt="New AI mode panel"></div></div></div>
+    </header>
+
+    <section class="blk" id="old">
+      <h2>It started as one long list</h2>
+      <p class="lead tell">Every setting Discover had was in one menu, some named after the tool behind them. To change how long people stay signed in, you had to know to look for “Sessions”.</p>
+      <div class="d-old">
+        <div class="zoomable nvo" data-full="../assets/img/discover/old-nav.webp"><img src="../assets/img/discover/old-nav.webp" width="738" height="1619" alt="The old menu: General Settings, Identity and a long Discover group" loading="lazy"></div>
+        <div class="annostack" data-anno><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="anno zoomable" data-full="../assets/img/discover/old-admin.webp"><img src="../assets/img/discover/old-admin.webp" width="1440" height="809" alt="The old Credentials page, with a note to move it to AI settings" loading="lazy"><span class="pin" data-n="1" style="left:14%;top:33.1%">1</span><span class="pin" data-n="2" style="left:21.5%;top:39.2%">2</span><span class="pin" data-n="3" style="left:20.6%;top:72.4%">3</span><span class="pin" data-n="4" style="left:50.2%;top:32.6%">4</span></div></div>
+        <ol class="notes"><li data-n="1"><span><b>A group for one page</b>Identity held User Management and nothing else.</span></li><li data-n="2"><span><b>Twelve pages in the next one</b>In no order an admin could learn.</span></li><li data-n="3"><span><b>Nothing to scan by</b>E-Resources even had the same icon as Search.</span></li><li data-n="4"><span><b>My note from the first pass</b>A whole page for one key. “Move this to AI settings.”</span></li></ol></div>
+      </div>
+    </section>
+
+    <section class="blk" id="ia">
+      <h2>I sorted it by what an admin wants to do</h2>
+      <p class="lead tell">I took each page and asked one question: what is someone trying to change when they come here? The answer decided the group, not the system that stores the setting.</p>
+      <div class="d-map" id="dmap"><svg aria-hidden="true"></svg>
+        <div class="ol"><p class="hd">Before</p><ul><li class="g">General settings</li><li><button type="button" data-g="ma" data-i="Analytics" data-w="Named after the tool behind it. It measures how people use Discover, so it sits with Analytics." aria-pressed="false">Clarity</button></li><li><button type="button" data-g="ma" data-i="Analytics" data-w="Another way of measuring, so it joined Analytics." aria-pressed="false">Customer Survey</button></li><li><button type="button" data-g="ma" data-i="Feature Flags" data-w="Only MEDAD’s own team needs it, so it left the library’s list." aria-pressed="false">Feature Flags</button></li><li><button type="button" data-g="sec" data-i="Access Settings" data-w="How long someone stays signed in is an access rule." aria-pressed="false">Sessions</button></li><li class="g">Identity</li><li><button type="button" data-g="sec" data-i="User Management" data-w="It had a whole group to itself. Now it sits next to the other access rules." aria-pressed="false">User Management</button></li><li class="g">Discover</li><li><button type="button" data-g="ai" data-i="Integrations" data-w="A page with one key on it, for turning speech into text. It belongs with AI." aria-pressed="false">Credentials</button></li><li><button type="button" data-g="ai" data-i="Agents" data-w="Now next to the features and limits that control it." aria-pressed="false">AI Agents</button></li><li><button type="button" data-g="se" data-i="General Settings" data-w="One page became three: general, results and the order of filters." aria-pressed="false">Search</button></li><li><button type="button" data-g="se" data-i="Recommendations" data-w="I first filed it under AI, then moved it next to the results it shapes." aria-pressed="false">Recommendations</button></li><li><button type="button" data-g="co" data-i="E-Resources" data-w="Databases are content, so they sit with the files." aria-pressed="false">E-Resources</button></li><li><button type="button" data-g="gen" data-i="Branding" data-w="The same logo and colors on another screen, so it became a tab in Branding." aria-pressed="false">Kiosk</button></li><li><button type="button" data-g="gen" data-i="Privacy Policy" data-w="Written once, like the name and the logo." aria-pressed="false">Privacy Policy</button></li><li><button type="button" data-g="co" data-i="Files" data-w="A shorter name, next to the other content." aria-pressed="false">Admin Files</button></li><li><button type="button" data-g="gen" data-i="Localization" data-w="Every label in English and Arabic, side by side." aria-pressed="false">Translations</button></li></ul></div>
+        <div class="nl"><p class="hd">After</p><div class="ng" data-g="gen"><b>General Settings</b><span><i data-i="Branding">Branding</i><i data-i="Setup">Setup</i><i data-i="Localization">Localization</i><i data-i="Privacy Policy">Privacy Policy</i></span></div><div class="ng" data-g="sec"><b>Security &amp; Access</b><span><i data-i="User Management">User Management</i><i data-i="Access Settings">Access Settings</i></span></div><div class="ng" data-g="ai"><b>AI Settings</b><span><i data-i="Features">Features</i><i data-i="Agents">Agents</i><i data-i="Rate Limits">Rate Limits</i><i data-i="Integrations">Integrations</i></span></div><div class="ng" data-g="se"><b>Search</b><span><i data-i="General Settings">General Settings</i><i data-i="Results Settings">Results Settings</i><i data-i="Filters Order">Filters Order</i><i data-i="Recommendations">Recommendations</i></span></div><div class="ng" data-g="co"><b>Content</b><span><i data-i="Files">Files</i><i data-i="E-Resources">E-Resources</i></span></div><p class="ml">Medad Admins</p><div class="ng" data-g="mo"><b>Mobile Hub</b><span><i data-i="App Configurations">App Configurations</i><i data-i="App Releases">App Releases</i><i data-i="Live Updates">Live Updates</i></span></div><div class="ng" data-g="ma"><b>Medad Admin</b><span><i data-i="Ranking Algorithm">Ranking Algorithm</i><i data-i="Feature Flags">Feature Flags</i><i data-i="Analytics">Analytics</i></span></div></div>
+        <p class="wy" aria-live="polite"></p>
+      </div>
+      <h3 class="d-h3">Five versions to get there</h3>
+      <div class="d-ver"><figure><div class="nv"><img src="../assets/img/discover/nav-v1.webp" width="512" height="1380" alt="Version 1 menu with nine groups" loading="lazy"></div><figcaption><b>Version 1</b>Nine groups. Clearer names, but still too many places to look.</figcaption></figure><figure><div class="nv"><img src="../assets/img/discover/nav-v2.webp" width="512" height="1380" alt="Version 2 menu with seven groups" loading="lazy"></div><figcaption><b>Version 2</b>Seven. Kiosk and Platform stop being groups of their own.</figcaption></figure><figure><div class="nv"><img src="../assets/img/discover/nav-v5.webp" width="512" height="1380" alt="Final menu with five groups, a divider and two more" loading="lazy"></div><figcaption><b>Version 5</b>Five for the library, two for MEDAD’s own team, and a search on top.</figcaption></figure><figure><div class="nv"><img src="../assets/img/discover/nav-search.webp" width="512" height="1380" alt="Final menu filtered by the letters S and e" loading="lazy"></div><figcaption><b>And if you know the word</b>Type two letters and the menu narrows to what matches.</figcaption></figure></div>
+    </section>
+
+    <section class="blk" id="who">
+      <h2>Two kinds of admin, one menu</h2>
+      <p class="lead tell">Library staff run their own Discover. MEDAD’s team also needs controls no library should touch, like how results are ranked. I tried three places for those.</p>
+      <div class="tabs" data-tabs><div class="seg" role="tablist" aria-label="Options"><button type="button" role="tab" id="ot0" aria-controls="op0" aria-selected="true">In the same panel, labelled</button><button type="button" role="tab" id="ot1" aria-controls="op1" aria-selected="false" tabindex=-1>Its own place in the rail</button><button type="button" role="tab" id="ot2" aria-controls="op2" aria-selected="false" tabindex=-1>Behind a button</button></div><div role="tabpanel" id="op0" aria-labelledby="ot0"><div class="stage" style="padding:clamp(10px,1.6vw,20px)"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/discover/opt-inside.webp" width="1440" height="862" alt="Discover settings with a Medad Admins group at the bottom of the same panel" loading="lazy"></div></div><p class="cap"><b>The one I kept.</b> Everything about Discover stays in one place, and the label says who the last two groups are for.</p></div><div role="tabpanel" id="op1" aria-labelledby="ot1" hidden><div class="stage" style="padding:clamp(10px,1.6vw,20px)"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/discover/opt-module.webp" width="1440" height="862" alt="Admin settings as a separate item in the main rail" loading="lazy"></div></div><p class="cap">Clean, but Discover’s settings end up in two places, mixed with Dar’s.</p></div><div role="tabpanel" id="op2" aria-labelledby="ot2" hidden><div class="stage" style="padding:clamp(10px,1.6vw,20px)"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/discover/opt-page.webp" width="1440" height="862" alt="Discover settings with a Medad Admin Settings button at the bottom" loading="lazy"></div></div><p class="cap">Out of the way, but easy to miss, and one more screen to get into and out of.</p></div></div>
+    </section>
+
+    <section class="blk" id="product">
+      <h2>The finished admin, page by page</h2>
+      <p class="lead tell">Every page follows the same shape: a title, a card for each decision, and a line under anything that needs explaining.</p>
+      <div class="d-ex" id="dex"><nav aria-label="Admin pages"><strong>Discover</strong><div class="xg"><button type="button" class="xh" aria-expanded="true">General Settings</button><div class="xl"><button type="button" data-f="gen-branding" data-c="Logo, color, font and name, for the website and the kiosk." aria-pressed="true">Branding</button><button type="button" data-f="gen-setup" data-c="The AI-powered interface or the classic catalogue. The library chooses." aria-pressed="false">Setup</button><button type="button" data-f="gen-localization" data-c="Every label in English and Arabic, side by side." aria-pressed="false">Localization</button><button type="button" data-f="gen-privacy" data-c="The library’s own policy, in both languages." aria-pressed="false">Privacy Policy</button></div></div><div class="xg"><button type="button" class="xh" aria-expanded="false">Security &amp; Access</button><div class="xl" hidden><button type="button" data-f="sec-users" data-c="Staff and patrons kept apart, with members, invitations and roles." aria-pressed="false">User Management</button><button type="button" data-f="sec-access" data-c="Sign-in, trusted networks and session length, on one page." aria-pressed="false">Access Settings</button></div></div><div class="xg"><button type="button" class="xh" aria-expanded="false">AI Settings</button><div class="xl" hidden><button type="button" data-f="ai-features" data-c="Each AI feature can be on for everyone, or only on campus." aria-pressed="false">Features</button><button type="button" data-f="ai-agents" data-c="What each agent runs on, and what it’s told." aria-pressed="false">Agents</button><button type="button" data-f="ai-limits" data-c="Daily limits, with separate numbers for visitors and signed-in users." aria-pressed="false">Rate Limits</button><button type="button" data-f="ai-integrations" data-c="Keys for outside services, and whether each one is working." aria-pressed="false">Integrations</button></div></div><div class="xg"><button type="button" class="xh" aria-expanded="false">Search</button><div class="xl" hidden><button type="button" data-f="se-general" data-c="The shortest and longest search, and how many results a page shows." aria-pressed="false">General Settings</button><button type="button" data-f="se-results" data-c="One ranked list, or results grouped by source." aria-pressed="false">Results Settings</button><button type="button" data-f="se-filters" data-c="Drag the filters into the order readers will see them." aria-pressed="false">Filters Order</button><button type="button" data-f="se-recs" data-c="A log of every recommendation run, so odd results can be traced." aria-pressed="false">Recommendations</button></div></div><div class="xg"><button type="button" class="xh" aria-expanded="false">Content</button><div class="xl" hidden><button type="button" data-f="co-files" data-c="Documents with a status and the dates they’re valid." aria-pressed="false">Files</button><button type="button" data-f="co-eres" data-c="Turn each database on or off, and set the order of the tabs." aria-pressed="false">E-Resources</button></div></div><p>Medad Admins</p><div class="xg"><button type="button" class="xh" aria-expanded="false">Mobile Hub</button><div class="xl" hidden><button type="button" data-f="mo-config" data-c="The library’s mobile app: its name, icon and store details." aria-pressed="false">App Configurations</button><button type="button" data-f="mo-releases" data-c="Every build, step by step, for Android and iOS." aria-pressed="false">App Releases</button><button type="button" data-f="mo-live" data-c="Send a change to the app without a new release." aria-pressed="false">Live Updates</button></div></div><div class="xg"><button type="button" class="xh" aria-expanded="false">Medad Admin</button><div class="xl" hidden><button type="button" data-f="ma-ranking" data-c="Seven ways to rank results, each with its own settings." aria-pressed="false">Ranking Algorithm</button><button type="button" data-f="ma-flags" data-c="The service that turns features on and off." aria-pressed="false">Feature Flags</button><button type="button" data-f="ma-analytics" data-c="Clarity, surveys and Matomo, on one page." aria-pressed="false">Analytics</button></div></div></nav><figure><img class="zoomable" src="../assets/img/discover/x-gen-branding.webp" width="1119" height="862" alt="Branding page"><figcaption aria-live="polite"><b>Branding</b><span>Logo, color, font and name, for the website and the kiosk.</span></figcaption></figure></div>
+    </section>
+
+    <section class="blk" id="agents">
+      <h2>AI agents a librarian can tune</h2>
+      <p class="lead tell">Discover runs several AI agents. Each one gets the same small set of controls, worded for someone who runs a library, not a model.</p>
+      <div class="annostack" data-anno><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="anno zoomable" data-full="../assets/img/discover/ai-agents.webp"><img src="../assets/img/discover/ai-agents.webp" width="1440" height="862" alt="AI agents settings with the Search agent open" loading="lazy"><span class="pin" data-n="1" style="left:24.5%;top:13.9%">1</span><span class="pin" data-n="2" style="left:26.2%;top:29%">2</span><span class="pin" data-n="3" style="left:26.2%;top:38.5%">3</span><span class="pin" data-n="4" style="left:85%;top:43.9%">4</span></div></div><ol class="notes"><li data-n="1"><span><b>Agents by job</b>Search, Librarian, and Chat with file, each explained in one line.</span></li><li data-n="2"><span><b>Model and effort</b>A model and a reasoning effort per agent.</span></li><li data-n="3"><span><b>A cap on steps</b>How far an agent can go before it answers.</span></li><li data-n="4"><span><b>Editable prompt, safe reset</b>Every prompt can be edited, and reset to the default with a confirmation.</span></li></ol></div>
+      <div class="duo2">
+        <figure><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/discover/ai-modes.webp" width="1056" height="309" alt="Modes list" loading="lazy"></div><figcaption class="cap">Modes: domain-specific behavior that overrides an agent, with its own model.</figcaption></figure>
+        <figure><div class="drawer zoomable"><img src="../assets/img/discover/ai-newmode.webp" width="559" height="862" alt="New mode panel" loading="lazy"></div><figcaption class="cap">A new mode is a side panel: named in English and Arabic, with sources, model, steps, icon and color.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="blk" id="cms">
+      <h2>Then I gave libraries their own page builder</h2>
+      <p class="lead tell">Settings change how Discover works. The CMS builder changes what it says: a library can put together its own pages without writing code.</p>
+      <div class="stp" data-steps>
+        <div class="stage zoomable" style="padding:clamp(10px,1.6vw,20px)"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="shot d-shot"><img data-step src="../assets/img/discover/cms-pages.webp" width="1440" height="811" alt="List of the library’s pages with a menu to add a new one" loading="lazy"><img data-step src="../assets/img/discover/cms-agent.webp" width="1440" height="862" alt="Page builder with a drafted page and the agent panel" loading="lazy" hidden><img data-step src="../assets/img/discover/cms-widgets.webp" width="1440" height="862" alt="Widget menu opened with a slash" loading="lazy" hidden><img data-step src="../assets/img/discover/cms-style.webp" width="1440" height="862" alt="Image banner selected with its design panel and color palette" loading="lazy" hidden><img data-step src="../assets/img/discover/cms-fill.webp" width="1440" height="862" alt="Image banner selected with its content panel" loading="lazy" hidden><img data-step src="../assets/img/discover/cms-nav.webp" width="1440" height="862" alt="Navigation tabs being arranged in the side panel" loading="lazy" hidden><img data-step src="../assets/img/discover/cms-arabic.webp" width="1440" height="862" alt="Arabic version of the page, laid out right to left" loading="lazy" hidden><img data-step src="../assets/img/discover/cms-publish.webp" width="1440" height="862" alt="Page settings with languages, publish status and visibility" loading="lazy" hidden></div></div></div>
+        <div class="stp-side"><div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div><ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>Pick a page</button></li><li><button type="button" data-go="1"><span>2</span>Describe it</button></li><li><button type="button" data-go="2"><span>3</span>Add with “/”</button></li><li><button type="button" data-go="3"><span>4</span>Style the block</button></li><li><button type="button" data-go="4"><span>5</span>Fill it</button></li><li><button type="button" data-go="5"><span>6</span>Arrange the menu</button></li><li><button type="button" data-go="6"><span>7</span>Switch to Arabic</button></li><li><button type="button" data-go="7"><span>8</span>Publish</button></li></ol><div data-note><b>Pick a page</b>Every page, whether it’s live, and where it sits in the menu. A new one starts blank or from a template.</div><div data-note hidden><b>Describe it</b>“A landing page with announcements, featured items and a topic of the day.” The agent drafts it, and the draft is fully editable.</div><div data-note hidden><b>Add with “/”</b>Type a slash anywhere to pick from fourteen blocks, from an AI search box to the library in numbers.</div><div data-note hidden><b>Style the block</b>The selected block opens its own panel. Colors come from a set palette, so pages stay on brand.</div><div data-note hidden><b>Fill it</b>A block can fill itself, with the most viewed items for example, or show what the librarian picks.</div><div data-note hidden><b>Arrange the menu</b>Drag pages, groups and outside links into order. The first seven show, and the rest move under More.</div><div data-note hidden><b>Switch to Arabic</b>The other language is generated and laid out right to left. Nothing changes until someone saves it.</div><div data-note hidden><b>Publish</b>Now or on a set date, and only to the people who should see it.</div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="services">
+      <h2>One builder, from a page to a finished request</h2>
+      <p class="lead tell">Libraries also offer services people apply for. The same builder makes the page, the form and the steps behind it, and the requests come back to the admin.</p>
+      <div class="stp" data-steps>
+        <div class="stage zoomable" style="padding:clamp(10px,1.6vw,20px)"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="shot d-shot"><img data-step src="../assets/img/discover/sv-info.webp" width="1440" height="862" alt="Service page editor with ready-made sections" loading="lazy"><img data-step src="../assets/img/discover/sv-form.webp" width="1440" height="861" alt="Form builder with a drop down field selected" loading="lazy" hidden><img data-step src="../assets/img/discover/sv-flow.webp" width="1440" height="862" alt="Workflow with draft and submitted stages" loading="lazy" hidden><img data-step src="../assets/img/discover/sv-preview.webp" width="1440" height="862" alt="Preview of the published service page" loading="lazy" hidden><img data-step src="../assets/img/discover/sv-requests.webp" width="1440" height="862" alt="List of service requests with their statuses" loading="lazy" hidden><img data-step src="../assets/img/discover/sv-request.webp" width="1440" height="862" alt="One request with a progress line and its details" loading="lazy" hidden></div></div></div>
+        <div class="stp-side"><div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div><ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>Write the page</button></li><li><button type="button" data-go="1"><span>2</span>Build the form</button></li><li><button type="button" data-go="2"><span>3</span>Set what happens next</button></li><li><button type="button" data-go="3"><span>4</span>See it as a reader</button></li><li><button type="button" data-go="4"><span>5</span>Requests come in</button></li><li><button type="button" data-go="5"><span>6</span>Follow one through</button></li></ol><div data-note><b>Write the page</b>Ready sections for the steps, the requirements, the documents and the fees. This one is a research retreat, written in Arabic.</div><div data-note hidden><b>Build the form</b>The same slash menu and side panel as the page builder, now adding questions instead of blocks.</div><div data-note hidden><b>Set what happens next</b>Each stage says who reviews it, who gets notified, and when a slow request is escalated.</div><div data-note hidden><b>See it as a reader</b>The finished page, on desktop, tablet or phone, before anyone else sees it.</div><div data-note hidden><b>Requests come in</b>They land back in the admin, sorted by where each one stands.</div><div data-note hidden><b>Follow one through</b>A progress line shows where it stands, with everything the person sent below it. The status changes from the same page.</div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="shell">
+      <h2>One design system, every admin portal</h2>
+      <p class="lead tell">What you see here is the Discover side of Naseej’s unified admin portal. The company’s other admin portals, such as Dar, are built with the same design system and the same patterns, so an admin who learns one already knows the next.</p>
+      <div class="chips"><span><a href="naseej-design.html">The design system behind them</a></span></div>
+    </section>
+
+    <a class="next" href="pylon.html"><div><span>Next case study</span><b>Pylon Customers Portal</b></div><span>Prepaid electricity</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+{ // where each setting went
+  const m=document.getElementById('dmap'),sv=m.querySelector('svg'),bs=[...m.querySelectorAll('.ol button')],gs=[...m.querySelectorAll('.ng')],wy=m.querySelector('.wy');let cur=bs[3];
+  const tg=b=>gs.find(g=>g.dataset.g===b.dataset.g),it=b=>[...tg(b).querySelectorAll('i')].find(i=>i.dataset.i===b.dataset.i);
+  const draw=()=>{const o=m.getBoundingClientRect();if(getComputedStyle(sv).display==='none')return;sv.setAttribute('viewBox',`0 0 ${o.width} ${o.height}`);
+    const cnt={};sv.innerHTML=bs.map((b,k)=>{const a=b.getBoundingClientRect(),g=tg(b).getBoundingClientRect(),same=bs.filter(x=>x.dataset.g===b.dataset.g),n=cnt[b.dataset.g]=(cnt[b.dataset.g]||0)+1;
+      const x1=a.right-o.left+4,y1=a.top-o.top+a.height/2,x2=g.left-o.left-4,y2=g.top-o.top+g.height*n/(same.length+1),c=(x2-x1)*.5;return `<path data-k="${k}" d="M${x1} ${y1}C${x1+c} ${y1} ${x2-c} ${y2} ${x2} ${y2}"/>`}).join('');mark(cur)};
+  const mark=b=>{m.classList.add('on');bs.forEach(x=>x.setAttribute('aria-pressed',x===cur));gs.forEach(g=>g.classList.toggle('on',g===tg(b)));m.querySelectorAll('.ng i').forEach(i=>i.classList.toggle('on',i===it(b)));
+    sv.querySelectorAll('path').forEach(p=>p.classList.toggle('on',+p.dataset.k===bs.indexOf(b)));wy.replaceChildren(Object.assign(document.createElement('b'),{textContent:b.textContent+', now '+tg(b).querySelector('b').textContent+' / '+b.dataset.i}),document.createElement('br'),b.dataset.w)};
+  bs.forEach(b=>{b.addEventListener('click',()=>{cur=b;mark(b)});b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){cur=b;mark(b)}})});
+  mark(cur);new ResizeObserver(draw).observe(m);
+}
+{ // the finished admin
+  const x=document.getElementById('dex'),im=x.querySelector('figure img'),t=x.querySelector('figcaption b'),c=x.querySelector('figcaption span'),hs=[...x.querySelectorAll('.xh')],bs=[...x.querySelectorAll('.xl button')];
+  const pick=b=>{bs.forEach(e=>e.setAttribute('aria-pressed',e===b));im.src='../assets/img/discover/x-'+b.dataset.f+'.webp';im.alt=b.textContent+' page';t.textContent=b.textContent;c.textContent=b.dataset.c};
+  const open=h=>hs.forEach(e=>{const o=e===h;e.setAttribute('aria-expanded',o);e.nextElementSibling.hidden=!o});
+  hs.forEach(h=>h.addEventListener('click',()=>{open(h);pick(h.nextElementSibling.querySelector('button'))}));bs.forEach(b=>b.addEventListener('click',()=>pick(b)));
+}
+</script>
+
+</body>
+</html>

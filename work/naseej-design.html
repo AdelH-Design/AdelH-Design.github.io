@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI at Naseej, by Adel Haitham</title>
+<meta name="description" content="How Adel Haitham led Naseej’s design team to AI-first work: design systems, agent skills and human judgement.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="AI at Naseej, by Adel Haitham">
+<meta property="og:description" content="How Adel Haitham led Naseej’s design team to AI-first work: design systems, agent skills and human judgement.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelh-design.github.io/work/naseej-design.html">
+<meta property="og:url" content="https://adelh-design.github.io/work/naseej-design.html">
+<meta property="og:image" content="https://adelh-design.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+
+.flow{margin-top:28px}
+.flow .seg{margin-bottom:16px}
+.pipe{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.pipe li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;min-height:132px;display:grid;align-content:start;gap:6px;transition:border-color .25s,background .25s}
+.pipe li b{font-size:15px;font-weight:560}
+.pipe li p{font-size:13.5px;color:var(--ink2);line-height:1.4}
+.pipe li small{font-size:12.5px;color:var(--mute);display:flex;align-items:center;gap:6px}
+.pipe li small::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--who,#9A9AA2)}
+.pipe li.me{border-color:var(--ink)}
+@media(max-width:900px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.who-key{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:13px;color:var(--mute)}
+.who-key span{display:inline-flex;align-items:center;gap:7px}
+.who-key i{width:8px;height:8px;border-radius:50%}
+.stack{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px;margin-top:28px}
+.stack .qs{display:grid;gap:6px;align-content:start}
+.stack .qs button{display:grid;gap:2px;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:12px 14px;font-size:15px;font-weight:500;color:var(--ink)}
+.stack .qs button small{font-weight:400;font-size:13px;color:var(--mute)}
+.stack .qs button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.stack .ans{background:var(--stage);border-radius:14px;padding:clamp(16px,2.4vw,28px);min-height:420px}
+.stack .ans h3{font-size:20px;font-weight:560}
+.stack .ans > p{color:var(--ink2);margin:6px 0 18px;max-width:38em}
+@media(max-width:860px){.stack{grid-template-columns:minmax(0,1fr)}}
+.sw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.sw div{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.sw i{display:block;height:64px}
+.sw p{padding:10px 12px;font-size:13.5px;line-height:1.35}
+.sw p b{display:block;font-weight:560;font-size:14px}
+.sw p span{color:var(--mute);font-family:var(--mono);font-size:12px}
+@media(max-width:860px){.sw{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.stack .skill{white-space:pre;font-size:13px}
+.same{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:16px;margin-top:28px;align-items:end}
+.same figure{margin:0}
+.same .drawer img,.same .modalbox img{display:block;width:100%;height:auto}
+.same .modalbox{background:#5b5b60;border-radius:12px;padding:14px}
+.same .modalbox img{border-radius:8px}
+@media(max-width:860px){.same{grid-template-columns:minmax(0,1fr)}.same figure{max-width:340px}}
+@media(max-width:600px){.stack .skill{white-space:pre-wrap}}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.prods a{display:grid;gap:10px;align-content:start;text-decoration:none;color:inherit}
+.prods .browser{transition:box-shadow .2s}
+.prods a:hover .browser{box-shadow:0 0 0 2px var(--ink)}
+.prods b{font-weight:560;font-size:16px}
+.prods span{font-size:14px;color:var(--mute)}
+@media(max-width:640px){.prods{grid-template-columns:minmax(0,1fr)}}
+.lead-list{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.lead-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.lead-list b{display:block;font-weight:560;margin-bottom:4px}
+.lead-list p{font-size:15px;color:var(--ink2)}
+@media(max-width:760px){.lead-list{grid-template-columns:minmax(0,1fr)}}
+
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#shift">What changed</a></li>
+      <li><a href="#stack">The system</a></li>
+      <li><a href="#same">One rule</a></li>
+      <li><a href="#products">Where it shows</a></li>
+      <li><a href="#leading">Leading it</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>How Naseej’s design team works now</h1>
+      <p class="sub">I led the design team’s move to AI-first work: design systems and written skills that agents follow, and designers who decide.</p>
+      <p class="intro tell">Naseej builds heavy software for universities and libraries: Discover, IEP, Aspire. The detail in those products doesn’t come from drawing more screens. It comes from a system that agents can follow, and from people who know which draft to keep.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Led the change, built and maintain the systems and skills</dd></div>
+        <div><dt>Company</dt><dd>Naseej</dd></div>
+        <div><dt>Products</dt><dd>Discover, IEP, Aspire</dd></div>
+        <div><dt>Tools</dt><dd>Figma, Claude, agent skills, code</dd></div>
+      </dl>
+    </header>
+
+    <section class="blk" id="shift">
+      <h2>What changed, step by step</h2>
+      <p class="lead tell">The same feature, before and after. Designers stopped being the people who draw every screen and became the people who frame, encode and decide.</p>
+      <div class="flow">
+        <div class="seg" role="group" aria-label="Workflow"><button type="button" data-flow="before" aria-pressed="false">Before</button><button type="button" data-flow="now" aria-pressed="true">Now</button></div>
+        <ol class="pipe" id="pipe"></ol>
+        <div class="who-key"><span><i style="background:#141416"></i>Designer</span><span><i style="background:#2727FF"></i>Agent, inside the system</span><span><i style="background:#4FA3F7"></i>Developer</span><span><i style="background:#9A9AA2"></i>Product</span></div>
+      </div>
+    </section>
+
+    <section class="blk" id="stack">
+      <h2>The system underneath</h2>
+      <p class="lead tell">Four layers, each one readable by people and by agents.</p>
+      <div class="stack" data-pick data-default="skills">
+        <div class="qs">
+          <button type="button" data-k="tokens">Tokens<small>Colour, type, spacing</small></button>
+          <button type="button" data-k="patterns">Patterns<small>Rules for recurring decisions</small></button>
+          <button type="button" data-k="skills">Skills<small>The system, written for agents</small></button>
+          <button type="button" data-k="code">Code<small>The same tokens, shipped</small></button>
+        </div>
+        <div>
+          <div class="ans" data-a="tokens"><h3>Tokens</h3><p>Two systems, never mixed: Admin UI for the people who run a product, Discover UI for the people who use it. Here, Discover UI as it runs in Aspire.</p><div class="sw"><div><i style="background:#0079CA"></i><p><b>Brand</b><span>--brand</span></p></div><div><i style="background:#155EEF"></i><p><b>Action</b><span>--cta</span></p></div><div><i style="background:#181D27"></i><p><b>Ink</b><span>--ink</span></p></div><div><i style="background:#E9EEF7"></i><p><b>Paper</b><span>--paper</span></p></div><div><i style="background:#17B26A"></i><p><b>Confirmed</b><span>--ok</span></p></div><div><i style="background:#5EFCE8"></i><p><b>AI suggestion</b><span>--ai-border</span></p></div></div></div>
+          <div class="ans" data-a="patterns" hidden><h3>Patterns</h3><p>Every recurring decision gets a written rule with examples, like where a task should live.</p><div class="browser zoomable"><img src="../assets/img/iep/guidelines.webp" width="1950" height="546" alt="Guideline: side panel, modal or full screen" loading="lazy"></div></div>
+          <div class="ans" data-a="skills" hidden><h3>Skills</h3><p>The rules, written so an agent loads them before it drafts anything. When something is missing, the agent stops and asks instead of inventing a component.</p><div class="two"><pre class="skill"><s># medad-admin-ui skill</s>
+load   MEDAD design system, Admin UI
+use    only its components, tokens, type, spacing
+<u>if a component is missing, stop and ask</u>
+never  mix Admin UI with Discover UI
+modals header and footer fixed,
+       only the body scrolls
+lists  search, filters, table, row menu,
+       pagination, one primary action
+copy   English and Arabic, same weight</pre><pre class="skill"><s># where a task lives</s>
+side panel   the user needs the page behind it
+             <s>add a course learning outcome</s>
+modal        a consequential, one-way action
+             <s>publish results</s>
+full screen  several sections of real content
+             <s>course section report</s>
+<u>if none fits, stop and ask</u></pre></div></div>
+          <div class="ans" data-a="code" hidden><h3>Code</h3><p>The kept flow ships as code on the same tokens, so the build matches the design instead of being redrawn from it.</p><pre class="skill"><s>/* Discover UI color system, in the product */</s>
+--brand:     #0079CA;
+--cta:       #155EEF;
+--ink:       #181D27;
+--paper:     #E9EEF7;
+--ok:        #17B26A;
+<u>--ai-border: #5EFCE8;</u>  <s>anything MAIA suggests</s></pre></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk" id="same">
+      <h2>One rule, three products</h2>
+      <p class="lead tell">Because the rule lives in the system, the same decision comes out the same way in products built by different people.</p>
+      <div class="same">
+        <figure><div class="drawer zoomable" data-full="../assets/img/discover/ai-newmode.webp"><img src="../assets/img/discover/ai-newmode.webp" width="559" height="862" alt="Discover: new mode side panel" loading="lazy"></div><figcaption class="cap">Discover. A new AI mode needs the list behind it: side panel.</figcaption></figure>
+        <figure><div class="drawer zoomable" data-full="../assets/img/medad/deact-3.webp"><img src="../assets/img/medad/deact-3.webp" width="560" height="862" alt="Dar: deactivation side panel" loading="lazy"></div><figcaption class="cap">Dar. Deactivating a department keeps the page in view: side panel.</figcaption></figure>
+        <figure><div class="modalbox zoomable" data-full="../assets/img/iep/approval-2.webp"><img src="../assets/img/iep/approval-2.webp" width="695" height="601" alt="IEP: approval decision modal" loading="lazy"></div><figcaption class="cap">IEP. An approval decision is one-way: modal.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="blk" id="products">
+      <h2>Where it shows</h2>
+      
+      <div class="prods">
+        <a href="aspire.html"><div class="browser "><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/aspire/comps.webp" width="2880" height="1800" alt="Aspire" loading="lazy"></div><b>Aspire</b><span>Learning and talent</span></a>
+        <a href="iep.html"><div class="browser "><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/iep/run-01.webp" width="1440" height="862" alt="IEP" loading="lazy"></div><b>IEP</b><span>Institutional effectiveness</span></a>
+        <a href="discover-admin.html"><div class="browser "><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/discover/ai-agents.webp" width="1440" height="862" alt="Discover Admin" loading="lazy"></div><b>Discover Admin</b><span>Search, AI and pages</span></a>
+      </div>
+    </section>
+
+    <section class="blk" id="leading">
+      <h2>What leading it meant</h2>
+      <div class="lead-list">
+        <li><b>Building the systems</b><p>I create and maintain the design systems and the skills that teach them to agents.</p></li>
+        <li><b>Changing the job</b><p>The team’s time moved from drawing screens to framing problems and choosing between drafts.</p></li>
+        <li><b>Keeping the judgement human</b><p>Agents draft. A designer decides what helps the user, where it lives, and what gets cut.</p></li>
+      </div>
+      <p class="cap">See the judgement part for yourself: <a href="../index.html#curate">six drafts, which one would you ship?</a></p>
+    </section>
+
+    <a class="next" href="aspire.html"><div><span>Next case study</span><b>Aspire</b></div><span>AI-first learning and talent</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+{
+  const $$ = s => [...document.querySelectorAll(s)];
+  const flows = {
+    before: [
+      ['Brief', 'Requirements arrive as a document.', 'pm'],
+      ['Wireframes', 'Every flow drawn by hand.', 'ds'],
+      ['High fidelity', 'Every screen, every state, by hand.', 'ds'],
+      ['Spec', 'Redlines and handoff notes.', 'ds'],
+      ['Rebuild', 'Developers rebuild it from pictures.', 'dev'],
+      ['QA', 'Design and build drift apart.', 'dev']
+    ],
+    now: [
+      ['Frame', 'The problem, the users, the rules that can’t bend.', 'ds'],
+      ['Encode', 'Rules go into skills agents read first.', 'ds'],
+      ['Generate', 'Agents draft many flows inside the system.', 'ai'],
+      ['Curate', 'A designer picks what helps the user.', 'ds'],
+      ['Code', 'The kept flow ships as code on the same tokens.', 'ai'],
+      ['Ship', 'Developers start from working code.', 'dev']
+    ]
+  };
+  const col = { pm: '#9A9AA2', ds: '#141416', ai: '#2727FF', dev: '#4FA3F7' };
+  const who = { pm: 'Product', ds: 'Designer', ai: 'Agent, inside the system', dev: 'Developer' };
+  const ul = document.getElementById('pipe');
+  const draw = k => {
+    ul.innerHTML = flows[k].map(([t, d, w]) => `<li class="${w === 'ds' && k === 'now' ? 'me' : ''}" style="--who:${col[w]}"><b>${t}</b><p>${d}</p><small>${who[w]}</small></li>`).join('');
+  };
+  $$('[data-flow]').forEach(b => b.addEventListener('click', () => {
+    $$('[data-flow]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    draw(b.dataset.flow);
+  }));
+  draw('now');
+}
+</script>
+</body>
+</html>

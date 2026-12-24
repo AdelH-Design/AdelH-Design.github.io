@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IEP, case study by Adel Haitham</title>
+<meta name="description" content="IEP: the platform universities use to plan, assess, accredit and govern themselves, with more than 4,500 users across multiple institutions. The modules, the complex flows made simple, and one module before and after. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="IEP, case study by Adel Haitham">
+<meta property="og:description" content="IEP: the platform universities use to plan, assess, accredit and govern themselves, with more than 4,500 users across multiple institutions. The modules, the complex flows made simple, and one module before and after. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelh-design.github.io/work/iep.html">
+<meta property="og:url" content="https://adelh-design.github.io/work/iep.html">
+<meta property="og:image" content="https://adelh-design.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+.tabs [role=tabpanel]{margin-top:18px}.cs-title .tabs{margin-top:clamp(28px,4vw,44px)}
+.i-st{padding:clamp(10px,1.6vw,20px)}.i-st img{display:block;width:100%;height:auto}
+.i-h3{font-size:21px;font-weight:600;margin-top:clamp(44px,5vw,60px)}.i-h3+p{margin-top:8px;max-width:42em;color:var(--ink2)}
+/* before beside after */
+.i-ba{margin-top:28px;background:var(--stage);border-radius:var(--r);padding:clamp(14px,2vw,24px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(16px,2.4vw,28px);align-items:start}
+.tabs .i-ba{margin-top:0}.i-ba figure{margin:0}.i-ba figcaption{font-size:15px;font-weight:560;margin-bottom:10px}
+.i-ba figure+figure figcaption{color:var(--blue)}
+.i-ba img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 0 0 1px var(--line2)}
+.i-ba figure+figure img{box-shadow:0 0 0 1px var(--line2),0 24px 50px -28px rgb(15 18 64/.45)}
+.i-ba p{margin-top:14px;font-size:16px;line-height:1.5;color:var(--ink2);max-width:34em}
+/* who uses it */
+.i-use+.facts{border-top:0;padding-top:4px}.cs-title .sub{text-wrap:balance}
+.i-use{margin-top:clamp(28px,4vw,44px)}
+.i-use .big{font-family:'Crimson Text',Georgia,serif;font-weight:600;font-size:clamp(27px,2.65vw,38px);line-height:1.15;text-wrap:balance;letter-spacing:-.01em;color:var(--ink);max-width:none}
+.i-use .who{margin-top:8px;font-size:17px;color:var(--ink2);max-width:none}
+.i-use ul{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.i-use li{height:112px;display:grid;place-items:center;padding:14px 12px;text-align:center}
+.i-use li:nth-child(n+5){border-top:1px solid var(--line)}.i-use li:not(:nth-child(4n+1)){border-left:1px solid var(--line)}
+.i-use img{display:block;height:auto;max-width:100%;max-height:84px;object-fit:contain;filter:grayscale(1) contrast(1.1);mix-blend-mode:multiply}
+.i-use span{font-size:15.5px;font-weight:600;line-height:1.3;color:#3A3A48;max-width:11.5em}
+@media(max-width:700px){.i-use ul{grid-template-columns:repeat(2,minmax(0,1fr))}.i-use li:nth-child(n){border-left:0;border-top:1px solid var(--line)}.i-use li:nth-child(-n+2){border-top:0}.i-use li:nth-child(2n){border-left:1px solid var(--line)}}
+/* rules, one at a time */
+.i-rules{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);gap:clamp(16px,2.4vw,28px);align-items:start}
+.i-rules .ls{display:grid;gap:4px}
+.i-rules .ls button{text-align:left;border:0;background:none;border-radius:10px;padding:11px 14px;font-size:15.5px;line-height:1.35;color:var(--ink2)}
+.i-rules .ls button:hover{color:var(--ink);background:rgb(255 253 249/.55)}
+.i-rules .ls button[aria-selected=true]{background:var(--card);color:var(--ink);font-weight:600;box-shadow:0 0 0 1px var(--line2)}
+.i-rules .pn{background:var(--stage);border-radius:var(--r);padding:clamp(16px,2.2vw,28px);min-height:clamp(0px,46vw,640px)}
+.tabs.i-rules [role=tabpanel]{margin-top:0}
+.i-rules .pn h3{font-size:20px;font-weight:600}.i-rules .pn h3+p{margin-top:6px;font-size:16px;line-height:1.5;color:var(--ink2);max-width:36em}
+.i-rules .fs{display:grid;gap:16px;margin-top:20px}.i-rules figure{margin:0}
+.i-rules figcaption,.i-st4 p{font-size:14px;color:var(--ink2);margin-bottom:7px}
+.i-rules .fs img.zoomable{display:block;width:100%;height:auto;border-radius:8px;background:#fff;box-shadow:0 0 0 1px var(--line2)}
+.i-rules .fade img.zoomable{box-shadow:none;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+.i-rules .small{max-width:400px}.i-rules .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.i-st4 .i-row{align-items:center}
+.i-st4{background:#fff;border-radius:10px;box-shadow:0 0 0 1px var(--line2);padding:clamp(16px,2vw,24px);display:grid;gap:20px}.i-st4 img{height:auto;display:block}
+@media(max-width:860px){.i-rules{grid-template-columns:minmax(0,1fr)}.i-rules .pn{min-height:0}}
+@media(max-width:480px){.i-rules .two{grid-template-columns:minmax(0,1fr)}}
+/* ten tabs into six */
+.i-sort{margin-top:28px}.i-sort .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px}
+.i-sort .top p{font-size:16px;color:var(--ink2);max-width:34em}
+.i-sort .box{margin-top:16px;background:var(--stage);border-radius:var(--r);padding:clamp(14px,2vw,24px)}
+.i-row{display:flex;flex-wrap:wrap;gap:8px}
+.i-chip{display:inline-block;background:#fff;color:#7A1C74;border:1px solid #DCC6DA;border-radius:8px;padding:6px 12px;font-size:15px;font-weight:560;line-height:1.35}
+.i-slots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.i-slots>div{background:var(--card);border:1px solid var(--line2);border-radius:12px;padding:12px;min-height:132px}
+.i-slots h4{font:600 15.5px/1.3 var(--sans);margin:0 0 10px;color:var(--ink)}
+.i-slots .hd{grid-column:1/-1;min-height:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}.i-slots .hd h4{margin:0}
+.i-slots .new{font-size:14.5px;color:var(--mute)}.i-slots .i-row{gap:6px}
+.i-sort[data-v=a] .i-ten,.i-sort[data-v=b] .i-slots{display:none}
+@media(max-width:1180px){.i-slots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.i-slots{grid-template-columns:repeat(2,minmax(0,1fr))}.i-slots>div{min-height:112px}}
+/* a small working mapping builder */
+.i-map{--in:#2970FF;--ma:#17B26A;--pr:#7A5AF8;margin-top:28px;background:#fff;border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;color:#181D27}
+.i-map .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:14px 18px;background:#EFF8FF;border-bottom:1px solid #B2DDFF;font-size:15.5px;min-height:62px}
+.i-map .hd button{border:0;background:none;color:#175CD3;font-size:15px;font-weight:560;padding:6px 4px}
+.i-map .bd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr)}
+.i-map .l,.i-map .rr{padding:16px 18px 20px;display:grid;gap:10px;align-content:start}.i-map .l{border-right:1px solid #E9EAEB}
+.i-map h4{font:560 15px/1.4 var(--sans);margin:0 0 2px;color:#414651}
+.i-clo{display:block;width:100%;text-align:left;background:#fff;border:1px solid #D5D7DA;border-radius:10px;padding:10px 12px 10px 28px;position:relative;font-size:14px;line-height:1.4;color:#535862;cursor:grab;touch-action:manipulation;user-select:none}
+.i-clo b{display:block;color:#181D27;font-weight:600;font-size:14.5px}
+.i-clo::before{content:"";position:absolute;left:11px;top:50%;width:7px;height:17px;margin-top:-8px;background:radial-gradient(circle,#A4A7AE 1.3px,transparent 1.5px) 0 0/5px 6px}
+.i-clo:hover{border-color:#84CAFF}.i-clo[aria-pressed=true]{border-color:#2E90FA;box-shadow:0 0 0 3px #D1E9FF}
+.i-plo{border:1px solid #E9EAEB;border-radius:12px;padding:12px 14px;font-size:14px;color:#535862;line-height:1.4}.i-plo>b{display:block;color:#181D27;font-weight:600;font-size:14.5px}
+.i-z{display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.i-map.armed .i-z{display:grid}
+.i-z button{min-height:58px;border-radius:10px;border:1.5px dashed;font-size:14.5px;font-weight:560;color:#414651;padding:4px}
+.i-z [data-l=in]{background:#EFF8FF;border-color:#84CAFF}.i-z [data-l=ma]{background:#ECFDF3;border-color:#75E0A7}.i-z [data-l=pr]{background:#F4F3FF;border-color:#BDB4FE}
+.i-z button.over,.i-z button:hover{border-style:solid;box-shadow:0 0 0 3px rgb(46 144 250/.14)}
+.i-cs{display:flex;flex-wrap:wrap;gap:8px}.i-cs:not(:empty){margin-top:10px}
+.i-cs button{border-radius:99px;border:1px solid;padding:6px 10px 6px 12px;font-size:14px;font-weight:560;color:#414651;display:flex;align-items:center;gap:8px}
+.i-cs button::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
+.i-cs button::after{content:"";width:14px;height:14px;border-radius:50%;border:1.5px solid #717680;background:linear-gradient(#717680,#717680) center/6px 1.5px no-repeat}
+.i-cs [data-l=in]{--c:var(--in);background:#EFF8FF;border-color:#B2DDFF}.i-cs [data-l=ma]{--c:var(--ma);background:#ECFDF3;border-color:#ABEFC6}.i-cs [data-l=pr]{--c:var(--pr);background:#F4F3FF;border-color:#D9D6FE}
+.i-ghost{position:fixed;z-index:90;pointer-events:none;width:230px;margin:-22px 0 0 -30px;box-shadow:0 14px 30px -10px rgb(10 13 18/.3)!important;border-color:#2E90FA!important}
+@media(max-width:700px){.i-map .bd{grid-template-columns:minmax(0,1fr)}.i-map .l{border-right:0;border-bottom:1px solid #E9EAEB}}
+.i-two{margin-top:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);align-items:start}
+.i-two figure{margin:0}.i-two .stage{padding:clamp(12px,1.8vw,22px);display:grid;place-items:center;height:clamp(280px,29vw,390px)}.i-two img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;min-height:0;border-radius:10px;box-shadow:0 0 0 1px var(--line2)}
+.i-two p{margin-top:12px;font-size:16px;line-height:1.5;color:var(--ink2)}.i-two b{color:var(--ink);font-weight:600}
+@media(max-width:760px){.i-ba,.i-two{grid-template-columns:minmax(0,1fr)}.i-two .stage{height:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#course">One course, one term</a></li>
+      <li><a href="#mapping">Mapping outcomes</a></li>
+      <li><a href="#planning">One goal’s reach</a></li>
+      <li><a href="#accreditation">Proof beside the claim</a></li>
+      <li><a href="#council">Councils, old and new</a></li>
+      <li><a href="#live">Live meetings</a></li>
+      <li><a href="#patterns">Shared rules</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>IEP, Institutional Effectiveness Platform</h1>
+      <p class="sub">One place for a university to plan, assess, accredit and govern itself.</p>
+      <p class="intro tell">Quality teams, department heads, faculty and council secretaries all work in it, on forms and records most people never see. I designed the whole platform. The job was to make heavy, official work feel like a clear next step.</p>
+      <div class="i-use">
+        <p class="big">Used by more than 4,500 people across multiple institutions.</p>
+        <p class="who">Professors, teaching assistants and administrators, in the Gulf and North Africa.</p>
+        <ul><li><img src="../assets/img/iep/l-kfupm.webp" width="317" height="114" alt="King Fahd University of Petroleum and Minerals" style="width:150px"></li><li><img src="../assets/img/iep/l-pnu.webp" width="420" height="254" alt="Princess Nourah bint Abdulrahman University" style="width:134px"></li><li><img src="../assets/img/iep/l-imsiu.webp" width="188" height="156" alt="Imam Mohammad Ibn Saud Islamic University" style="width:98px"></li><li><img src="../assets/img/iep/l-kfu.webp" width="520" height="188" alt="King Faisal University" style="width:166px"></li><li><img src="../assets/img/iep/l-ajman.webp" width="310" height="100" alt="Ajman University" style="width:158px"></li><li><img src="../assets/img/iep/l-oman.webp" width="213" height="156" alt="Ministry of Higher Education, Research and Innovation, Oman" style="width:106px"></li><li><img src="../assets/img/iep/l-smp.webp" width="320" height="112" alt="Saudi Mining Polytechnic" style="width:152px"></li><li><img src="../assets/img/iep/l-sada.webp" width="308" height="118" alt="Saudi Arabian Drilling Academy" style="width:138px"></li></ul>
+      </div>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Lead product designer</dd></div>
+        <div><dt>Company</dt><dd>Naseej</dd></div>
+        <div><dt>Scope</dt><dd>All five modules</dd></div>
+        <div><dt>Platform</dt><dd>Web, Arabic and English</dd></div>
+        <div><dt>Iterations</dt><dd>Up to five per module</dd></div>
+      </dl>
+      <div class="tabs" data-tabs><div class="seg" role="tablist" aria-label="Module"><button type="button" role="tab" id="mt0" aria-controls="mp0" aria-selected="true">Strategic planning</button><button type="button" role="tab" id="mt1" aria-controls="mp1" aria-selected="false" tabindex=-1>Assessment</button><button type="button" role="tab" id="mt2" aria-controls="mp2" aria-selected="false" tabindex=-1>Accreditation</button><button type="button" role="tab" id="mt3" aria-controls="mp3" aria-selected="false" tabindex=-1>Councils and committees</button></div><div role="tabpanel" id="mp0" aria-labelledby="mt0"><div class="stage i-st"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/iep/plan-dash.webp" width="1920" height="1080" alt="Strategic plan dashboard with perspectives, goals, objectives, initiatives, projects and KPIs"></div></div><p class="cap">The university’s plan, from perspectives and goals down to projects and KPIs.</p></div><div role="tabpanel" id="mp1" aria-labelledby="mt1" hidden><div class="stage i-st"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/iep/assess-overview.webp" width="1920" height="1080" alt="Assessment overview with programs, courses and plan status" loading="lazy"></div></div><p class="cap">What students learned: outcomes, exams, marks, reports and course files.</p></div><div role="tabpanel" id="mp2" aria-labelledby="mt2" hidden><div class="stage i-st"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/iep/report-evidence.webp" width="1920" height="1125" alt="Accreditation report editor with evidence files" loading="lazy"></div></div><p class="cap">The case a university makes to its accreditors, written criterion by criterion.</p></div><div role="tabpanel" id="mp3" aria-labelledby="mt3" hidden><div class="stage i-st"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/iep/now-home.webp" width="1700" height="1017" alt="A council’s page with task progress and upcoming events" loading="lazy"></div></div><p class="cap">Who decides: councils, their meetings, minutes, votes and signatures.</p></div></div>
+      <p class="cap">Performance evaluation is the fifth module.</p>
+    </header>
+
+    <section class="blk" id="course">
+      <h2>One course, one term, one path</h2>
+      <p class="lead tell">Proving that a course teaches what it promises takes eight different jobs. In Assessment, each one picks up what the last one left behind.</p>
+      <div class="stp" data-steps>
+        <div class="stage zoomable" style="padding:clamp(10px,1.6vw,20px)"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="../assets/img/iep/flow-1.webp" width="1920" height="1080" alt="A course’s learning outcomes with counts of mapped and unmapped outcomes" loading="lazy" data-step><img src="../assets/img/iep/flow-2.webp" width="1920" height="1080" alt="Mapping builder with a course outcome being dropped on a level" loading="lazy" data-step hidden><img src="../assets/img/iep/flow-3.webp" width="1920" height="1080" alt="Assessment plan with a midterm exam split into outcome scores" loading="lazy" data-step hidden><img src="../assets/img/iep/flow-4.webp" width="1920" height="1080" alt="Course board with sections, exams and their status" loading="lazy" data-step hidden><img src="../assets/img/iep/flow-5.webp" width="1920" height="1080" alt="Student marks table with one column per outcome" loading="lazy" data-step hidden><img src="../assets/img/iep/flow-6.webp" width="1920" height="1080" alt="The same board switched to its analytical view with an attainment chart" loading="lazy" data-step hidden><img src="../assets/img/iep/flow-7.webp" width="1920" height="1080" alt="Course section report comparing target and actual results" loading="lazy" data-step hidden><img src="../assets/img/iep/flow-8.webp" width="1920" height="1080" alt="Course file with sections, attachments and a submit for approval button" loading="lazy" data-step hidden></div></div></div>
+        <div class="stp-side"><div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div><ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>Write the outcomes</button></li><li><button type="button" data-go="1"><span>2</span>Map them to the program</button></li><li><button type="button" data-go="2"><span>3</span>Plan the assessment</button></li><li><button type="button" data-go="3"><span>4</span>Run the term from one board</button></li><li><button type="button" data-go="4"><span>5</span>Enter marks by outcome</button></li><li><button type="button" data-go="5"><span>6</span>See what students attained</button></li><li><button type="button" data-go="6"><span>7</span>Explain the result</button></li><li><button type="button" data-go="7"><span>8</span>Hand in the course file</button></li></ol><div data-note><b>Write the outcomes</b>What students should be able to do by the end. The count of unmapped outcomes shows what’s still missing.</div><div data-note hidden><b>Map them to the program</b>Each course outcome is dragged onto the program outcome it supports, at one of three levels.</div><div data-note hidden><b>Plan the assessment</b>Every exam and project says which outcomes it measures and how many marks each one carries.</div><div data-note hidden><b>Run the term from one board</b>All sections and exams on one screen. The next thing to do is the only blue button.</div><div data-note hidden><b>Enter marks by outcome</b>One column per outcome, so nobody has to split the marks again later. They can also be imported.</div><div data-note hidden><b>See what students attained</b>The same board, switched to its analytical view. No separate report to open.</div><div data-note hidden><b>Explain the result</b>Target and actual sit side by side, with a remark for each outcome.</div><div data-note hidden><b>Hand in the course file</b>Six sections, a progress bar and one button to submit for approval.</div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="mapping">
+      <h2>A complex map, made into one drag</h2>
+      <p class="lead tell">Accreditors ask which course outcome supports which program outcome, and at what level. Here, one drop answers all of it.</p>
+      <div class="i-map" data-map>
+        <div class="hd"><span data-msg aria-live="polite">Drag or tap a course outcome, then choose where it belongs.</span><button type="button" data-reset>Start again</button></div>
+        <div class="bd"><div class="l"><h4>Course outcomes</h4><button type="button" class="i-clo" data-k="K1" aria-pressed="false"><b>CLO K1</b>Demonstrate how the different network layers work</button><button type="button" class="i-clo" data-k="K2" aria-pressed="false"><b>CLO K2</b>Analyze the impact of network topologies</button><button type="button" class="i-clo" data-k="K3" aria-pressed="false"><b>CLO K3</b>Evaluate security protocols</button><button type="button" class="i-clo" data-k="K4" aria-pressed="false"><b>CLO K4</b>Design and implement a subnetting scheme</button></div>
+        <div class="rr"><h4>Program outcomes</h4><div class="i-plo" data-p="K1"><b>PLO K1</b>Design and implement database systems for effective data management<div class="i-z"><button type="button" data-l="in">Introduced</button><button type="button" data-l="ma">Mastered</button><button type="button" data-l="pr">Practiced</button></div><div class="i-cs"><button type="button" data-k="K1" data-l="in" aria-label="Remove CLO K1, introduced">CLO K1</button></div></div><div class="i-plo" data-p="K4"><b>PLO K4</b>Analyze user requirements to define system specifications<div class="i-z"><button type="button" data-l="in">Introduced</button><button type="button" data-l="ma">Mastered</button><button type="button" data-l="pr">Practiced</button></div><div class="i-cs"></div></div></div></div>
+      </div>
+      <p class="cap">A small version I rebuilt for this page. On a phone, tap an outcome, then tap a level.</p>
+    </section>
+
+    <section class="blk" id="planning">
+      <h2>See everything a goal touches</h2>
+      <p class="lead tell">A strategic plan is hard to read because its goals depend on each other. Pick one goal, and the scorecard fades everything it doesn’t affect.</p>
+      <div class="tabs" data-tabs><div class="seg" role="tablist" aria-label="Scorecard view"><button type="button" role="tab" id="gt0" aria-controls="gp0" aria-selected="true">One goal’s links</button><button type="button" role="tab" id="gt1" aria-controls="gp1" aria-selected="false" tabindex=-1>All goals</button></div><div role="tabpanel" id="gp0" aria-labelledby="gt0"><div class="stage i-st"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/iep/plan-links.webp" width="1920" height="960" alt="Scorecard with one goal linked to three others and the rest faded" loading="lazy"></div></div><p class="cap">A financial goal that’s behind, and the three goals it affects.</p></div><div role="tabpanel" id="gp1" aria-labelledby="gt1" hidden><div class="stage i-st"><div class="browser zoomable"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/iep/plan-all.webp" width="1920" height="960" alt="Scorecard with all goals in four columns" loading="lazy"></div></div><p class="cap">The same scorecard with every goal in view.</p></div></div>
+    </section>
+
+    <section class="blk" id="accreditation">
+      <h2>Keep the proof beside the claim</h2>
+      <p class="lead tell">An accreditation report is one claim after another, and each needs a document behind it.</p>
+      <div class="annostack" data-anno><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="anno zoomable" data-full="../assets/img/iep/report-evidence.webp"><img src="../assets/img/iep/report-evidence.webp" width="1920" height="1125" alt="Report editor with criteria on the left, the text in the middle and evidence files on the right" loading="lazy"><span class="pin" data-n="1" style="left:15.5%;top:20.5%">1</span><span class="pin" data-n="2" style="left:31%;top:17%">2</span><span class="pin" data-n="3" style="left:76.5%;top:11%">3</span><span class="pin" data-n="4" style="left:58.5%;top:5.4%">4</span></div></div><ol class="notes"><li data-n="1"><span><b>Every criterion</b>The whole report is on the left, so nobody loses their place.</span></li><li data-n="2"><span><b>The writing</b>One criterion at a time, in the middle of the page.</span></li><li data-n="3"><span><b>Its evidence</b>The files behind the claim, one click from the sentence.</span></li><li data-n="4"><span><b>Who has it</b>The assignee and approval status stay in view while writing.</span></li></ol></div>
+      <h3 class="i-h3">Then it goes for approval</h3>
+      <p>The same loop serves reports, plans and course files, so people learn it once.</p>
+      <div class="stp" data-steps>
+  <div class="stage zoomable" style="padding:clamp(10px,1.6vw,20px)"><div class="modal-stage"><img data-step src="../assets/img/iep/approval-1.webp" width="696" height="421" alt="Submit for approval" loading="lazy"><img data-step src="../assets/img/iep/approval-2.webp" width="695" height="601" alt="Reviewer decision" loading="lazy" hidden><img data-step src="../assets/img/iep/approval-3.webp" width="695" height="568" alt="Resubmit after rework" loading="lazy" hidden><img data-step src="../assets/img/iep/approval-4.webp" width="695" height="770" alt="Decision with full history" loading="lazy" hidden></div></div>
+  <div class="stp-side">
+    <div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div>
+    <ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>Submit</button></li><li><button type="button" data-go="1"><span>2</span>Decide</button></li><li><button type="button" data-go="2"><span>3</span>Rework</button></li><li><button type="button" data-go="3"><span>4</span>Decide with history</button></li></ol>
+    <div data-note><b>Submit</b>The author sends the report for approval with a comment.</div><div data-note hidden><b>Decide</b>The reviewer sees the request and picks one of four outcomes: approve, send for rework, return to draft, or approve provisionally.</div><div data-note hidden><b>Rework</b>The rework comment stays on top while the author resubmits.</div><div data-note hidden><b>Decide with history</b>The next decision is made with the whole thread in view.</div>
+  </div>
+</div>
+    </section>
+
+    <section class="blk" id="council">
+      <h2>Councils, before and after</h2>
+      <p class="lead tell">This is where the redesign shows best. Same kind of council, same records, same jobs.</p>
+      <div class="i-ba"><figure><figcaption>Before</figcaption><img src="../assets/img/iep/was-home.webp" width="1700" height="890" alt="Old council page with ten tabs and purple accents" class="zoomable" loading="lazy"><p>Ten tabs of equal weight. The page counts goals, terms, tasks and decisions, but doesn’t say how any of them are going.</p></figure><figure><figcaption>After</figcaption><img src="../assets/img/iep/now-home.webp" width="1700" height="1017" alt="New council page with six tabs and a summary bar" class="zoomable" loading="lazy"><p>Six tabs. The page opens on progress and what’s coming up. The counts and people stay on top in every tab.</p></figure></div>
+      <h3 class="i-h3">Ten tabs, sorted into six</h3>
+      <div class="i-sort" data-v="a">
+        <div class="top"><p>Each purple label is an old tab. Switch to see where it went.</p><div class="seg" role="group" aria-label="Old or new tabs"><button type="button" data-s="b" aria-pressed="false">Ten old tabs</button><button type="button" data-s="a" aria-pressed="true">Six new tabs</button></div></div>
+        <div class="box"><div class="i-ten i-row"><span class="i-chip" data-c="Profile">Profile</span><span class="i-chip" data-c="Dashboard">Dashboard</span><span class="i-chip" data-c="Goals">Goals</span><span class="i-chip" data-c="Terms">Terms</span><span class="i-chip" data-c="Tasks">Tasks</span><span class="i-chip" data-c="Events">Events</span><span class="i-chip" data-c="Decisions">Decisions</span><span class="i-chip" data-c="Documents">Documents</span><span class="i-chip" data-c="Members">Members</span><span class="i-chip" data-c="Communication">Communication</span></div><div class="i-slots"><div><h4>Overview</h4><div class="i-row"><span class="i-chip" data-c="Profile">Profile</span><span class="i-chip" data-c="Dashboard">Dashboard</span></div></div><div><h4>Events</h4><div class="i-row"><span class="i-chip" data-c="Events">Events</span></div></div><div><h4>Tasks</h4><div class="i-row"><span class="i-chip" data-c="Tasks">Tasks</span></div></div><div><h4>Outcomes</h4><div class="i-row"><span class="i-chip" data-c="Decisions">Decisions</span></div></div><div><h4>References</h4><div class="i-row"><span class="i-chip" data-c="Goals">Goals</span><span class="i-chip" data-c="Terms">Terms</span></div></div><div><h4>Hierarchy</h4><span class="new">New. Shows where the council sits.</span></div><div class="hd"><h4>Header, always in view</h4><div class="i-row"><span class="i-chip" data-c="Documents">Documents</span><span class="i-chip" data-c="Members">Members</span><span class="i-chip" data-c="Communication">Communication</span></div></div></div></div>
+      </div>
+      <h3 class="i-h3">The same four jobs, side by side</h3>
+      <div class="tabs" data-tabs><div class="seg" role="tablist" aria-label="Job"><button type="button" role="tab" id="jt0" aria-controls="jp0" aria-selected="true">Events</button><button type="button" role="tab" id="jt1" aria-controls="jp1" aria-selected="false" tabindex=-1>Tasks</button><button type="button" role="tab" id="jt2" aria-controls="jp2" aria-selected="false" tabindex=-1>Attendance</button><button type="button" role="tab" id="jt3" aria-controls="jp3" aria-selected="false" tabindex=-1>Signatures</button></div><div role="tabpanel" id="jp0" aria-labelledby="jt0"><div class="i-ba"><figure><figcaption>Before</figcaption><img src="../assets/img/iep/was-events.webp" width="1700" height="890" alt="Old events tab with two tall event cards" class="zoomable" loading="lazy"><p>Each event takes a tall card with five labels and three buttons. “View Agenda Meeting” appears even when it isn’t a meeting.</p></figure><figure><figcaption>After</figcaption><img src="../assets/img/iep/council.webp" width="1440" height="862" alt="New events tab with one line per event" class="zoomable" loading="lazy"><p>One line per event: when it is, who’s in it and where it stands. The other actions sit in one menu.</p></figure></div></div><div role="tabpanel" id="jp1" aria-labelledby="jt1" hidden><div class="i-ba"><figure><figcaption>Before</figcaption><img src="../assets/img/iep/was-tasks.webp" width="1700" height="890" alt="Old tasks tab with white dates on grey and orange text on orange" class="zoomable" loading="lazy"><p>White dates on grey, orange text on orange, and three buttons on every row.</p></figure><figure><figcaption>After</figcaption><img src="../assets/img/iep/now-tasks.webp" width="1700" height="1017" alt="New tasks tab with progress, dates, status and owner" class="zoomable" loading="lazy"><p>Progress, dates, status and owner read in one pass, with filters and a print button.</p></figure></div></div><div role="tabpanel" id="jp2" aria-labelledby="jt2" hidden><div class="i-ba"><figure><figcaption>Before</figcaption><img src="../assets/img/iep/was-attendance.webp" width="1700" height="888" alt="Old attendance list with tick boxes and an open comment box for every member" class="zoomable" loading="lazy"><p>A tick box and an open comment box for every member. An empty tick could mean absent, or not marked yet.</p></figure><figure><figcaption>After</figcaption><img src="../assets/img/iep/now-attendance.webp" width="1216" height="1106" alt="New attendance list with attended, absent and unmarked states" class="zoomable" loading="lazy"><p>Attended, absent and unmarked look different. Mark several people at once, and open a note only when it’s needed.</p></figure></div></div><div role="tabpanel" id="jp3" aria-labelledby="jt3" hidden><div class="i-ba"><figure><figcaption>Before</figcaption><img src="../assets/img/iep/was-approvals.webp" width="1700" height="888" alt="Old approvals tab with three buttons above the minutes document" class="zoomable" loading="lazy"><p>Three buttons above a long document. It opens without saying who has signed and who hasn’t.</p></figure><figure><figcaption>After</figcaption><img src="../assets/img/iep/now-signatures.webp" width="1216" height="996" alt="New signatures panel showing who signed, who is pending and who asked for changes" class="zoomable" loading="lazy"><p>Who signed, who’s pending and who wants a change, with their comment beside their name.</p></figure></div></div></div>
+      <p class="cap">Names and contact details in the old product are blurred.</p>
+    </section>
+
+    <section class="blk" id="live">
+      <h2>What the old one couldn’t do: run the meeting</h2>
+      <p class="lead tell">Before, a meeting was something you recorded afterwards. I designed a live mode, so minutes, votes and attendance are captured while people are still in the room.</p>
+      <div class="stp" data-steps>
+  <div class="stage zoomable" style="padding:clamp(10px,1.6vw,20px)"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img data-step src="../assets/img/iep/run-00a.webp" width="1440" height="862" alt="Event workspace before the meeting" loading="lazy"><img data-step src="../assets/img/iep/run-00b.webp" width="1440" height="862" alt="Start meeting dialog" loading="lazy" hidden><img data-step src="../assets/img/iep/run-01.webp" width="1440" height="862" alt="Meeting in run mode" loading="lazy" hidden><img data-step src="../assets/img/iep/run-01d.webp" width="1440" height="862" alt="Item description open in run mode" loading="lazy" hidden><img data-step src="../assets/img/iep/run-02.webp" width="1440" height="862" alt="Add outcome dialog" loading="lazy" hidden><img data-step src="../assets/img/iep/run-03.webp" width="1440" height="862" alt="Decision added and vote opened" loading="lazy" hidden><img data-step src="../assets/img/iep/run-04.webp" width="1440" height="862" alt="Live vote results" loading="lazy" hidden><img data-step src="../assets/img/iep/run-05.webp" width="1440" height="862" alt="Outcomes for a minute" loading="lazy" hidden><img data-step src="../assets/img/iep/run-06.webp" width="1440" height="862" alt="Attendance list" loading="lazy" hidden><img data-step src="../assets/img/iep/run-07.webp" width="1440" height="862" alt="End meeting dialog" loading="lazy" hidden></div></div></div>
+  <div class="stp-side">
+    <div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div>
+    <ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>The event workspace</button></li><li><button type="button" data-go="1"><span>2</span>Start and notify</button></li><li><button type="button" data-go="2"><span>3</span>Run mode</button></li><li><button type="button" data-go="3"><span>4</span>Context in place</button></li><li><button type="button" data-go="4"><span>5</span>Minute to outcome</button></li><li><button type="button" data-go="5"><span>6</span>A vote opens</button></li><li><button type="button" data-go="6"><span>7</span>Live results</button></li><li><button type="button" data-go="7"><span>8</span>Outcomes collect</button></li><li><button type="button" data-go="8"><span>9</span>Attendance</button></li><li><button type="button" data-go="9"><span>10</span>End and sign</button></li></ol>
+    <div data-note><b>The event workspace</b>Agenda items, minutes from earlier sessions and the members, in one place before anything starts.</div><div data-note hidden><b>Start and notify</b>Starting the meeting can notify all 15 members, with a link to join the live view, vote and follow the agenda.</div><div data-note hidden><b>Run mode</b>A timer, agenda progress and the item being discussed. The secretary types minutes as the discussion happens.</div><div data-note hidden><b>Context in place</b>The item’s description opens inside the meeting, so nobody leaves the live view to read it.</div><div data-note hidden><b>Minute to outcome</b>Any minute becomes an outcome: a decision, recommendation, approval or announcement, with an owner and whether it needs a vote.</div><div data-note hidden><b>A vote opens</b>Adding a decision opens voting. Attendees vote from their own live view.</div><div data-note hidden><b>Live results</b>Majority vote, 9 of 12 present attendees, results filling in live, with Extend or Close.</div><div data-note hidden><b>Outcomes collect</b>Decisions, recommendations and approvals gather under the minute they came from.</div><div data-note hidden><b>Attendance</b>Marked from the avatar group in the moment: attended or absent.</div><div data-note hidden><b>End and sign</b>A summary of what was captured, open votes flagged, and the minutes sent for signature.</div>
+  </div>
+</div>
+      <h3 class="i-h3">Write the minutes, or let AI draft them</h3>
+      <p>“Add Minutes” on any agenda item opens a side panel, so the meeting stays behind it. Both ways start and end in the same place.</p>
+      <div class="stp" data-steps>
+        <div class="stage zoomable" style="padding:clamp(10px,1.6vw,20px)"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="../assets/img/iep/min-1.webp" width="1920" height="1080" alt="Side panel to add minutes, with a description field and a Generate with AI button" loading="lazy" data-step><img src="../assets/img/iep/min-2.webp" width="1920" height="1080" alt="Generate minutes with AI, on the upload document tab" loading="lazy" data-step hidden><img src="../assets/img/iep/min-3.webp" width="1920" height="1080" alt="Generate minutes with AI, on the write with AI tab" loading="lazy" data-step hidden><img src="../assets/img/iep/min-4.webp" width="1920" height="1080" alt="The panel while AI drafts the minutes" loading="lazy" data-step hidden><img src="../assets/img/iep/min-5.webp" width="1920" height="1080" alt="Extracted minutes with their recommendations and decisions" loading="lazy" data-step hidden><img src="../assets/img/iep/min-6.webp" width="1920" height="1080" alt="Dialog to add an assignee and an attachment before saving" loading="lazy" data-step hidden></div></div></div>
+        <div class="stp-side"><div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div><ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>Write it, or generate it</button></li><li><button type="button" data-go="1"><span>2</span>Upload a document</button></li><li><button type="button" data-go="2"><span>3</span>Or paste the transcript</button></li><li><button type="button" data-go="3"><span>4</span>AI drafts</button></li><li><button type="button" data-go="4"><span>5</span>Review every line</button></li><li><button type="button" data-go="5"><span>6</span>Give it an owner</button></li></ol><div data-note><b>Write it, or generate it</b>Type the minute yourself, or choose “Generate with AI” beside the same field.</div><div data-note hidden><b>Upload a document</b>Drop in a PDF of the meeting and AI pulls the minutes out of it.</div><div data-note hidden><b>Or paste the transcript</b>No file? Write or paste the transcript text instead.</div><div data-note hidden><b>AI drafts</b>The uploaded file stays in view while AI works, and can be changed.</div><div data-note hidden><b>Review every line</b>Each minute keeps its recommendations and decisions. Edit or delete anything before saving.</div><div data-note hidden><b>Give it an owner</b>The last step asks for the same two things as writing by hand: an assignee and any attachment.</div></div>
+      </div>
+      <h3 class="i-h3">Then everyone signs</h3>
+      <div class="i-two">
+        <figure><div class="stage"><img src="../assets/img/iep/send-sign.webp" width="1216" height="946" alt="Panel to send the minutes to the members who attended" class="zoomable" loading="lazy"></div><p><b>Only people who attended are asked.</b> The list comes from the attendance, so the secretary doesn’t build it.</p></figure>
+        <figure><div class="stage"><img src="../assets/img/iep/sign.webp" width="856" height="750" alt="Dialog to sign the minutes by typing, drawing or uploading a signature" class="zoomable" loading="lazy"></div><p><b>Signing takes one dialog.</b> Type, draw or upload. If the minutes change, everyone signs the new version.</p></figure>
+      </div>
+    </section>
+
+    <section class="blk" id="patterns">
+      <h2>The rules that hold five modules together</h2>
+      <p class="lead tell">Five modules feel like one product only when they make the same choices. These are some of the rules I set, shown on the real screens.</p>
+      <div class="tabs i-rules" data-tabs><div class="ls" role="tablist" aria-label="Design rules"><button type="button" role="tab" id="rt0" aria-controls="rp0" aria-selected="true">Every page starts the same way</button><button type="button" role="tab" id="rt1" aria-controls="rp1" aria-selected="false" tabindex=-1>Every list uses the same row</button><button type="button" role="tab" id="rt2" aria-controls="rp2" aria-selected="false" tabindex=-1>A form looks like the finished record</button><button type="button" role="tab" id="rt3" aria-controls="rp3" aria-selected="false" tabindex=-1>An empty page shows the first step</button><button type="button" role="tab" id="rt4" aria-controls="rp4" aria-selected="false" tabindex=-1>Long work is split into named parts</button><button type="button" role="tab" id="rt5" aria-controls="rp5" aria-selected="false" tabindex=-1>A status is a word, not just a colour</button><button type="button" role="tab" id="rt6" aria-controls="rp6" aria-selected="false" tabindex=-1>The main menu never scrolls</button><button type="button" role="tab" id="rt7" aria-controls="rp7" aria-selected="false" tabindex=-1>AI drafts, a person saves</button></div><div class="pn"><div role="tabpanel" id="rp0" aria-labelledby="rt0"><h3>Every page starts the same way</h3><p>Back, the title, a summary bar, then tabs. Learn one page and you can find your way around the rest.</p><div class="fs"><figure class="fade"><figcaption>Councils</figcaption><img src="../assets/img/iep/r-head-1.webp" width="1500" height="389" alt="Council page header" class="zoomable" loading="lazy"></figure><figure class="fade"><figcaption>Assessment</figcaption><img src="../assets/img/iep/r-head-2.webp" width="1408" height="416" alt="Assessment plan header" class="zoomable" loading="lazy"></figure><figure class="fade"><figcaption>Strategic planning</figcaption><img src="../assets/img/iep/r-head-3.webp" width="1408" height="406" alt="Project header" class="zoomable" loading="lazy"></figure></div></div><div role="tabpanel" id="rp1" aria-labelledby="rt1" hidden><h3>Every list uses the same row</h3><p>What it is on the left, where it stands on the right, and any actions in one menu at the end.</p><div class="fs"><figure class=""><figcaption>Event</figcaption><img src="../assets/img/iep/r-row-1.webp" width="1500" height="113" alt="Event row" class="zoomable" loading="lazy"></figure><figure class=""><figcaption>Task</figcaption><img src="../assets/img/iep/r-row-2.webp" width="1500" height="113" alt="Task row" class="zoomable" loading="lazy"></figure><figure class=""><figcaption>Decision</figcaption><img src="../assets/img/iep/r-row-3.webp" width="1500" height="113" alt="Decision row" class="zoomable" loading="lazy"></figure><figure class=""><figcaption>Exam</figcaption><img src="../assets/img/iep/r-row-4.webp" width="1500" height="79" alt="Exam row" class="zoomable" loading="lazy"></figure></div></div><div role="tabpanel" id="rp2" aria-labelledby="rt2" hidden><h3>A form looks like the finished record</h3><p>Blue prompts mark what’s still empty. Each answer lands in the same spot, so there’s no second layout to learn.</p><div class="fs"><figure class=""><figcaption>While filling it in</figcaption><img src="../assets/img/iep/r-form-1.webp" width="870" height="336" alt="New learning outcome form with blue prompts" class="zoomable" loading="lazy"></figure><figure class=""><figcaption>Once it’s saved</figcaption><img src="../assets/img/iep/r-form-2.webp" width="1500" height="545" alt="The same learning outcome with its values filled in" class="zoomable" loading="lazy"></figure></div></div><div role="tabpanel" id="rp3" aria-labelledby="rt3" hidden><h3>An empty page shows the first step</h3><p>It says what’s missing and offers one button. Nobody lands on a blank table.</p><div class="fs"><div class="two"><figure class=""><figcaption>Learning outcomes</figcaption><img src="../assets/img/iep/r-empty-1.webp" width="672" height="480" alt="Empty state with an Add Course Learning Outcomes button" class="zoomable" loading="lazy"></figure><figure class=""><figcaption>Assessment tasks</figcaption><img src="../assets/img/iep/r-empty-2.webp" width="672" height="480" alt="Empty state with an Add Task button" class="zoomable" loading="lazy"></figure></div></div></div><div role="tabpanel" id="rp4" aria-labelledby="rt4" hidden><h3>Long work is split into named parts</h3><p>People see which part they’re in and what’s left. Pages list the parts on the left, side panels across the top.</p><div class="fs"><figure class=""><figcaption>On a page</figcaption><img src="../assets/img/iep/r-part-1.webp" width="1392" height="566" alt="Course section report with its sections listed on the left" class="zoomable" loading="lazy"></figure><figure class=""><figcaption>In a side panel</figcaption><img src="../assets/img/iep/r-part-2.webp" width="1500" height="403" alt="New KPI panel with two named steps" class="zoomable" loading="lazy"></figure></div></div><div role="tabpanel" id="rp5" aria-labelledby="rt5" hidden><h3>A status is a word, not just a colour</h3><p>The label always says what the colour means, so nobody has to guess, or see colour, to read it.</p><div class="fs"><div class="i-st4"><div><p>Done</p><div class="i-row"><img src="../assets/img/iep/s-published.webp" width="144" height="49" alt="Published" loading="lazy" style="width:97px"><img src="../assets/img/iep/s-approved.webp" width="142" height="50" alt="Approved" loading="lazy" style="width:77px"><img src="../assets/img/iep/s-signed.webp" width="132" height="54" alt="Signed" loading="lazy" style="width:71px"><img src="../assets/img/iep/s-attended.webp" width="198" height="62" alt="Attended" loading="lazy" style="width:107px"></div></div><div><p>Waiting on someone</p><div class="i-row"><img src="../assets/img/iep/s-pending.webp" width="286" height="54" alt="Pending signature" loading="lazy" style="width:154px"></div></div><div><p>Needs attention</p><div class="i-row"><img src="../assets/img/iep/s-notpub.webp" width="189" height="50" alt="Not published" loading="lazy" style="width:128px"><img src="../assets/img/iep/s-changes.webp" width="302" height="54" alt="Changes requested" loading="lazy" style="width:163px"><img src="../assets/img/iep/s-absent.webp" width="170" height="62" alt="Absent" loading="lazy" style="width:92px"></div></div><div><p>Neutral</p><div class="i-row"><img src="../assets/img/iep/s-created.webp" width="148" height="50" alt="Created" loading="lazy" style="width:80px"><img src="../assets/img/iep/s-finished.webp" width="130" height="52" alt="Finished" loading="lazy" style="width:70px"></div></div></div></div></div><div role="tabpanel" id="rp6" aria-labelledby="rt6" hidden><h3>The main menu never scrolls</h3><p>Modules that don’t fit move into one grid, with their names under the icons.</p><div class="fs"><figure class="small"><figcaption>More modules</figcaption><img src="../assets/img/iep/r-menu.webp" width="790" height="644" alt="Side menu with a grid of four more modules" class="zoomable" loading="lazy"></figure></div></div><div role="tabpanel" id="rp7" aria-labelledby="rt7" hidden><h3>AI drafts, a person saves</h3><p>AI output arrives as a list to review. Every line can be removed, and nothing is added until someone saves it.</p><div class="fs"><figure class=""><figcaption>Minutes drafted from a document</figcaption><img src="../assets/img/iep/r-ai.webp" width="1163" height="691" alt="Extracted minutes with a delete button on every line" class="zoomable" loading="lazy"></figure></div></div></div></div>
+      <h3 class="i-h3">One rule up close: where a task opens</h3>
+      <p>This is just one of them, written out in full: when to use each pattern, when not to, and an example. Designers and AI agents follow the same text.</p>
+      <div class="pick">
+        <div class="qs"><p>Pick a task from the Assessment module</p>
+          <button type="button" data-k="sp">Add a course learning outcome</button>
+          <button type="button" data-k="md">Publish results</button>
+          <button type="button" data-k="fs">Open the course section report</button>
+        </div>
+        <div>
+          <div class="ans" data-a="sp"><p class="k">Pattern</p><h3>Side panel</h3><p>The user needs the existing outcome list while filling in the form. Keeping the board visible behind the panel prevents disorientation.</p><div class="row3"><span class="on">Side panel</span><span>Modal</span><span>Full screen</span></div></div>
+          <div class="ans" data-a="md" hidden><p class="k">Pattern</p><h3>Modal</h3><p>Publishing is a consequential, one-way action. The modal makes the user confirm on purpose; the interruption is the point.</p><div class="row3"><span>Side panel</span><span class="on">Modal</span><span>Full screen</span></div></div>
+          <div class="ans" data-a="fs" hidden><p class="k">Pattern</p><h3>Full screen</h3><p>The report has five sections, each with substantial content: general info, student results, outcomes, topics not covered and the improvement plan. A panel or modal would be cramped and disjointed.</p><div class="row3"><span>Side panel</span><span>Modal</span><span class="on">Full screen</span></div></div>
+        </div>
+      </div>
+      <figure style="margin:24px 0 0"><div class="browser zoomable"><img src="../assets/img/iep/guidelines.webp" width="1950" height="546" alt="Guidelines for side panel, modal and full-screen flow" loading="lazy"></div><figcaption class="cap">The real guideline, with when to use each pattern, when not to, and an example from the Assessment module.</figcaption></figure>
+      <p class="cap">These rules also became skills that AI agents follow: <a href="naseej-design.html">AI at Naseej</a>.</p>
+    </section>
+
+    <a class="next" href="discover-admin.html"><div><span>Next case study</span><b>Discover Admin Portal</b></div><span>Configuring discovery and AI</span></a>
+  </article>
+</main>
+
+
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+
+<script>
+(()=>{const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Old tabs sliding into their new place
+const s=document.querySelector('.i-sort'),vis=()=>[...s.querySelectorAll('.i-chip')].filter(e=>e.offsetParent);
+s.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{if(s.dataset.v===b.dataset.s)return;const from={};vis().forEach(e=>from[e.dataset.c]=e.getBoundingClientRect());s.dataset.v=b.dataset.s;s.querySelectorAll('[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));if(calm)return;vis().forEach(e=>{const r=e.getBoundingClientRect(),f=from[e.dataset.c];if(f)e.animate([{transform:`translate(${f.x-r.x}px,${f.y-r.y}px)`},{transform:'none'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)'})})});
+// Mapping: drag with a mouse, or pick then place
+const m=document.querySelector('[data-map]'),msg=m.querySelector('[data-msg]'),first=[...m.querySelectorAll('.i-cs')].map(x=>x.innerHTML),name={in:'introduced',ma:'mastered',pr:'practiced'};let cur=null,ghost=null,down=null,dragged=false;
+const start='Drag or tap a course outcome, then choose where it belongs.';
+const set=el=>{cur=el;m.classList.toggle('armed',!!el);m.querySelectorAll('.i-clo').forEach(c=>c.setAttribute('aria-pressed',c===el))};
+const place=z=>{const p=z.closest('.i-plo'),box=p.querySelector('.i-cs'),k=cur.dataset.k,l=z.dataset.l,old=box.querySelector(`[data-k="${k}"]`);if(old)old.remove();const b=document.createElement('button');b.type='button';b.dataset.k=k;b.dataset.l=l;b.textContent='CLO '+k;b.setAttribute('aria-label',`Remove CLO ${k}, ${name[l]}`);box.append(b);msg.textContent=`CLO ${k} is ${name[l]} in PLO ${p.dataset.p}.`;const from=cur;set(null);from.focus({preventScroll:true})};
+const at=e=>{const z=document.elementFromPoint(e.clientX,e.clientY);return z&&z.closest('.i-z button')};
+m.querySelectorAll('.i-clo').forEach(c=>{c.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;down={x:e.clientX,y:e.clientY,c};dragged=false;e.preventDefault();c.focus({preventScroll:true})});
+c.addEventListener('click',()=>{if(dragged){dragged=false;return}if(cur===c){set(null);msg.textContent=start}else{set(c);msg.textContent=`Choose a level for CLO ${c.dataset.k}.`}})});
+addEventListener('pointermove',e=>{if(!down)return;if(!ghost){if(Math.hypot(e.clientX-down.x,e.clientY-down.y)<6)return;dragged=true;set(down.c);msg.textContent=`Drop CLO ${down.c.dataset.k} on a level.`;ghost=down.c.cloneNode(true);ghost.classList.add('i-ghost');ghost.setAttribute('aria-hidden','true');m.append(ghost)}ghost.style.left=e.clientX+'px';ghost.style.top=e.clientY+'px';const z=at(e);m.querySelectorAll('.i-z .over').forEach(x=>x!==z&&x.classList.remove('over'));z&&z.classList.add('over')});
+const end=e=>{if(!down)return;if(ghost){ghost.remove();ghost=null;const z=e.type==='pointerup'&&at(e);m.querySelectorAll('.over').forEach(x=>x.classList.remove('over'));if(z)place(z);else{set(null);msg.textContent=start}setTimeout(()=>dragged=false)}down=null};
+addEventListener('pointerup',end);addEventListener('pointercancel',end);
+m.addEventListener('click',e=>{const z=e.target.closest('.i-z button');if(z&&cur)place(z);const x=e.target.closest('.i-cs button');if(x){msg.textContent=x.textContent+' removed.';x.remove()}});
+m.addEventListener('keydown',e=>{if(e.key==='Escape'&&cur){const c=cur;set(null);msg.textContent=start;c.focus()}});
+m.querySelector('[data-reset]').onclick=()=>{set(null);m.querySelectorAll('.i-cs').forEach((x,i)=>x.innerHTML=first[i]);msg.textContent=start}})();
+</script>
+</body>
+</html>

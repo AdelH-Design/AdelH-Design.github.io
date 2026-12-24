@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pylon Customers Portal, case study by Adel Haitham</title>
+<meta name="description" content="Pylon Customers Portal: prepaid electricity, designed for the gap between paying and having power. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Pylon Customers Portal, case study by Adel Haitham">
+<meta property="og:description" content="Pylon Customers Portal: prepaid electricity, designed for the gap between paying and having power. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelh-design.github.io/work/pylon.html">
+<meta property="og:url" content="https://adelh-design.github.io/work/pylon.html">
+<meta property="og:image" content="https://adelh-design.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>.q-trio{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,32px)}
+.q-trio .phone{max-width:250px}
+.q-trio .phone:nth-child(2){transform:translateY(-24px)}
+.q-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.q-sum h2{font-size:16px;font-weight:600}
+.q-sum p{margin-top:6px;font-size:16px;color:var(--ink2);line-height:1.55}
+@media(max-width:760px){.q-sum{grid-template-columns:minmax(0,1fr)}.q-trio .phone:nth-child(3){display:none}.q-trio .phone:nth-child(2){transform:none}}
+/* journey stepper */
+.q-walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.q-walk .hold{display:grid;place-items:center}.q-walk .phone{max-width:280px}
+.q-side{display:grid;gap:16px}
+.q-side ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.q-side ol button{width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:8px;font-size:15px;color:var(--ink2);display:flex;gap:10px}
+.q-side ol button span{width:16px;color:var(--mute);font-variant-numeric:tabular-nums}
+.q-side ol button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+.q-side ol button[aria-pressed=true] span{color:var(--pin)}
+.q-side [data-note]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:16px;color:var(--ink2);min-height:8.6em}
+.q-side [data-note] b{display:block;color:var(--ink);font-weight:560;margin-bottom:4px}
+@media(max-width:760px){.q-walk{grid-template-columns:minmax(0,1fr)}}
+/* phone beside text */
+.q-pp{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.q-pp .phone{max-width:280px}
+.q-pp h3{font-size:21px;font-weight:600}
+.q-pp p{color:var(--ink2);margin-top:8px;font-size:16.5px;max-width:32em}
+@media(max-width:760px){.q-pp{grid-template-columns:minmax(0,1fr)}}
+.q-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:28px}
+.q-two figure{margin:0}
+.q-two .stage{padding-block:clamp(24px,3vw,40px) 0;overflow:hidden;height:clamp(420px,44vw,560px)}
+.q-two .phone{max-width:270px}
+.q-two figcaption{margin-top:16px;font-size:16px;color:var(--ink2)}
+.q-two figcaption b{display:block;color:var(--ink);font-size:18px;font-weight:600;margin-bottom:4px}
+@media(max-width:700px){.q-two{grid-template-columns:minmax(0,1fr)}.q-two .stage{height:480px}}
+
+/* two routes to the meter */
+.p-map{margin-top:28px;background:var(--stage);border-radius:var(--r);padding:clamp(18px,3vw,36px)}
+.p-net{display:grid;grid-template-columns:clamp(74px,14vw,132px) minmax(0,1fr) clamp(74px,14vw,132px);align-items:stretch;gap:clamp(6px,1.4vw,16px);margin-top:26px}
+.p-node{background:var(--card);border-radius:14px;box-shadow:0 0 0 1px var(--line2);display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;padding:14px 8px;font-size:15px;font-weight:560}
+.p-node svg{width:clamp(34px,5vw,54px);height:auto;stroke:var(--ink);fill:none;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.p-routes{display:grid;gap:clamp(22px,3vw,36px);padding-block:12px}
+.p-r{display:flex;align-items:center;gap:clamp(4px,1vw,10px);color:var(--mute)}
+.p-leg{flex:1;min-width:0;text-align:center;font-size:14px;line-height:1.3;color:var(--ink2)}
+.p-leg b{display:block;font-weight:560}
+.p-leg i{display:block;height:2px;margin:8px 0 0;position:relative;background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 11px);color:#BFB29C}
+.p-leg i::after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left:7px solid currentColor;border-right:0}
+.p-r .p-node{color:var(--ink);flex:none;width:clamp(66px,12vw,112px);padding:12px 6px;font-size:14px;font-weight:500}
+.p-r .p-node svg{width:clamp(28px,4vw,42px)}
+.p-net[data-s=ok] .r1 .p-leg,.p-net[data-s=slow] .r2 .p-leg{color:var(--ink)}
+.p-net[data-s=ok] .r1 i,.p-net[data-s=slow] .r2 i{color:var(--blue);background:currentColor}
+.p-net[data-s=ok] .r1 i::before,.p-net[data-s=slow] .r2 i::before{content:"";position:absolute;top:-4px;left:0;width:10px;height:10px;border-radius:50%;background:var(--blue);animation:pgo 1.9s cubic-bezier(.5,0,.4,1) infinite}
+.p-net[data-s=slow] .r2 .p-leg:last-child i::before{animation-delay:.95s}
+.p-net[data-s=slow] .r2 .p-node{box-shadow:0 0 0 2px var(--blue)}
+.p-net[data-s=ok] .r2{opacity:.5}
+.p-net[data-s=slow] .r1 i{color:#B4532A}
+@keyframes pgo{from{left:0;opacity:0}15%{opacity:1}85%{opacity:1}to{left:calc(100% - 10px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.p-leg i::before{animation:none!important;left:45%!important}}
+.p-map>p{margin-top:24px;font-size:16.5px;color:var(--ink2);max-width:42em;min-height:3.2em}
+.p-map>p b{color:var(--ink);font-weight:560}
+.p-guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:clamp(36px,4vw,52px)}
+.p-guide img{width:100%;height:auto;border-radius:12px;box-shadow:0 0 0 1px var(--line)}
+.p-guide h3{font-size:21px;font-weight:600}.p-guide p{margin-top:8px;font-size:16.5px;color:var(--ink2)}
+@media(max-width:700px){.p-guide{grid-template-columns:minmax(0,1fr)}}
+/* four failures */
+.p-four{margin-top:28px;padding:clamp(18px,2.6vw,30px);background:var(--stage);border-radius:var(--r);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,52px)}
+.p-four h3{font-size:20px;font-weight:600;line-height:1.3}
+.p-four .why{font-size:16px;color:var(--ink2);margin-top:4px;line-height:1.5;max-width:26em}
+.p-four ul{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.p-four .phone{border-radius:28px;padding:5px;max-width:230px}.p-four .phone img{border-radius:23px;display:block;height:auto}
+.p-four h4{font-size:16.5px;font-weight:600;margin-top:16px;line-height:1.3}
+.p-four li p{font-size:15.5px;color:var(--ink2);margin-top:4px;line-height:1.5}
+@media(min-width:801px){.p-four{row-gap:0}.p-four>div{display:grid;grid-row:span 3;grid-template-rows:subgrid}}
+@media(max-width:800px){.p-four{grid-template-columns:minmax(0,1fr);gap:44px}}
+/* recharge calculator */
+.p-calc{margin-top:18px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.p-calc figure{margin:0}.p-calc .phone{max-width:280px}
+.p-calc figcaption{font-size:14px;color:var(--mute);text-align:center;margin-top:12px}
+.p-live{background:var(--card);border-radius:16px;padding:clamp(18px,2.4vw,28px);box-shadow:0 0 0 1px var(--line)}
+.p-n{border-radius:10px;padding:12px 14px;font-size:15px;line-height:1.45;margin-bottom:10px;color:#33333F}
+.p-n.c{background:#E4F1FD}.p-n.d{background:#FEF3D3}
+.p-n[hidden]{display:none}
+.p-io{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);gap:10px;align-items:end;margin-top:8px}
+.p-io label{font-size:15px;font-weight:560;display:block}
+.p-io input{width:100%;margin-top:8px;height:52px;border:1.5px solid #9B9BA8;border-radius:10px;padding:0 14px;font:500 20px var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);background:#fff}
+.p-io input:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.p-io svg{width:24px;height:52px;stroke:var(--ink2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.p-min{font-size:14.5px;color:var(--ink2);margin-top:8px}.p-min.bad{color:#B3261E;font-weight:560}
+.p-sum{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line2);display:grid;gap:8px;font-size:16px}
+.p-sum div{display:flex;justify-content:space-between;color:var(--ink2)}
+.p-sum dd{margin:0;color:var(--ink);font-variant-numeric:tabular-nums}
+.p-sum .cr dd{color:#0B6BCB}
+.p-sum .tot{font-weight:600}.p-sum .tot dt{color:var(--ink)}.p-sum .tot dd{font-size:19px}
+.p-sum.off .tot dd{color:var(--mute)}
+.p-seg{margin-top:28px;flex-wrap:wrap;border-radius:14px}
+@media(max-width:800px){.p-calc{grid-template-columns:minmax(0,1fr)}.p-calc figure{order:2}}
+.p-res{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3.4vw,44px)}
+.p-res li{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
+.p-res b{font-family:var(--serif,"Crimson Text",Georgia,serif);font-weight:600;font-size:clamp(50px,5.4vw,68px);line-height:1;color:var(--blue)}
+.p-res p{margin:8px 0 20px;font-size:17px;line-height:1.45;color:var(--ink);font-weight:560}
+.p-res dl{margin:0;display:grid;gap:8px}
+.p-res dl div{display:grid;grid-template-columns:54px minmax(0,1fr);align-items:center;font-size:15px;color:var(--ink2)}
+.p-res dd{margin:0;display:flex;align-items:center;gap:10px;font-weight:560;color:var(--ink);white-space:nowrap}
+.p-res dd::before{content:"";height:26px;border-radius:5px;background:#DCCFB9;width:calc((100% - 56px)*var(--v))}
+.p-res div+div dd::before{background:var(--blue)}
+.p-res small{display:block;margin-top:12px;font-size:14px;line-height:1.45;color:var(--mute)}
+.p-tr{display:flex;gap:3px;height:64px;margin-top:18px}
+.p-tr span{display:block;border-radius:6px}
+.p-tr .x{flex:80;background:var(--blue)}.p-tr .y{flex:18;background:#8F8FFF}.p-tr .z{flex:2;background:#DCCFB9}
+.p-wait .p-key{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 32px!important;font-size:16px;color:var(--ink2)}
+.p-wait .p-key li{display:flex;align-items:baseline;gap:9px}.p-key li::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--k);flex:none}
+.p-key b{color:var(--ink);font-weight:600}
+.p-store dt{max-width:11em}
+.p-store{margin-top:clamp(48px,6vw,72px);background:var(--stage);border-radius:var(--r);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,290px);gap:clamp(24px,5vw,72px);padding:0 clamp(24px,5vw,64px);overflow:hidden;height:440px;grid-template-rows:minmax(0,1fr);align-items:center}
+.p-store .phone{align-self:start;margin-top:44px;max-width:290px}
+.p-store h3{font-size:22px;font-weight:600}.p-store p{margin-top:4px;font-size:16.5px;color:var(--ink2)}
+.p-store dl{display:flex;gap:clamp(28px,4vw,56px);margin:26px 0 30px}
+.p-store dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.p-store dd{margin:0;font-family:var(--serif,"Crimson Text",Georgia,serif);font-weight:600;font-size:clamp(52px,6vw,76px);line-height:1;color:var(--blue);white-space:nowrap}
+.p-store dd svg{width:.5em;height:.5em;margin-left:.08em;fill:currentColor;vertical-align:.12em}
+.p-store dt{font-size:16px;color:var(--ink2);margin-top:8px}
+.p-wait{margin-top:clamp(44px,6vw,68px)}.p-wait h3{font-size:21px;font-weight:600}
+.p-wait ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px}
+.p-wait li{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;gap:16px;font-size:16px;color:var(--ink2)}
+.p-wait i{display:flex;align-items:center;height:44px;font-style:normal;font-weight:560;color:var(--ink);white-space:nowrap}
+.p-wait i::before{content:"";height:100%;border-radius:8px;flex:none}
+.p-wait .a i::before{width:calc(100% - 110px);background:#DCCFB9;margin-right:14px}
+.p-wait .b i::before{width:max(5px,calc((100% - 110px)*3/120));background:var(--blue);margin-right:14px;border-radius:3px}
+.p-plat{margin-top:clamp(36px,5vw,52px);padding-top:22px;border-top:1px solid var(--line2);font-size:17px;line-height:1.55;color:var(--ink2);max-width:42em}
+@media(max-width:800px){.p-store{grid-template-columns:minmax(0,1fr);height:auto;grid-template-rows:none;padding:28px 22px 0;gap:30px}.p-store .phone{margin:0 auto;height:300px;overflow:hidden;border-bottom-left-radius:0;border-bottom-right-radius:0;padding-bottom:0}.p-wait li{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(min-width:801px) and (max-width:1240px){.p-res b{font-size:42px;white-space:nowrap}.p-store{grid-template-columns:minmax(0,1fr) minmax(0,240px);padding-inline:32px;gap:28px}.p-store dd{font-size:46px}.p-store dl{gap:28px}}
+@media(max-width:800px){.p-res{grid-template-columns:minmax(0,1fr)}.p-res li{padding-bottom:40px}.p-tr{height:52px}}
+.pp-gap{margin-top:clamp(40px,6vw,64px)}
+.scrollhint{font-size:14px;color:var(--mute);text-align:center;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#gap">Paid, but no power</a></li>
+      <li><a href="#carry">Carry it by card</a></li>
+      <li><a href="#fails">Four ways to fail</a></li>
+      <li><a href="#money">The recharge math</a></li>
+      <li><a href="#time">Credit as time</a></li>
+      <li><a href="#access">Before sign-in</a></li>
+      <li><a href="#brands">One app, many brands</a></li>
+      <li><a href="#impact">Impact</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>Pylon Customers Portal</h1>
+      <p class="sub">Prepaid electricity, designed for the gap between paying and having power.</p>
+      <p class="intro tell">Pylon builds the software behind electricity and water meters, with <a href="https://techcrunch.com/2022/04/12/egypts-pylon-gets-19m-to-scale-software-for-water-and-electricity-distribution-companies" target="_blank" rel="noopener">more than a million of them on its platform by 2022</a>. This is the app residents use: to recharge, pay bills, and understand the box on the wall.</p>
+      <dl class="facts">
+        <div><dt>Company</dt><dd>Pylon, YC-backed</dd></div>
+        <div><dt>Role</dt><dd>Senior Product Designer</dd></div>
+        <div><dt>Live</dt><dd><a href="https://play.google.com/store/apps/details?id=com.pylon.customers.mc" target="_blank" rel="noopener">Google Play, 5K+</a></dd></div>
+        <div><dt>Scope</dt><dd>58 screens, five flows</dd></div>
+        <div><dt>Languages</dt><dd>Arabic and English</dd></div>
+      </dl>
+      <div class="stage"><div class="q-trio">
+        <div class="phone"><img class="zoomable" src="../assets/img/pylon/app/pending.webp" width="780" height="1688" alt="Home with a pending recharge and a transfer button"></div>
+        <div class="phone"><img class="zoomable" src="../assets/img/pylon/app/transfer.webp" width="780" height="1688" alt="Transfer charge to card"></div>
+        <div class="phone"><img class="zoomable" src="../assets/img/pylon/app/ok.webp" width="780" height="1688" alt="Charge transferred successfully"></div>
+      </div></div>
+      <div class="q-sum">
+        <div><h2>The problem</h2><p>Three in four people still recharged at a kiosk, because they left with the charge on their card. In the app, it could take two hours to reach the meter.</p></div>
+        <div><h2>The decision</h2><p>Treat the late recharge as a main flow, not an error. The phone writes the charge to the meter card, and you carry it over yourself.</p></div>
+        <div><h2>The result</h2><p>Support calls about late charges fell from 36 to 8 per 100 people, and app recharging grew from 24% to over 70%.</p></div>
+      </div>
+    </header>
+
+    <section class="blk" id="gap">
+      <h2>Paying isn’t the same as having power</h2>
+      <p class="lead tell">In most apps the job ends at “payment successful”. Here that’s the halfway point: the money moves on a phone, but the electricity is in a meter that may be out of reach.</p>
+      <div class="p-map" id="pmap">
+        <div class="seg" role="group" aria-label="Network condition"><button type="button" data-s="ok" aria-pressed="false">The network works</button><button type="button" data-s="slow" aria-pressed="true">The network is slow</button></div>
+        <div class="p-net" data-s="slow">
+          <div class="p-node"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="4" width="22" height="40" rx="4.5"/><path d="M21 39h6"/></svg>Phone</div>
+          <div class="p-routes">
+            <div class="p-r r1"><div class="p-leg"><b>Over the network</b>up to 2 hours<i></i></div></div>
+            <div class="p-r r2"><div class="p-leg"><b>Tap</b>2–3 min<i></i></div><div class="p-node"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="11" width="38" height="26" rx="4"/><rect x="11" y="18" width="8" height="6.5" rx="1.2"/><path d="M11 31h20"/></svg>Card</div><div class="p-leg"><b>Carry</b>by hand<i></i></div></div>
+          </div>
+          <div class="p-node"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="5" width="34" height="38" rx="4"/><rect x="13" y="11" width="22" height="10" rx="1.5"/><path d="M25.5 25l-5 7h6l-3 6"/></svg>Meter</div>
+        </div>
+        <p aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="blk" id="carry">
+      <h2>When the signal is slow, carry the charge yourself</h2>
+      <p class="lead tell">People trusted the kiosk for one reason: they left with the charge on their card. So the app does the same, using the phone in their hand.</p>
+      <div class="q-walk stage" data-steps>
+        <div class="hold"><div class="phone" data-step><img class="zoomable" src="../assets/img/pylon/app/pending.webp" width="780" height="1688" alt="App screen: The notice on home" style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/pylon/app/blocked.webp" width="780" height="1688" alt="App screen: Trying to pay again" loading=lazy style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/pylon/app/transfer.webp" width="780" height="1688" alt="App screen: Ready to transfer" loading=lazy style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/pylon/app/scan.webp" width="780" height="1688" alt="App screen: Writing to the card" loading=lazy style="border-radius:31px"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/pylon/app/ok.webp" width="780" height="1688" alt="App screen: Done, almost" loading=lazy style="border-radius:31px"></div></div>
+        <div class="q-side">
+          <div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div>
+          <ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>The notice on home</button></li><li><button type="button" data-go="1"><span>2</span>Trying to pay again</button></li><li><button type="button" data-go="2"><span>3</span>Ready to transfer</button></li><li><button type="button" data-go="3"><span>4</span>Writing to the card</button></li><li><button type="button" data-go="4"><span>5</span>Done, almost</button></li></ol>
+          <div data-note><b>Offer the way out where the worry starts</b>The last recharge will arrive within two hours. If you’d rather not wait, one button moves it to your card.</div><div data-note hidden><b>Stop a second payment, and say why</b>When the credit doesn’t show up, it’s tempting to pay twice. The app holds the next recharge until this one lands, and offers the card instead.</div><div data-note hidden><b>Tell people what to do with their hands</b>The amount, where to hold the card, and which button to press. Nothing else on the screen.</div><div data-note hidden><b>Set the wait honestly</b>Up to two minutes, and don’t remove the card. A vague spinner would have people lifting it too early.</div><div data-note hidden><b>Finish at the meter, not in the app</b>The last instruction is a physical one: put the card on your meter. That’s when the power is really topped up.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk" id="fails">
+      <h2>“Something went wrong” wasn’t good enough</h2>
+      <p class="lead tell">A plastic card held against a phone can fail for four different reasons, and each has a different fix. So there are four messages, and the buttons change with the fix.</p>
+      <div class="p-four">
+        <div><h3>Fix it on the spot</h3><p class="why">The card is in your hand, so one tap goes straight back to scanning.</p><ul><li><div class="phone"><img class="zoomable" src="../assets/img/pylon/app/f-card.webp" width="780" height="1688" alt="Transfer failed: Wrong card" loading=lazy></div><h4>Wrong card</h4><p>It names the meter, so anyone holding several cards can find the right one.</p></li><li><div class="phone"><img class="zoomable" src="../assets/img/pylon/app/f-read.webp" width="780" height="1688" alt="Transfer failed: Card can’t be read" loading=lazy></div><h4>Card can’t be read</h4><p>Reposition it first. If it keeps failing, the card may be damaged and need replacing.</p></li></ul></div>
+        <div><h3>Go to the meter first</h3><p class="why">Retrying right away would only fail again, so the button says what has to happen before it.</p><ul><li><div class="phone"><img class="zoomable" src="../assets/img/pylon/app/f-data.webp" width="780" height="1688" alt="Transfer failed: Card is out of date" loading=lazy></div><h4>Card is out of date</h4><p>Tap it on the meter to refresh it, then come back.</p></li><li><div class="phone"><img class="zoomable" src="../assets/img/pylon/app/f-loaded.webp" width="780" height="1688" alt="Transfer failed: Card already has a charge" loading=lazy></div><h4>Card already has a charge</h4><p>Use the charge that’s on it first, then come back for the new one.</p></li></ul></div>
+      </div>
+      <p class="cap">“Do This Later” leads back to home, where the pending charge is still waiting.</p>
+    </section>
+
+    <section class="blk" id="money">
+      <h2>What you pay and what you get are different numbers</h2>
+      <p class="lead tell">Old dues come off a recharge. Leftover credit gets added to it. The screen shows both amounts side by side and lets you type in either one. Pick a situation and try it.</p>
+      <div class="seg p-seg" role="group" aria-label="Meter situation" id="pseg"></div>
+      <div class="p-calc stage">
+        <figure><div class="phone"><img id="pshot" class="zoomable" src="../assets/img/pylon/app/r-less.webp" width="780" height="1688" alt="Real recharge screen for this situation" loading="lazy"></div><figcaption>The screen as designed</figcaption></figure>
+        <div class="p-live" id="plive">
+          <p class="p-n c"></p><p class="p-n d"></p>
+          <div class="p-io">
+            <label>Amount to pay<input id="p-pay" inputmode="decimal" autocomplete="off"></label>
+            <svg viewBox="0 0 24 52" aria-hidden="true"><path d="M4 22h15l-4-4M20 30H5l4 4"/></svg>
+            <label>Net charge<input id="p-net" inputmode="decimal" autocomplete="off"></label>
+          </div>
+          <p class="p-min" aria-live="polite"></p>
+          <dl class="p-sum"></dl>
+        </div>
+      </div>
+      <p class="cap">Built from the rules in the five recharge screens, with the 1.5 EGP fee they show.</p>
+    </section>
+
+    <section class="blk" id="time">
+      <h2>Credit as time, not money</h2>
+      <p class="lead tell">“583 EGP” doesn’t tell you if you’re fine. “Enough for about 10 days” does. Running out was common: 39% of homes hit zero credit in a month.</p>
+      <div class="annorow phonerow" data-anno style="margin-top:28px">
+        <div class="phone"><div class="anno zoomable" data-full="../assets/img/pylon/app/home-full.webp"><img src="../assets/img/pylon/app/home.webp" width="780" height="1688" alt="Home screen" style="border-radius:31px" loading="lazy">
+          <span class="pin" data-n="1" style="left:48%;top:22.6%">1</span>
+          <span class="pin" data-n="2" style="left:88%;top:22.6%">2</span>
+          <span class="pin" data-n="3" style="left:91%;top:32.1%">3</span>
+          <span class="pin" data-n="4" style="left:41%;top:8.6%">4</span>
+        </div></div>
+        <ol class="notes">
+          <li data-n="1"><span><b>Days left, under the balance</b>With the last meter reading right below it, so you know how fresh the number is.</span></li>
+          <li data-n="2"><span><b>Tariff step, with its price</b>Step 2 at 1.2 EGP per kWh, so a higher bill has an explanation.</span></li>
+          <li data-n="3"><span><b>One primary action</b>Recharge balance. Everything else is information.</span></li>
+          <li data-n="4"><span><b>Switch meters</b>Electricity and water, or more than one unit.</span></li>
+        </ol>
+      </div>
+      <div class="q-two" style="margin-top:clamp(40px,6vw,64px)">
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/pylon/app/notif.webp" width="780" height="1688" alt="Notifications: credit for one day left, high consumption, due payments, outage" loading=lazy></div></div><figcaption><b>A warning while there’s still time</b>“Sufficient for only one day’s usage” arrives before the lights go, next to outages, dues and unusually high use.</figcaption></figure>
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/pylon/app/threshold.webp" width="780" height="1688" alt="Notification settings with a credit threshold and SMS" loading=lazy></div></div><figcaption><b>You decide what “low” means</b>Set your own threshold and get it by SMS too, for the person who pays but isn’t the one with the app open.</figcaption></figure>
+      </div>
+      <div class="p-guide">
+        <img class="zoomable" src="../assets/img/pylon/app/guide-card.webp" width="716" height="464" alt="Meter guide entry: screen 19.0.0 shows the remaining credit, with a photo of the meter display" loading="lazy">
+        <div><h3>The meter shows it too, in code</h3><p>On the box itself, remaining credit is screen 19.0.0. A guide in the app matches a photo of the real display with what it means, and does the same for errors, so “my meter says something strange” has an answer before a support call.</p></div>
+      </div>
+    </section>
+
+    <section class="blk" id="access">
+      <h2>Keep the lights on before you sign in</h2>
+      <p class="lead tell">Nobody should have to remember a password in a dark flat. The login screen doubles as a front door to the urgent tasks.</p>
+      <div class="annorow phonerow" data-anno style="margin-top:28px">
+        <div class="phone"><div class="anno zoomable" data-full="../assets/img/pylon/app/login.webp"><img src="../assets/img/pylon/app/login.webp" width="780" height="1688" alt="Login screen" style="border-radius:31px" loading="lazy">
+          <span class="pin" data-n="1" style="left:10%;top:64.5%">1</span>
+          <span class="pin" data-n="2" style="left:96%;top:47.6%">2</span>
+          <span class="pin" data-n="3" style="left:77%;top:10.4%">3</span>
+        </div></div>
+        <ol class="notes">
+          <li data-n="1"><span><b>Recharge, bills, requests, support</b>All work without an account. Recharging needs only a client code and a meter code, so someone else can do it for you.</span></li>
+          <li data-n="2"><span><b>Fingerprint sign-in</b>One tap, right beside the main button.</span></li>
+          <li data-n="3"><span><b>Arabic from the first screen</b>The language switch sits here, not in settings.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="blk" id="brands">
+      <h2>One app, many brands, two ways to pay</h2>
+      <p class="lead tell">Residents know their developer’s name, not Pylon’s. So the developer’s logo leads, and the top of home changes with how the home is billed. Everything below it is shared.</p>
+      <div class="q-two">
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/pylon/app/home.webp" width="780" height="1688" alt="Prepaid home for a MIDAR development" loading=lazy></div></div><figcaption><b>Prepaid: how long will it last?</b>Credit, days left and Recharge. Shown for MIDAR.</figcaption></figure>
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/pylon/app/postpaid.webp" width="780" height="1688" alt="Postpaid home for an El Mostakbal development" loading=lazy></div></div><figcaption><b>Postpaid: what do I owe?</b>The bill, its details and Pay. Shown for El Mostakbal.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="blk" id="impact">
+      <h2>The app became the way people recharge</h2>
+      <p class="lead">Six months after release, compared with before.</p>
+      <ul class="p-res">
+        <li><b>78%</b><p>fewer support calls about late charges</p><dl><div><dt>Before</dt><dd style="--v:1">36</dd></div><div><dt>After</dt><dd style="--v:0.2222222222222222">8</dd></div></dl><small>Calls per 100 people whose charge hadn’t arrived within 2 hours</small></li>
+        <li><b>Nearly 3×</b><p>more people recharging in the app</p><dl><div><dt>Before</dt><dd style="--v:0.34285714285714286">24%</dd></div><div><dt>After</dt><dd style="--v:1">70%+</dd></div></dl><small>Share of people who recharge in the app instead of at a kiosk</small></li>
+        <li><b>69%</b><p>fewer homes running out of credit</p><dl><div><dt>Before</dt><dd style="--v:1">39%</dd></div><div><dt>After</dt><dd style="--v:0.3076923076923077">12%</dd></div></dl><small>Homes reaching zero credit in a month</small></li>
+      </ul>
+      <div class="p-wait">
+        <h3>98 of 100 card transfers get there</h3>
+        <div class="p-tr" role="img" aria-label="80 succeed first time, 18 succeed after following the message, 2 do not"><span class="x"></span><span class="y"></span><span class="z"></span></div>
+        <ul class="p-key"><li style="--k:var(--blue)"><span><b>80</b> on the first try</span></li><li style="--k:#8F8FFF"><span><b>18</b> after following the message on screen</span></li><li style="--k:#DCCFB9"><span><b>2</b> don’t</span></li></ul>
+      </div>
+      <div class="p-wait">
+        <h3>A late charge, from 2 hours to 3 minutes</h3>
+        <ul><li class="a"><span>Over the network</span><i>2 hours</i></li><li class="b"><span>Onto the card</span><i>2–3 minutes</i></li></ul>
+        <p class="cap">Longest wait in each case, drawn to scale. Basements, garages and areas with weak coverage wait the longest.</p>
+      </div>
+      <div class="p-store">
+        <div><h3>Circuit on Google Play</h3><p>The app for residents of Mostakbal City.</p>
+          <dl><div><dt>people use it every month, out of 6,500 residents</dt><dd>4,300+</dd></div><div><dt>store rating, 5K+ installs</dt><dd>4.4<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.6 7.2.8-5.4 4.8 1.6 7.1L12 17.6 5.6 21.300l1.600-7.100L1.800 9.400 9 8.600z"/></svg></dd></div></dl>
+          <a class="btn dark" href="https://play.google.com/store/apps/details?id=com.pylon.customers.mc" target="_blank" rel="noopener">See it on Google Play</a></div>
+        <div class="phone"><img class="zoomable" src="../assets/img/pylon/app/postpaid.webp" width="780" height="1688" alt="Home screen for El Mostakbal residents" loading=lazy></div>
+      </div>
+    </section>
+
+    <a class="next" href="qardy.html"><div><span>Next case study</span><b>Qardy Customer Portal</b></div><span>Business financing, app and web</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+(()=>{
+const m=document.getElementById('pmap'),n=m.querySelector('.p-net'),t=m.querySelector(':scope>p'),bs=[...m.querySelectorAll('[data-s]')].filter(b=>b.tagName==='BUTTON');
+const T={ok:'<b>On a good day</b> the charge reaches the meter by itself, and the card stays in the drawer.',slow:'<b>On a bad day</b> the app doesn’t ask you to wait two hours. Tap the card on your phone, walk to the meter, and the charge arrives with you.'};
+const set=s=>{n.dataset.s=s;t.innerHTML=T[s];bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s))};
+bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.s)));set('slow');
+})();
+(()=>{
+const S=[['Nothing extra',0,0,50,'r-none'],['Dues only',0,300,350,'r-dues'],['Credit only',500,0,50,'r-credit'],['Credit below dues',200,300,150,'r-less'],['Credit above dues',500,300,50,'r-more']];
+const FEE=1.5,L=document.getElementById('plive'),seg=document.getElementById('pseg'),shot=document.getElementById('pshot');
+const pay=document.getElementById('p-pay'),net=document.getElementById('p-net'),nc=L.querySelector('.p-n.c'),nd=L.querySelector('.p-n.d'),mn=L.querySelector('.p-min'),sum=L.querySelector('.p-sum');
+const num=v=>{const x=parseFloat(String(v).replace(/[^0-9.]/g,''));return isFinite(x)?Math.min(x,99999):0},f=x=>(+x.toFixed(2)).toLocaleString('en-US')+' EGP';
+let k=3,p=0;
+function draw(from){const[,c,d]=S[k],min=Math.max(1,d-c+1),g=p+c-d,bad=p<min;
+  if(from!=='pay')pay.value=+p.toFixed(2);if(from!=='net')net.value=+Math.max(0,g).toFixed(2);
+  nc.hidden=!c;nd.hidden=!d;nc.innerHTML=`<b>${c} EGP</b> of credit will be added to your next recharge.`;nd.innerHTML=`<b>${d} EGP</b> in due payments must be paid with your next recharge.`;
+  mn.textContent=bad?`Pay at least ${f(min)} to cover this meter.`:`Minimum ${f(min)}`;mn.classList.toggle('bad',bad);sum.classList.toggle('off',bad);
+  sum.innerHTML=`<div><dt>Net charge</dt><dd>${f(Math.max(0,g))}</dd></div>`+(d?`<div><dt>Due payments</dt><dd>${f(d)}</dd></div>`:'')+(c?`<div class="cr"><dt>Credit</dt><dd>−${f(c)}</dd></div>`:'')+`<div><dt>Taxes and fees</dt><dd>${f(FEE)}</dd></div><div class="tot"><dt>Total</dt><dd>${bad?'–':f(p+FEE)}</dd></div>`}
+const go=i=>{k=i;p=S[i][3];shot.src='../assets/img/pylon/app/'+S[i][4]+'.webp';shot.alt='Real recharge screen: '+S[i][0].toLowerCase();[...seg.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));draw()};
+S.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.textContent=s[0];b.onclick=()=>go(i);seg.append(b)});
+pay.addEventListener('input',()=>{p=num(pay.value);draw('pay')});
+net.addEventListener('input',()=>{const[,c,d]=S[k];p=Math.max(0,num(net.value)+d-c);draw('net')});
+go(3);
+})();
+</script>
+</body>
+</html>

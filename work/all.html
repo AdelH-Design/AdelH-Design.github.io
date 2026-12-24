@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All case studies, Adel Haitham</title>
+<meta name="description" content="Every case study by Adel Haitham, senior product designer, filterable by what you are hiring for, industry, market and platform.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="All case studies, Adel Haitham">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelh-design.github.io/work/all.html">
+<meta property="og:url" content="https://adelh-design.github.io/work/all.html">
+<meta property="og:image" content="https://adelh-design.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+.serif{font-family:var(--serif);font-weight:600;letter-spacing:-.012em}
+.top{padding-block:clamp(32px,5vw,64px) clamp(24px,2.4vw,32px)}
+.top h1{font-size:clamp(40px,5vw,68px);line-height:1.02}
+.top p{margin-top:14px;font-size:17px;color:var(--ink2);max-width:40em}
+.back{display:inline-flex;align-items:center;gap:6px;margin-bottom:28px;font-size:15px;color:var(--ink2);text-decoration:none;padding:7px 14px 7px 10px;border-radius:999px;box-shadow:inset 0 0 0 1px rgb(74 75 94/.22);transition:color .15s,box-shadow .15s}
+.back svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.back:hover{color:var(--ink);box-shadow:inset 0 0 0 1px rgb(74 75 94/.45)}.back:hover svg{transform:translateX(-2px)}
+.back:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.bar #count{margin-left:auto;font-size:15px;color:var(--ink2)}
+.dd{position:relative}
+.dd-b{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 16px;border-radius:999px;border:1px solid var(--line2);background:var(--card);font-size:15px;color:var(--ink);transition:border-color .15s}
+.dd-b svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.dd-b[aria-expanded=true] svg{transform:rotate(180deg)}
+.dd-b:hover,.dd-b[aria-expanded=true]{border-color:var(--ink)}
+.dd-b:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.dd-b .n{display:grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--ink);color:#fff;font-size:12px;font-weight:500}
+.dd-b .n[hidden]{display:none}
+.dd.main .dd-b{background:var(--ink);border-color:var(--ink);color:#fff}
+.dd.main .dd-b .n{background:var(--blue)}
+.dd.main .dd-b:hover{background:var(--blue);border-color:var(--blue)}
+.dd-m{position:absolute;left:0;top:calc(100% + 8px);z-index:20;min-width:250px;padding:6px;border-radius:14px;background:var(--card);border:1px solid var(--line2);box-shadow:0 18px 40px -16px rgb(22 22 43/.3);display:grid}
+.dd-m[hidden]{display:none}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;font-size:15px;color:var(--ink)}
+.opt::before{content:"";flex:none;width:16px;height:16px;border-radius:5px;border:1.5px solid var(--line2);background:#fff center/12px no-repeat}
+.opt[aria-checked=true]::before{background-color:var(--blue);border-color:var(--blue);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.2' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.opt i{margin-left:auto;font-style:normal;font-size:12.5px;color:var(--mute);font-variant-numeric:tabular-nums}
+.opt:hover,.opt:focus-visible{background:var(--bg);outline:none}
+.opt.zero{opacity:.45}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.act[hidden]{display:none}
+.act .tk{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px 0 12px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:14px}
+.act .tk::after{content:"";width:10px;height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 2l6 6M8 2 2 8' stroke='%232727FF' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.act .tk:hover{background:#DCDCFF}
+.act .tk:focus-visible,.act .clr:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.act .clr{all:unset;cursor:pointer;margin-left:4px;font-size:14px;color:var(--ink2);text-decoration:underline;text-underline-offset:3px}
+.grid{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,40px) clamp(20px,2.5vw,32px)}
+.ac[hidden]{display:none}
+.case{text-decoration:none;display:block;color:inherit}
+.case .stage{aspect-ratio:4/3;padding:0;overflow:hidden;display:grid;place-items:center;transition:background .2s}
+a.case:hover .stage{background:#E8DECC}
+.case h3{font-size:21px;font-weight:600;letter-spacing:-.02em;margin-top:16px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+a.case:hover h3 b{color:var(--blue)}
+.case h3 b{font-weight:600;transition:color .15s}
+.case h3 small{font-size:14px;font-weight:400;color:var(--mute);letter-spacing:0;white-space:nowrap}
+.case .role{font-size:14px;color:var(--mute);margin-top:2px}
+.case p{color:var(--ink2);margin-top:8px;font-size:15.5px}
+.ac .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.ac .tags span{font-size:12.5px;color:var(--ink2);border:1px solid var(--line2);border-radius:999px;padding:3px 10px;background:var(--card);transition:background .15s,color .15s,border-color .15s}
+.case .mt{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:12px;font-size:13.5px;color:var(--mute)}
+.case .mt span.hit{color:var(--blue);font-weight:560}
+.ac .tags span.hit{background:var(--blue-soft);border-color:#C9C9FF;color:var(--blue)}
+.req{font-size:14px;color:var(--mute);margin-top:10px}.req a{color:var(--blue)}
+.empty{padding:48px 0;text-align:center;color:var(--ink2)}
+.empty[hidden]{display:none}
+.empty button{all:unset;cursor:pointer;color:var(--blue)}
+.bottom{padding-block:clamp(56px,7vw,96px)}
+.c-medad{position:relative;width:100%;height:100%}
+.c-medad .browser{position:absolute;left:7%;top:11%;width:78%}
+.c-medad .drawer{position:absolute;right:6%;bottom:-6%;width:27%}
+.c-iep .modal{position:absolute;right:5%;bottom:6%;width:36%;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px -16px rgb(0 0 0/.35),0 0 0 1px rgb(0 0 0/.06);background:#fff}
+.c-iep .modal img{display:block;width:100%;height:auto}
+.c-aspire{width:88%}
+.c-aspire .browser{box-shadow:var(--shadow)}
+.c-pylon{display:flex;gap:4%;align-items:center;justify-content:center;width:100%;padding:0 8%}
+.c-pylon .phone{max-width:none;padding:4px;border-radius:22px}
+.c-pylon .phone img{border-radius:18px}
+.c-pylon .phone:nth-child(2){transform:translateY(-7%)}
+.c-qd{position:relative;width:100%;height:100%}
+.c-qd .browser{position:absolute;left:7%;top:15%;width:76%}
+.c-qd .phone{position:absolute;right:7%;top:12%;width:27%;max-width:none;margin:0;padding:1%;border-radius:clamp(12px,1.7vw,22px)}
+.c-qd .phone img{border-radius:clamp(10px,1.4vw,18px);display:block;height:auto}
+
+.nz{background:var(--stage);border-radius:10px;min-height:190px;display:grid;grid-template-columns:1fr 18px 1fr 18px 1.15fr 18px 1fr;align-items:center;gap:6px;padding:22px 18px}
+.nz-s{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0}
+.nz-b{width:100%;max-width:120px;height:96px;border-radius:8px;background:var(--card);border:1px solid var(--line2);padding:10px;position:relative}
+.nz-l{font-size:12px;color:var(--mute);white-space:nowrap}
+.nz-ar{height:1px;background:var(--line2);position:relative}
+.nz-ar::after{content:"";position:absolute;right:-1px;top:-3px;border:3.5px solid transparent;border-left:5px solid var(--line2);border-right:0}
+.nz-ds{display:grid;grid-template-rows:auto 1fr auto auto;gap:6px}
+.nz-ds .sw{display:flex;gap:4px}.nz-ds .sw i{width:12px;height:12px;border-radius:50%;background:var(--ink)}.nz-ds .sw i:nth-child(2){background:var(--blue)}.nz-ds .sw i:nth-child(3){background:var(--blue-soft);box-shadow:inset 0 0 0 1px #D2D2FF}.nz-ds .sw i:nth-child(4){background:var(--bg);box-shadow:inset 0 0 0 1px var(--line2)}
+.nz-ds .aa{font-size:22px;line-height:1;color:var(--ink)}
+.nz-ds .bt{width:56%;height:10px;border-radius:5px;background:var(--blue)}
+.nz-ds .in{height:10px;border-radius:3px;border:1px solid var(--line2)}
+.nz-sk{display:flex;flex-direction:column;gap:7px;font:500 10.5px/1 var(--mono,'JetBrains Mono',monospace);color:var(--ink)}
+.nz-sk b{font-weight:500;color:var(--mute)}.nz-sk b::before{content:"# "}
+.nz-sk i{height:4px;border-radius:2px;background:var(--line2);width:88%}.nz-sk i:nth-of-type(2){width:66%}.nz-sk i.u{background:var(--blue);width:76%}.nz-sk i:nth-of-type(4){width:52%}
+.nz-dr{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:6px;max-width:140px}
+.nz .scr{display:block;border-radius:3px;background:var(--card);border:1px solid var(--line2);position:relative;overflow:hidden;transition:border-color .3s,transform .3s}
+.nz .scr::before{content:"";position:absolute;left:0;right:0;top:0;height:22%;background:var(--line)}
+.nz .scr::after{content:"";position:absolute;left:18%;right:28%;top:42%;height:2px;background:var(--line2);box-shadow:0 6px 0 var(--line2)}
+.nz-dr .scr{background:var(--bg)}
+.nz-pk{display:grid;place-items:center;padding:14px 18px}
+.nz-pk .scr{width:100%;height:100%;border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
+.nz-pk .scr::before{background:var(--blue)}.nz-pk .scr::after{background:#C9C9FF;box-shadow:0 6px 0 #C9C9FF}
+.nz-pk .ck{position:absolute;right:-7px;top:-7px;width:20px;height:20px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.3 2.3 4.7-5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/80% no-repeat;box-shadow:0 0 0 3px var(--card);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+@media(max-width:520px){.nz{grid-template-columns:1fr 1fr;row-gap:18px}.nz-ar{display:none}}
+/* before and beside: one scrolling row */
+.cases .grp-x{align-items:center}
+.grp-act{display:flex;align-items:center;gap:8px}
+.rw-b{all:unset;box-sizing:border-box;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line2);cursor:pointer;color:var(--ink);transition:border-color .15s,opacity .15s}
+.rw-b svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rw-b:hover{border-color:var(--ink)}.rw-b:disabled{opacity:.35;cursor:default;border-color:var(--line2)}
+.rw-b:focus-visible,.all-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.all-btn{margin-left:6px;display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff;font-size:14.5px;text-decoration:none;transition:background .15s}
+.cases .grp .all-btn{color:#fff}
+.all-btn:hover{background:var(--blue)}
+.row-x{grid-column:1/-1;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 2 * clamp(20px,2.5vw,32px)) / 2.35);gap:clamp(20px,2.5vw,32px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:-8px;padding-bottom:4px}
+.row-x::-webkit-scrollbar{display:none}
+.row-x>.case{scroll-snap-align:start}
+.kz-case .stage .kz-mark{width:100%;height:100%;min-height:0;border-radius:0;background:none}
+.kz-case .tags a{color:var(--blue);text-decoration:none}
+@media(max-width:760px){.row-x{grid-auto-columns:84%;margin-inline:calc(-1 * var(--g));padding-inline:var(--g);scroll-padding-inline:var(--g)}.rw-b{display:none}}
+.more{grid-template-columns:minmax(0,1fr)}
+.more .tile{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,40px)}
+@media(max-width:760px){.more .tile{grid-template-columns:minmax(0,1fr)}}
+
+.kz-mark{background:var(--stage);border-radius:10px;min-height:190px;display:grid;place-content:center;text-align:center;gap:4px}
+.kz-mark b{font-size:28px;font-weight:600;letter-spacing:-.02em}
+.kz-mark span{font-size:14px;color:var(--mute)}
+
+.kz-mark{width:100%;height:100%;min-height:0;background:none}
+.nz{width:100%;height:100%;min-height:0;background:none;padding:14px 12px;gap:4px;grid-template-columns:1fr 10px 1fr 10px 1.15fr 10px 1fr}
+.nz .nz-b{height:76px;padding:7px}
+.nz .nz-sk{font-size:9px;gap:6px}.nz .nz-ds .aa{font-size:17px}.nz .nz-ds .sw i{width:9px;height:9px}
+.nz .nz-dr{gap:4px}.nz .nz-pk{padding:10px 12px}
+.nz-l{font-size:11px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.bar #count{margin:6px 0 0}.dd{position:static}.bar{position:relative}.dd-m{left:0;right:0;min-width:0}.grid{grid-template-columns:minmax(0,1fr)}}
+
+/* grouped by company: every company takes the full width */
+.cos{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(48px,5vw,72px);margin-top:clamp(28px,3vw,44px)}
+.co{min-width:0}.co[hidden]{display:none}
+.co>header{border-top:1px solid var(--line2);padding-top:16px}
+.co>header h2{font-size:clamp(26px,2.3vw,32px);line-height:1.15}.co>header p{margin-top:2px;font-size:15px;color:var(--mute)}
+/* two tags, the rest behind +N */
+.ac .tags{position:relative}
+.tg-b{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:4px;font-size:12.5px;line-height:inherit;color:var(--ink2);border:1px solid var(--line2);border-radius:999px;padding:3px 8px 3px 10px;background:var(--card);-webkit-tap-highlight-color:transparent;transition:color .15s,border-color .15s}
+.tg-b::after{content:"";width:5px;height:5px;margin:-3px 2px 0 1px;border:solid currentColor;border-width:0 1.4px 1.4px 0;transform:rotate(45deg);transition:transform .15s,margin .15s}
+.tg-b:hover,.tg-b[aria-expanded=true]{color:var(--ink);border-color:var(--ink)}.tg-b[aria-expanded=true]::after{transform:rotate(225deg);margin-top:3px}
+.tg-b.hit{background:var(--blue-soft);border-color:#C9C9FF;color:var(--blue)}
+.tg-b:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.tg-m{position:absolute;z-index:5;left:0;top:calc(100% + 8px);width:max-content;max-width:100%;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:6px;padding:10px;border-radius:12px;background:var(--card);border:1px solid var(--line2);box-shadow:0 14px 34px -12px rgb(22 22 43/.28)}
+.tg-m[hidden]{display:none}.tg-m::after{content:"";position:absolute;left:0;right:0;bottom:100%;height:12px}
+
+/* off: the same cards side by side, still in company order */
+.cos.flat{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,40px) clamp(20px,2.5vw,32px)}
+.cos.flat .co:not([hidden]),.cos.flat .grid{display:contents}.cos.flat .co>header{display:none}
+@media(max-width:1000px){.cos.flat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.cos.flat{grid-template-columns:minmax(0,1fr)}}
+.gb{padding:0 16px 0 10px;-webkit-tap-highlight-color:transparent}
+.gb i{flex:none;width:32px;height:20px;border-radius:999px;background:#B9AF9E;position:relative;transition:background .18s}
+.gb i::after{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .18s}
+.gb[aria-pressed=true] i{background:var(--blue)}.gb[aria-pressed=true] i::after{transform:translateX(12px)}
+.bar .br{display:none}
+@media(max-width:720px){.bar .br{display:block;flex-basis:100%;height:0}.bar #count{flex:1 1 auto;margin:0;font-size:14px}}
+@media(max-width:520px){.nz{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.nz .nz-ar{display:none}.nz .nz-l{font-size:10.5px;line-height:1.25;white-space:normal;text-align:center;min-height:2.5em}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+<main>
+  <section class="wrap top">
+    <a class="back" href="../index.html#work" id="back"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg>Back</a>
+    <h1 class="serif">All case studies</h1>
+    <p>Seven projects across education, libraries, fintech, utilities and logistics. Pick what you’re hiring for and the list narrows to the work that shows it.</p>
+  </section>
+  <section class="wrap" aria-label="Filters">
+    <div class="fl">
+      <div class="bar"><div class="dd main" data-g="f"><button type="button" class="dd-b" aria-haspopup="true" aria-expanded="false" aria-controls="dd-f">Hiring for<b class="n" hidden></b><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></button><div class="dd-m" id="dd-f" role="menu" aria-label="Hiring for" hidden><button type="button" class="chip opt" role="menuitemcheckbox" data-g="f" data-v="ai" aria-checked="false">AI products<i>3</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="f" data-v="zero" aria-checked="false">0 to 1<i>2</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="f" data-v="systems" aria-checked="false">Design systems<i>3</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="f" data-v="complex" aria-checked="false">Complex workflows<i>5</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="f" data-v="bilingual" aria-checked="false">Arabic and English<i>4</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="f" data-v="lead" aria-checked="false">Design leadership<i>4</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="f" data-v="code" aria-checked="false">Design to code<i>4</i></button></div></div><div class="dd" data-g="i"><button type="button" class="dd-b" aria-haspopup="true" aria-expanded="false" aria-controls="dd-i">Industry<b class="n" hidden></b><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></button><div class="dd-m" id="dd-i" role="menu" aria-label="Industry" hidden><button type="button" class="chip opt" role="menuitemcheckbox" data-g="i" data-v="edtech" aria-checked="false">Education<i>3</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="i" data-v="libraries" aria-checked="false">Libraries<i>2</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="i" data-v="fintech" aria-checked="false">Fintech<i>1</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="i" data-v="utilities" aria-checked="false">Utilities<i>1</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="i" data-v="logistics" aria-checked="false">Logistics<i>1</i></button></div></div><div class="dd" data-g="m"><button type="button" class="dd-b" aria-haspopup="true" aria-expanded="false" aria-controls="dd-m">Market<b class="n" hidden></b><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></button><div class="dd-m" id="dd-m" role="menu" aria-label="Market" hidden><button type="button" class="chip opt" role="menuitemcheckbox" data-g="m" data-v="b2b" aria-checked="false">B2B and enterprise<i>4</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="m" data-v="b2c" aria-checked="false">B2C and consumer<i>2</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="m" data-v="internal" aria-checked="false">Internal tools<i>1</i></button></div></div><div class="dd" data-g="p"><button type="button" class="dd-b" aria-haspopup="true" aria-expanded="false" aria-controls="dd-p">Platform<b class="n" hidden></b><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></button><div class="dd-m" id="dd-p" role="menu" aria-label="Platform" hidden><button type="button" class="chip opt" role="menuitemcheckbox" data-g="p" data-v="web" aria-checked="false">Web app<i>5</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="p" data-v="mobile" aria-checked="false">Mobile app<i>2</i></button><button type="button" class="chip opt" role="menuitemcheckbox" data-g="p" data-v="admin" aria-checked="false">Admin and back office<i>2</i></button></div></div><button type="button" class="dd-b gb" id="gb" aria-pressed="false"><i aria-hidden="true"></i>Group by company</button><span class="br" aria-hidden="true"></span><p id="count" aria-live="polite">Showing all 7 case studies</p></div>
+      <div class="act" id="act" hidden></div>
+    </div>
+    
+    <div class="cos flat" id="grid">
+<section class="co" aria-labelledby="co-naseej"><header><h2 class="serif" id="co-naseej">Naseej</h2><p>Enterprise software for universities and libraries</p></header>
+<ul class="grid">
+<li class="ac" data-f="ai zero lead code" data-i="edtech" data-m="b2b" data-p="web"><a class="case" href="aspire.html"><div class="stage"><div class="c-aspire"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/aspire/comps.webp" width="2880" height="1800" alt="" loading="lazy"></div></div></div><h3><b>Aspire</b> <small>Naseej · 2026</small></h3><p class="role">Lead product designer</p><p>An AI-first learning and talent platform that measures competency, not course completion.</p><p class="mt"><span data-k="i:edtech">Education</span> <span data-k="m:b2b">B2B and enterprise</span> <span data-k="p:web">Web app</span></p></a><div class="tags"><span data-k="f:ai">AI products</span><span data-k="f:zero">0 to 1</span><span data-k="f:lead">Design leadership</span><span data-k="f:code">Design to code</span></div></li>
+<li class="ac" data-f="zero complex bilingual systems lead" data-i="edtech" data-m="b2b" data-p="web"><a class="case" href="iep.html"><div class="stage"><div class="c-medad c-iep">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/iep/run-01.webp" width="1440" height="862" alt="" loading="lazy"></div>
+          <div class="modal"><img src="../assets/img/iep/approval-2.webp" width="695" height="601" alt="" loading="lazy"></div>
+        </div></div><h3><b>IEP</b> <small>Naseej · 2026</small></h3><p class="role">Lead product designer</p><p>How a university plans, assesses, accredits and governs itself. Five modules, redesigned to feel like one.</p><p class="mt"><span data-k="i:edtech">Education</span> <span data-k="m:b2b">B2B and enterprise</span> <span data-k="p:web">Web app</span></p></a><div class="tags"><span>4,500+ users</span><span data-k="f:zero">0 to 1</span><span data-k="f:complex">Complex workflows</span><span data-k="f:bilingual">Arabic and English</span><span data-k="f:systems">Design systems</span><span data-k="f:lead">Design leadership</span></div></li>
+<li class="ac" data-f="ai complex systems bilingual code" data-i="libraries" data-m="b2b" data-p="web admin"><a class="case" href="discover-admin.html"><div class="stage"><div class="c-medad">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/discover/ai-agents.webp" width="1440" height="862" alt="" loading="lazy"></div>
+          <div class="drawer"><img src="../assets/img/discover/ai-newmode.webp" width="559" height="862" alt="" loading="lazy"></div>
+        </div></div><h3><b>Discover Admin Portal</b> <small>Naseej · 2026</small></h3><p class="role">Senior product designer</p><p>Where a library configures search, AI agents and its own pages, without a developer.</p><p class="mt"><span data-k="i:libraries">Libraries</span> <span data-k="m:b2b">B2B and enterprise</span> <span data-k="p:web">Web app</span> <span data-k="p:admin">Admin and back office</span></p></a><div class="tags"><span data-k="f:ai">AI products</span><span data-k="f:complex">Complex workflows</span><span data-k="f:systems">Design systems</span><span data-k="f:bilingual">Arabic and English</span><span data-k="f:code">Design to code</span></div></li>
+<li class="ac" data-f="ai systems lead code" data-i="edtech libraries" data-m="b2b" data-p=""><a class="case" href="naseej-design.html"><div class="stage"><div class="nz" aria-hidden="true"><div class="nz-s"><div class="nz-b nz-ds"><span class="sw"><i></i><i></i><i></i><i></i></span><span class="aa serif">Aa</span><span class="bt"></span><span class="in"></span></div><span class="nz-l">Design system</span></div><i class="nz-ar"></i><div class="nz-s"><div class="nz-b nz-sk"><b>admin-ui</b><i></i><i></i><i class="u"></i><i></i></div><span class="nz-l">Skill</span></div><i class="nz-ar"></i><div class="nz-s"><div class="nz-b nz-dr"><i class="scr"></i><i class="scr"></i><i class="scr"></i><i class="scr"></i><i class="scr"></i><i class="scr"></i></div><span class="nz-l">Agents draft</span></div><i class="nz-ar"></i><div class="nz-s"><div class="nz-b nz-pk"><i class="scr on"></i><span class="ck"></span></div><span class="nz-l">Designer decides</span></div></div></div><h3><b>AI at Naseej</b> <small>Naseej · 2026</small></h3><p class="role">Led the change</p><p>How I moved the design team to AI-first work: design systems and skills agents follow, and designers who decide.</p><p class="mt"><span data-k="i:edtech">Education</span> <span data-k="i:libraries">Libraries</span> <span data-k="m:b2b">B2B and enterprise</span></p></a><div class="tags"><span data-k="f:ai">AI products</span><span data-k="f:systems">Design systems</span><span data-k="f:lead">Design leadership</span><span data-k="f:code">Design to code</span></div></li>
+</ul></section>
+<section class="co" aria-labelledby="co-qardy"><header><h2 class="serif" id="co-qardy">Qardy</h2><p>Business financing in Egypt</p></header>
+<ul class="grid">
+<li class="ac" data-f="complex bilingual lead code" data-i="fintech" data-m="b2c" data-p="mobile web"><a class="case" href="qardy.html"><div class="stage"><div class="c-qd">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/img/qardy/app/web-home-active.webp" width="2000" height="1250" alt="" loading="lazy"></div>
+          <div class="phone"><img src="../assets/img/qardy/app/matches.webp" width="780" height="1688" alt="" loading="lazy"></div>
+        </div></div><h3><b>Qardy Customer Portal</b> <small>Qardy · 2026</small></h3><p class="role">Brand and product design lead</p><p>A business financing app that shows you what fits before it asks for your paperwork. Then the same product on the web.</p><p class="mt"><span data-k="i:fintech">Fintech</span> <span data-k="m:b2c">B2C and consumer</span> <span data-k="p:mobile">Mobile app</span> <span data-k="p:web">Web app</span></p></a><div class="tags"><span data-k="f:complex">Complex workflows</span><span data-k="f:bilingual">Arabic and English</span><span data-k="f:lead">Design leadership</span><span data-k="f:code">Design to code</span><span>5× more completions</span></div></li>
+</ul></section>
+<section class="co" aria-labelledby="co-pylon"><header><h2 class="serif" id="co-pylon">Pylon</h2><p>Smart metering, backed by Y Combinator</p></header>
+<ul class="grid">
+<li class="ac" data-f="complex bilingual" data-i="utilities" data-m="b2c" data-p="mobile"><a class="case" href="pylon.html"><div class="stage"><div class="c-pylon">
+          <div class="phone"><img src="../assets/img/pylon/app/transfer.webp" width="780" height="1688" alt="" loading="lazy"></div>
+          <div class="phone"><img src="../assets/img/pylon/app/pending.webp" width="780" height="1688" alt="" loading="lazy"></div>
+          <div class="phone"><img src="../assets/img/pylon/app/ok.webp" width="780" height="1688" alt="" loading="lazy"></div>
+        </div></div><h3><b>Pylon Customers Portal</b> <small>Pylon · 2023</small></h3><p class="role">Senior product designer</p><p>Prepaid electricity, designed for the gap between paying and having power.</p><p class="mt"><span data-k="i:utilities">Utilities</span> <span data-k="m:b2c">B2C and consumer</span> <span data-k="p:mobile">Mobile app</span></p></a><div class="tags"><span data-k="f:complex">Complex workflows</span><span data-k="f:bilingual">Arabic and English</span><span>78% fewer support calls</span></div></li>
+</ul></section>
+<section class="co" aria-labelledby="co-khazenly"><header><h2 class="serif" id="co-khazenly">Khazenly</h2><p>Fulfilment operations</p></header>
+<ul class="grid">
+<li class="ac" data-f="complex" data-i="logistics" data-m="internal" data-p="admin web"><div class="case"><div class="stage"><div class="kz-mark"><b>Khazenly</b><span>Internal admin portal</span></div></div><h3><b>Khazenly Admin Portal</b> <small>Khazenly · 2025</small></h3><p class="role">Senior product designer</p><p>The admin portal behind fulfilment operations, one of the most operationally complex products I’ve designed for.</p><p class="mt"><span data-k="i:logistics">Logistics</span> <span data-k="m:internal">Internal tools</span> <span data-k="p:admin">Admin and back office</span> <span data-k="p:web">Web app</span></p></div><div class="tags"><span data-k="f:complex">Complex workflows</span></div><p class="req">Case study on request. <a href="../index.html#contact">Ask for it</a></p></li>
+</ul></section>
+</div>
+    <div class="empty" id="empty" hidden><p>Nothing matches all of those. <button type="button" id="clear2">Clear filters</button></p></div>
+  </section>
+  <section class="wrap bottom"></section>
+</main>
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+(()=>{
+const L={"f:ai": "AI products", "f:zero": "0 to 1", "f:systems": "Design systems", "f:complex": "Complex workflows", "f:bilingual": "Arabic and English", "f:lead": "Design leadership", "f:code": "Design to code", "i:edtech": "Education", "i:libraries": "Libraries", "i:fintech": "Fintech", "i:utilities": "Utilities", "i:logistics": "Logistics", "m:b2b": "B2B and enterprise", "m:b2c": "B2C and consumer", "m:internal": "Internal tools", "p:web": "Web app", "p:mobile": "Mobile app", "p:admin": "Admin and back office"};
+const opts=[...document.querySelectorAll('.opt')],items=[...document.querySelectorAll('.ac')],cos=[...document.querySelectorAll('.co')],dds=[...document.querySelectorAll('.dd')],G=['f','i','m','p'];
+const sel={f:new Set,i:new Set,m:new Set,p:new Set};
+const q=new URLSearchParams(location.search);G.forEach(g=>(q.get(g)||'').split(',').filter(Boolean).forEach(v=>L[g+':'+v]&&sel[g].add(v)));
+const has=(el,g,v)=>(el.dataset[g]||'').split(' ').includes(v);
+const match=(el,s)=>G.every(g=>!s[g].size||[...s[g]].some(v=>has(el,g,v)));
+const act=document.getElementById('act');
+// tags: results first, then the rest; matching ones move to the front while filtering
+const tg=items.map(el=>{const w=el.querySelector('.tags'),all=[...w.querySelectorAll('span')];all.sort((a,b)=>!!a.dataset.k-!!b.dataset.k);
+  const b=document.createElement('button'),m=document.createElement('div');b.type='button';b.className='tg-b';m.className='tg-m';m.hidden=true;m.id='tg-'+el.querySelector('h3 b,h3').textContent.trim().toLowerCase().replace(/\W+/g,'-');b.setAttribute('aria-controls',m.id);
+  let pin=false;const show=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);if(!o)pin=false};show(false);
+  b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')show(true)});w.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!pin)show(false)});
+  b.addEventListener('click',()=>{if(pin)show(false);else{show(true);pin=true}});
+  b.addEventListener('blur',()=>show(false));b.addEventListener('keydown',e=>{if(e.key==='Escape')show(false)});
+  document.addEventListener('pointerdown',e=>{if(!w.contains(e.target))show(false)});
+  return()=>{const o=[...all].sort((x,y)=>y.classList.contains('hit')-x.classList.contains('hit')),rest=o.slice(2);w.replaceChildren(...o.slice(0,2));if(!rest.length)return;
+    m.replaceChildren(...rest);b.textContent='+'+rest.length;b.setAttribute('aria-label',rest.length+' more: '+rest.map(t=>t.textContent).join(', '));b.classList.toggle('hit',rest.some(t=>t.classList.contains('hit')));w.append(b,m)}});
+// grouping is off by default and stays as the visitor sets it
+const wrapG=document.getElementById('grid'),gb=document.getElementById('gb');let grp=q.get('group')==='on';
+gb.addEventListener('click',()=>{grp=!grp;render()});
+function render(){
+  gb.setAttribute('aria-pressed',grp);wrapG.classList.toggle('flat',!grp);
+  let n=0;items.forEach(el=>{const ok=match(el,sel);el.hidden=!ok;if(ok)n++;
+    el.querySelectorAll('.tags span,.mt span').forEach(t=>{if(!t.dataset.k)return;const[g,v]=t.dataset.k.split(':');t.classList.toggle('hit',sel[g].has(v))})});
+  tg.forEach(f=>f());
+  cos.forEach(c=>{c.hidden=!c.querySelector('.ac:not([hidden])')});
+  opts.forEach(c=>{const g=c.dataset.g,v=c.dataset.v;c.setAttribute('aria-checked',sel[g].has(v));
+    const k=items.filter(el=>match(el,{...sel,[g]:new Set([v])})).length;c.querySelector('i').textContent=k;c.classList.toggle('zero',!k&&!sel[g].has(v))});
+  dds.forEach(d=>{const b=d.querySelector('.n'),k=sel[d.dataset.g].size;b.hidden=!k;b.textContent=k});
+  const any=G.some(g=>sel[g].size);
+  document.getElementById('count').textContent=any?`Showing ${n} of ${items.length} case studies`:`Showing all ${items.length} case studies`;
+  document.getElementById('empty').hidden=n>0;
+  act.hidden=!any;act.innerHTML='';
+  G.forEach(g=>sel[g].forEach(v=>{const t=document.createElement('button');t.type='button';t.className='tk';t.textContent=L[g+':'+v];t.setAttribute('aria-label','Remove '+L[g+':'+v]);t.onclick=()=>{sel[g].delete(v);render()};act.append(t)}));
+  if(any){const c=document.createElement('button');c.type='button';c.className='clr';c.textContent='Clear all';c.onclick=clr;act.append(c)}
+  const p=new URLSearchParams();G.forEach(g=>sel[g].size&&p.set(g,[...sel[g]].join(',')));if(grp)p.set('group','on');
+  history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));
+}
+function close(d){const b=d.querySelector('.dd-b');b.setAttribute('aria-expanded','false');d.querySelector('.dd-m').hidden=true}
+dds.forEach(d=>{const b=d.querySelector('.dd-b'),m=d.querySelector('.dd-m');
+  b.addEventListener('click',e=>{const open=b.getAttribute('aria-expanded')==='true';dds.forEach(close);if(!open){b.setAttribute('aria-expanded','true');m.hidden=false;m.querySelector('.opt').focus()}});
+  m.addEventListener('keydown',e=>{const o=[...m.querySelectorAll('.opt')],i=o.indexOf(document.activeElement);
+    if(e.key==='ArrowDown'){e.preventDefault();o[(i+1)%o.length].focus()}if(e.key==='ArrowUp'){e.preventDefault();o[(i-1+o.length)%o.length].focus()}
+    if(e.key==='Escape'){close(d);b.focus()}});
+});
+opts.forEach(c=>c.addEventListener('click',()=>{const s=sel[c.dataset.g];s.has(c.dataset.v)?s.delete(c.dataset.v):s.add(c.dataset.v);render()}));
+document.addEventListener('click',e=>{if(!e.target.closest('.dd'))dds.forEach(close)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')dds.forEach(close)});
+function clr(){G.forEach(g=>sel[g].clear());render()}
+document.getElementById('clear2').addEventListener('click',clr);
+// back: return to where they came from on this site, else home
+const bk=document.getElementById('back');bk.addEventListener('click',e=>{try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(_){}});
+render();
+})();
+</script>
+</body>
+</html>
