@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estshara Patients App, case study by Adel Haitham</title>
+<meta name="description" content="Estshara Patients App: an app for talking to a doctor became the place for everything that comes after. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Estshara Patients App, case study by Adel Haitham">
+<meta property="og:description" content="Estshara Patients App: an app for talking to a doctor became the place for everything that comes after. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelhaitham.com/work/estshara.html">
+<meta property="og:url" content="https://adelhaitham.com/work/estshara.html">
+<meta property="og:image" content="https://adelhaitham.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>.q-trio{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,32px)}
+.q-trio .phone{max-width:250px}
+.q-trio .phone:nth-child(2){transform:translateY(-24px)}
+.q-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.q-sum h2{font-size:16px;font-weight:600}
+.q-sum p{margin-top:6px;font-size:16px;color:var(--ink2);line-height:1.55}
+@media(max-width:760px){.q-sum{grid-template-columns:minmax(0,1fr)}.q-trio .phone:nth-child(3){display:none}.q-trio .phone:nth-child(2){transform:none}}
+/* journey stepper */
+.q-walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.q-walk .hold{display:grid;place-items:center}.q-walk .phone{max-width:280px}
+.q-side{display:grid;gap:16px}
+.q-side ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.q-side ol button{width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:8px;font-size:15px;color:var(--ink2);display:flex;gap:10px}
+.q-side ol button span{width:16px;color:var(--mute);font-variant-numeric:tabular-nums}
+.q-side ol button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+.q-side ol button[aria-pressed=true] span{color:var(--pin)}
+.q-side [data-note]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:16px;color:var(--ink2);min-height:8.6em}
+.q-side [data-note] b{display:block;color:var(--ink);font-weight:560;margin-bottom:4px}
+@media(max-width:760px){.q-walk{grid-template-columns:minmax(0,1fr)}}
+/* phone beside text */
+.q-pp{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.q-pp .phone{max-width:280px}
+.q-pp h3{font-size:21px;font-weight:600}
+.q-pp p{color:var(--ink2);margin-top:8px;font-size:16.5px;max-width:32em}
+@media(max-width:760px){.q-pp{grid-template-columns:minmax(0,1fr)}}
+.q-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:28px}
+.q-two figure{margin:0}
+.q-two .stage{padding-block:clamp(24px,3vw,40px) 0;overflow:hidden;height:clamp(420px,44vw,560px)}
+.q-two .phone{max-width:270px}
+.q-two figcaption{margin-top:16px;font-size:16px;color:var(--ink2)}
+.q-two figcaption b{display:block;color:var(--ink);font-size:18px;font-weight:600;margin-bottom:4px}
+@media(max-width:700px){.q-two{grid-template-columns:minmax(0,1fr)}.q-two .stage{height:480px}}
+
+
+.phone img{display:block;height:auto}
+/* old app beside the new home */
+.e-ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(28px,4.5vw,64px);align-items:center}
+.e-ba h3,.e-pr h3,.e-side h3{font-size:18px;font-weight:600}
+.e-old ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.e-old .phone{padding:3px;border-radius:13%/6.2%}.e-old .phone img{border-radius:11.8%/5.65%}
+.e-old li p{font-size:14px;color:var(--ink2);margin-top:10px;text-align:center;line-height:1.35}
+.e-new h3{text-align:center;margin-bottom:16px}.e-new .phone{max-width:250px}
+.e-old .why{margin-top:22px;font-size:16.5px;color:var(--ink2);max-width:30em}
+@media(max-width:860px){.e-ba{grid-template-columns:minmax(0,1fr);gap:40px}.e-old ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:138px;overflow-x:auto;scrollbar-width:none;gap:14px;margin-inline:-18px;padding-inline:18px}.e-old ul::-webkit-scrollbar{display:none}}
+/* what people said, and the screen it led to */
+.e-find{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,280px);gap:clamp(24px,5vw,72px);align-items:center}
+.e-find ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.e-find ol button{width:100%;display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 16px;align-items:center;text-align:left;border:0;background:none;border-radius:12px;padding:14px 16px;color:var(--ink2);font-size:16.5px;line-height:1.4}
+.e-find ol button b{font-family:var(--serif);font-weight:600;font-size:38px;line-height:1;color:var(--ink)}
+.e-find ol button b.w{font-family:var(--sans);font-size:15px;font-weight:560;line-height:1.3}
+.e-find ol button:hover{background:rgb(255 253 249/.6)}
+.e-find ol button[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink)}
+.e-find ol button[aria-pressed=true] b{color:var(--blue)}
+.e-find ol button i{display:none;grid-column:2;font-style:normal;font-size:15px;color:var(--ink2)}
+.e-find ol button[aria-pressed=true] i{display:block}
+@media(max-width:800px){.e-find{grid-template-columns:minmax(0,1fr)}.e-find .hold{order:-1}.e-find .phone{max-width:184px}.e-find ol button{grid-template-columns:70px minmax(0,1fr);padding:9px 12px;font-size:16px}.e-find ol button b{font-size:30px}}
+/* two phones that talk to each other */
+.e-pair{display:grid;grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;gap:clamp(16px,6vw,88px);margin-top:24px;position:relative}
+.e-pair figure{margin:0;min-width:0}.e-pair figcaption{font-size:15px;color:var(--ink2);text-align:center;margin-top:14px}
+.e-pair .phone{position:relative}
+.e-hot{position:absolute;border:0;background:none;padding:0;border-radius:6px;cursor:pointer}
+.e-hot::after{content:"";position:absolute;inset:-3px;border-radius:9px;border:2.5px solid var(--blue);opacity:0;transition:opacity .15s}
+.e-hot:hover::after,.e-hot[aria-pressed=true]::after{opacity:1}
+.e-hot[aria-pressed=true]{background:rgb(39 39 255/.1)}
+.e-hot.big{border-radius:999px}.e-hot.big::after{border-radius:999px}
+@media(prefers-reduced-motion:no-preference){.e-pair:not(.used) .e-hot::after{animation:ehot 1.8s ease-in-out infinite}}
+@keyframes ehot{0%,100%{opacity:.15}50%{opacity:.8}}
+.e-say{margin:24px auto 0;font-size:16.5px;color:var(--ink2);max-width:36em;text-align:center;min-height:1.6em}
+.e-say b{color:var(--ink);font-weight:560}
+.e-pair .scr{aspect-ratio:780/1640;position:relative;background:#fff;overscroll-behavior:contain}
+.e-pair .scr img{border-radius:0!important}.e-pair .scr .in{position:relative}
+.e-seg{text-align:center}
+.e-same{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.e-same b{display:block;font-size:17px;font-weight:600}.e-same li{font-size:16px;line-height:1.5;color:var(--ink2)}
+@media(max-width:700px){.e-say{min-height:4.6em}.e-same{grid-template-columns:minmax(0,1fr)}}
+/* three phones in a row */
+.e-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3.4vw,44px)}
+.e-row .phone{max-width:236px}.e-row h3{font-size:17px;font-weight:600;margin-top:18px}.e-row p{font-size:16px;color:var(--ink2);margin-top:4px;line-height:1.5}
+.e-row li{max-width:260px;margin-inline:auto}
+@media(max-width:760px){.e-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(66%,230px);overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding-inline:18px;gap:20px}.e-row::-webkit-scrollbar{display:none}.e-row li{margin:0}}
+#life .stage{height:auto;padding-block:clamp(24px,3vw,40px)}
+/* before and after testing */
+.e-pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.e-pr>div{display:grid;gap:22px;align-content:start}
+.e-pr .phone{max-width:264px}.e-pr h3{text-align:center}.e-pr .now h3{color:var(--blue)}
+.e-pr ul{list-style:none;margin:0 auto;padding:0;display:grid;gap:12px;max-width:24em}
+.e-pr li{font-size:16px;line-height:1.5;color:var(--ink2);padding-left:18px;position:relative}
+.e-pr li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:#CDBFA6}.e-pr .now li::before{background:var(--blue)}
+@media(max-width:760px){.e-pr{gap:14px}.e-pr li{font-size:15px;padding-left:14px}.e-pr>div{gap:16px}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#before">One form, six services</a></li>
+      <li><a href="#heard">What people said</a></li>
+      <li><a href="#doctor">Seeing a doctor</a></li>
+      <li><a href="#wait">A useful wait</a></li>
+      <li><a href="#rx">One prescription</a></li>
+      <li><a href="#record">One record</a></li>
+      <li><a href="#family">The whole family</a></li>
+      <li><a href="#life">Paying and preparing</a></li>
+      <li><a href="#tested">What testing changed</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>Estshara Patients App</h1>
+      <p class="sub">An app for talking to a doctor became the place for everything that comes after.</p>
+      <p class="intro tell">Estshara connects patients in Egypt and Saudi Arabia with doctors online. The first app, from 2018, did one thing: a call or a chat. In 2021 I redesigned it to carry the whole journey, from the first symptom to the test result.</p>
+      <dl class="facts">
+        <div><dt>Company</dt><dd>Estshara, healthcare</dd></div>
+        <div><dt>Role</dt><dd>Research to prototype</dd></div>
+        <div><dt>When</dt><dd>March to September 2021</dd></div>
+        <div><dt>Scope</dt><dd>360+ screens</dd></div>
+        <div><dt>Platforms</dt><dd>iOS and Android</dd></div>
+      </dl>
+      <div class="stage"><div class="q-trio">
+        <div class="phone"><img class="zoomable" src="../assets/img/estshara/home.webp" width="780" height="1640" alt="Home with six services, past orders and nearby doctors" data-full="../assets/img/estshara/home-full.webp"></div>
+        <div class="phone"><img class="zoomable" src="../assets/img/estshara/doctor.webp" width="780" height="1640" alt="Booking a doctor by chat, call, video, home visit or clinic"></div>
+        <div class="phone"><img class="zoomable" src="../assets/img/estshara/t-prof-b.webp" width="780" height="1640" alt="Profile with consultations, tests, wallet, insurance and medical record"></div>
+      </div></div>
+      <div class="q-sum">
+        <div><h2>The problem</h2><p>People finished a consultation with advice, then had to find a pharmacy, a lab and a scan center on their own, and keep track of the papers.</p></div>
+        <div><h2>The decision</h2><p>Make the prescription the center of the app. Whatever the doctor asks for can be ordered from it, and it all ends up in one record.</p></div>
+        <div><h2>The result</h2><p>Six services in one app, shaped by a survey of about 170 people and refined in tests with 30.</p></div>
+      </div>
+    </header>
+
+    <section class="blk" id="before">
+      <h2>One form became six services</h2>
+      <p class="lead tell">The old app was a form and a queue. You typed your symptoms, attached a file and waited. After you rated the doctor, there was nowhere to go.</p>
+      <div class="stage e-ba">
+        <div class="e-old"><h3>The app in 2018</h3><ul data-hs><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/old2.webp" width="400" height="834" alt="Old app: Send a request" loading="lazy"></div><p>Send a request</p></li><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/old3.webp" width="400" height="834" alt="Old app: Wait" loading="lazy"></div><p>Wait</p></li><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/old4.webp" width="400" height="834" alt="Old app: Chat" loading="lazy"></div><p>Chat</p></li><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/old5.webp" width="400" height="834" alt="Old app: Rate, and the end" loading="lazy"></div><p>Rate, and the end</p></li></ul></div>
+        <div class="e-new"><h3>The new home</h3><div class="phone"><img class="zoomable" src="../assets/img/estshara/home.webp" width="780" height="1640" alt="New home with six services, past orders and nearby doctors" data-full="../assets/img/estshara/home-full.webp" loading="lazy"></div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="heard">
+      <h2>What 170 people told me</h2>
+      <p class="lead tell">I surveyed about 170 patients, in hospitals, in clinics and online. Then I watched how a visit really goes, from booking to the pharmacy. Pick a finding to see what it became.</p>
+      <div class="stage e-find" data-steps>
+        <ol aria-label="Findings"><li><button type="button" data-go="0"><b>69%</b><span>have needed a doctor on the spot</span><i>Instant consultations, by call, chat or video</i></button></li><li><button type="button" data-go="1"><b>71%</b><span>find it hard to book care online</span><i>Every way to see a doctor, with its price, on one page</i></button></li><li><button type="button" data-go="2"><b>83%</b><span>want their prescriptions digital</span><i>A typed prescription you can order from</i></button></li><li><button type="button" data-go="3"><b>100%</b><span>want their medical record saved online</span><i>One record with eight sections, always at hand</i></button></li><li><button type="button" data-go="4"><b class=w>From the interviews</b><span>Comparing prices between labs was hard</span><i>The same tests, priced lab by lab</i></button></li></ol>
+        <div class="hold"><div class="phone" data-step><img class="zoomable" src="../assets/img/estshara/details.webp" width="780" height="1640" alt="Pre-consultation details with three ways to talk to a doctor" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara/doctor.webp" width="780" height="1640" alt="Doctor profile with prices for chat, call, video, home visit and clinic" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara/rx.webp" width="780" height="1640" alt="Digital prescription with an order button" data-full="../assets/img/estshara/rx-full.webp" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara/record.webp" width="780" height="1640" alt="Medical record sections" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara/prices.webp" width="780" height="1640" alt="Lab selection with prices from four labs" data-full="../assets/img/estshara/prices-full.webp" loading="lazy"></div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="doctor">
+      <h2>Seeing a doctor without repeating yourself</h2>
+      <p class="lead tell">Symptoms, files and history are collected before the doctor joins, so the conversation starts at the problem.</p>
+      <div class="q-walk stage" data-steps>
+        <div class="hold"><div class="phone" data-step><img class="zoomable" src="../assets/img/estshara/details.webp" width="780" height="1640" alt="Pre-consultation details: who it is for, symptoms, attachments and method" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara/pay.webp" width="780" height="1640" alt="Checkout with doctors, insurance, a single consultation or a plan" data-full="../assets/img/estshara/pay-full.webp" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara/wait.webp" width="780" height="1640" alt="Waiting screen with a countdown and a yes or no question" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara/chat.webp" width="780" height="1640" alt="Chat with the doctor, with the time left at the top" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara/rate.webp" width="780" height="1640" alt="Rating screen shown while the prescription is being written" loading="lazy"></div></div>
+        <div class="q-side">
+          <div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div>
+          <ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>Say it once</button></li><li><button type="button" data-go="1"><span>2</span>Know the price first</button></li><li><button type="button" data-go="2"><span>3</span>Wait with a number</button></li><li><button type="button" data-go="3"><span>4</span>Start at the problem</button></li><li><button type="button" data-go="4"><span>5</span>Rate while it’s written</button></li></ol>
+          <div data-note><b>Say it once</b>Pick who it’s for, tap the symptoms, attach a photo or a report. Then choose a call, a chat or a video.</div><div data-note hidden><b>Know the price first</b>One consultation or a plan, insurance, a promo code. It’s all settled before anyone pays, along with who might answer.</div><div data-note hidden><b>Wait with a number</b>A countdown and an honest limit: up to 15 minutes. Five short questions fill the time.</div><div data-note hidden><b>Start at the problem</b>The doctor joins with the symptoms, the files and the answers already on screen. The time left stays in view.</div><div data-note hidden><b>Rate while it’s written</b>The rating fills the minute the prescription takes, and the app promises to say when it’s ready.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk" id="wait">
+      <h2>The wait does some of the work</h2>
+      <p class="lead tell">Nobody wants 15 minutes in a queue. So the queue asks what the doctor would ask first, one yes or no at a time. Answer the question on the phone.</p>
+      <div class="stage"><div class="e-pair" id="ewait" style="margin-top:0">
+        <figure><div class="phone"><div class="anno"><img class="" src="../assets/img/estshara/wait.webp" width="780" height="1640" alt="Waiting screen asking: do you have diabetes?" loading="lazy"><button type="button" class="e-hot" data-k="no" aria-pressed="false" aria-label="No" style="left:5.56%;top:88.904%;width:42.78%;height:7.133%"></button><button type="button" class="e-hot" data-k="yes" aria-pressed="false" aria-label="Yes" style="left:51.67%;top:88.904%;width:42.78%;height:7.133%"></button></div></div><figcaption>While you wait</figcaption></figure>
+        <figure><div class="phone"><img id="erec" src="../assets/img/estshara/chr0.webp" width="780" height="1640" alt="Chronic diseases, nothing added yet" loading="lazy"></div><figcaption>In your medical record</figcaption></figure>
+      </div>
+      <p class="e-say" aria-live="polite" id="ewsay">The record starts empty.</p></div>
+    </section>
+
+    <section class="blk" id="rx">
+      <h2>One prescription, three orders</h2>
+      <p class="lead tell">This used to be the hard part: a handwritten paper, then a pharmacy, a lab and a scan center to find. Now each part of the prescription has its own order button. Tap one.</p>
+      <div class="stage">
+        <div class="e-seg"><div class="seg" role="group" aria-label="What to order" id="eseg"><button type="button" data-k="med">Medicines</button><button type="button" data-k="lab">Lab test</button><button type="button" data-k="rad">Scan</button></div></div>
+        <div class="e-pair" id="erx">
+          <figure><div class="phone"><div class="scr" tabindex="0" role="group" aria-label="Prescription, scrolls"><div class="in"><img src="../assets/img/estshara/rx-full.webp" width="780" height="2225" alt="Prescription with two medicines, a blood sugar test and a chest X-ray" loading="lazy"><button type="button" class="e-hot" data-k="med" aria-pressed="false" aria-label="Order the medicines" style="left:7.22%;top:47.598%;width:85.56%;height:4.479%"></button><button type="button" class="e-hot" data-k="lab" aria-pressed="false" aria-label="Order the test" style="left:7.22%;top:67.025%;width:85.56%;height:4.479%"></button><button type="button" class="e-hot" data-k="rad" aria-pressed="false" aria-label="Order the scan" style="left:7.22%;top:86.452%;width:85.56%;height:4.479%"></button></div></div></div><figcaption>The prescription</figcaption></figure>
+          <figure><div class="phone"><div class="scr" tabindex="0" role="group" aria-label="Checkout, scrolls"><img id="eco" src="../assets/img/estshara/co-med.webp" width="780" height="1640" alt="Checkout for the medicines" loading="lazy"></div></div><figcaption>What opens</figcaption></figure>
+        </div>
+        <p class="e-say" aria-live="polite" id="esay"></p>
+      </div>
+      <ul class="e-same tell"><li><b>Already filled in</b>What the doctor prescribed, your insurance and your address.</li><li><b>Asked only when it matters</b>Which lab or center, and whether they come to you.</li><li><b>Learned once</b>Three orders share one checkout, so the second feels familiar.</li></ul>
+    </section>
+
+    <section class="blk" id="record">
+      <h2>A record that doesn’t mind where you were treated</h2>
+      <p class="lead tell">What happens in the app is saved by itself. What happened elsewhere can be added by hand, so a new doctor sees the whole story.</p>
+      <div class="q-two">
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/estshara/record.webp" width="780" height="1640" alt="Medical record with eight sections" loading="lazy"></div></div><figcaption><b>Eight sections, one place</b>Consultations, tests, scans, medicines, surgeries, allergies, chronic diseases and body information.</figcaption></figure>
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/estshara/consults.webp" width="780" height="1640" alt="Medical consultations from Estshara and from a hospital" loading="lazy"></div></div><figcaption><b>Inside and outside the app</b>A visit on Estshara sits above one at a hospital, each with its papers attached.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="blk" id="family">
+      <h2>One account for the people you look after</h2>
+      <p class="lead tell">For a parent of four, every child’s history lived in a different place. Adults and children join in different ways, because an adult has a say in it.</p>
+      <div class="tabs" data-tabs><div class="seg" role="tablist" aria-label="Family member"><button type="button" role="tab" id="ef0" aria-controls="efp0" aria-selected="true">Adding an adult</button><button type="button" role="tab" id="ef1" aria-controls="efp1" aria-selected="false" tabindex="-1">Adding a child</button></div>
+        <div class="panelwrap">
+          <div role="tabpanel" id="efp0" aria-labelledby="ef0"><div class="stage"><ol class="e-row" data-hs><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/f-adult.webp" width="780" height="1640" alt="Add an adult and choose what the wallet can pay for" loading="lazy"></div><h3>Choose what you’ll pay for</h3><p>Your wallet can cover consultations, bookings, the pharmacy or the shop.</p></li><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/f-link.webp" width="780" height="1640" alt="A link to copy and send" loading="lazy"></div><h3>Send a link</h3><p>They accept or decline. Nobody is added without knowing.</p></li><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/f-access.webp" width="780" height="1640" alt="Wallet access for a family member" loading="lazy"></div><h3>Change it later</h3><p>Each permission has its own switch.</p></li></ol></div></div>
+          <div role="tabpanel" id="efp1" aria-labelledby="ef1" hidden><div class="stage"><ol class="e-row" data-hs><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/f-minor.webp" width="780" height="1640" alt="Add a child with allergies, chronic diseases and medicines" loading="lazy"></div><h3>Add their history</h3><p>Allergies, chronic diseases and medicines, entered once.</p></li><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/f-done.webp" width="780" height="1640" alt="The child’s account has been created" loading="lazy"></div><h3>They get their own record</h3><p>No phone or email needed.</p></li><li><div class="phone"><img class="zoomable" src="../assets/img/estshara/details-son.webp" width="780" height="1640" alt="Choosing a son for the consultation" loading="lazy"></div><h3>Pick them when you book</h3><p>The doctor sees their history, not yours.</p></li></ol></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk" id="life">
+      <h2>Paying in cash, turning up ready</h2>
+      <p class="lead tell">An order only works if people can pay for it and are ready for the test when it comes.</p>
+      <div class="q-two">
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/estshara/wallet.webp" width="780" height="1640" alt="Wallet with card and Fawry top-up, saved cards and transactions" data-full="../assets/img/estshara/wallet-full.webp" loading="lazy"></div></div><figcaption><b>No bank card needed</b>Top up the wallet in cash at any Fawry shop with a code, then pay for everything from it.</figcaption></figure>
+        <figure><div class="stage"><div class="phone"><img class="zoomable" src="../assets/img/estshara/prep.webp" width="780" height="1640" alt="Test preparations shown after ordering" loading="lazy"></div></div><figcaption><b>How to prepare, right after you order</b>Fast for six hours, sleep for eight. A test done wrong has to be done twice.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="blk" id="tested">
+      <h2>What 30 people changed</h2>
+      <p class="lead tell">I tested the prototypes with 30 people, over several sessions for each flow. These three pages changed the most.</p>
+      <div class="tabs" data-tabs><div class="seg" role="tablist" aria-label="Page tested"><button type="button" role="tab" id="et0" aria-controls="ep0" aria-selected="true">Profile</button><button type="button" role="tab" id="et1" aria-controls="ep1" aria-selected="false" tabindex="-1">My consultations</button><button type="button" role="tab" id="et2" aria-controls="ep2" aria-selected="false" tabindex="-1">Plans</button></div>
+        <div class="panelwrap">
+          <div role="tabpanel" id="ep0" aria-labelledby="et0"><div class="stage"><div class="e-pr"><div><h3>Before</h3><div class="phone"><img class="zoomable" src="../assets/img/estshara/t-prof-a.webp" width="780" height="1640" alt="Profile before testing, with tightly packed buttons and two tabs" loading="lazy"></div><ul><li>Buttons sat so close that older people hit the wrong one.</li><li>“Consultations” could mean start one, or see past ones.</li><li>The medical record was hidden behind a tab.</li></ul></div><div class="now"><h3>After</h3><div class="phone"><img class="zoomable" src="../assets/img/estshara/t-prof-b.webp" width="780" height="1640" alt="Profile after testing, with four large buttons and clear rows" loading="lazy"></div><ul><li>Four larger buttons, with room between them.</li><li>“My Consultations” says whose they are and what’s inside.</li><li>The medical record has its own row.</li></ul></div></div></div></div>
+          <div role="tabpanel" id="ep1" aria-labelledby="et1" hidden><div class="stage"><div class="e-pr"><div><h3>Before</h3><div class="phone"><img class="zoomable" src="../assets/img/estshara/t-cons-a.webp" width="780" height="1640" alt="Consultations before testing, split into two tabs" data-full="../assets/img/estshara/t-cons-a-full.webp" loading="lazy"></div><ul><li>“Upcoming” was often empty, so opening it was a wasted tap.</li><li>“History” made people think a booking was lost.</li><li>A full prescription was open inside every card.</li></ul></div><div class="now"><h3>After</h3><div class="phone"><img class="zoomable" src="../assets/img/estshara/t-cons-b.webp" width="780" height="1640" alt="Consultations after testing, in one list" data-full="../assets/img/estshara/t-cons-b-full.webp" loading="lazy"></div><ul><li>One list: upcoming first, then previous.</li><li>Each card says its status in words.</li><li>One clear button opens the prescription.</li></ul></div></div></div></div>
+          <div role="tabpanel" id="ep2" aria-labelledby="et2" hidden><div class="stage"><div class="e-pr"><div><h3>Version A</h3><div class="phone"><img class="zoomable" src="../assets/img/estshara/t-plus-a.webp" width="780" height="1640" alt="Plans page, version A, with red price tags and Subscribe buttons" loading="lazy"></div><ul><li>“Subscribe” made people afraid one tap would charge them.</li><li>Red price tags pulled the eye away from what’s included.</li></ul></div><div class="now"><h3>Version B won</h3><div class="phone"><img class="zoomable" src="../assets/img/estshara/t-plus-b.webp" width="780" height="1640" alt="Plans page, version B, with See More buttons" loading="lazy"></div><ul><li>“See More” opens the plan before any commitment.</li><li>Benefits lead, and each plan says who it’s for.</li><li>More people opened a plan and went on to subscribe.</li></ul></div></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <a class="next" href="iep.html"><div><span>Next case study</span><b>IEP</b></div><span>Institutional Effectiveness Platform</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+(()=>{
+const A='../assets/img/estshara/',$=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// the waiting question writes to the record
+const w=$('#ewait'),rec=$('#erec'),ws=$('#ewsay');
+const W={yes:['chr2','Chronic diseases, with diabetes added','<b>Diabetes is now in the record,</b> and the doctor sees it before saying hello.'],no:['chr0','Chronic diseases, nothing added yet','<b>Nothing to add.</b> The next question comes up.']};
+$$('.e-hot',w).forEach(b=>b.addEventListener('click',()=>{const[i,a,t]=W[b.dataset.k];w.classList.add('used');rec.src=A+i+'.webp';rec.alt=a;ws.innerHTML=t;$$('.e-hot',w).forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+new Image().src=A+'chr2.webp';
+// the prescription opens three orders
+const R={med:['co-med',1640,'Checkout for the medicines','<b>Delivered in 60 minutes.</b> Both medicines are already in the order.'],lab:['co-lab',2483,'Checkout for the lab test','<b>Choose a lab, then where.</b> Someone comes to you, or you go with a QR code and pay 10% less.'],rad:['co-rad',2342,'Checkout for the scan','<b>The same page with different choices:</b> a scan center, at home or on site.']};
+const r=$('#erx'),co=$('#eco'),say=$('#esay'),scr=$$('.scr',r),bs=[...$$('#eseg button'),...$$('.e-hot',r)];
+const pick=(k,user)=>{const[i,h,a,t]=R[k];co.src=A+i+'.webp';co.height=h;co.alt=a;say.innerHTML=t;scr[1].scrollTop=0;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+  if(user){r.classList.add('used');const b=$('.e-hot[data-k='+k+']',r);scr[0].scrollTo({top:b.offsetTop-scr[0].clientHeight*.72,behavior:calm?'auto':'smooth'})}};
+bs.forEach(b=>b.addEventListener('click',()=>pick(b.dataset.k,true)));
+pick('med');
+})();
+</script>
+</body>
+</html>

@@ -148,7 +148,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 28px;margin:32px 0 40px;padding-top:22px;border-top:1px solid var(--line)}
 .facts dt{font-size:13px;color:var(--mute)}
 .facts dd{margin:3px 0 0;font-size:15px;font-weight:500;line-height:1.4}
-.blk{padding-top:clamp(64px,8vw,104px);scroll-margin-top:104px}
+.blk{padding-top:clamp(64px,8vw,104px);scroll-margin-top:calc(24px - clamp(64px,8vw,104px))}
+@media(max-width:960px){.blk{scroll-margin-top:calc(60px - clamp(64px,8vw,104px))}}
 .blk>h2{font-size:clamp(24px,2.4vw,30px)}
 .blk>.lead{margin-top:12px;font-size:17px;color:var(--ink2);max-width:40em}
 .blk>.stage,.blk>.annorow,.blk>.grid2,.blk>.grid3,.blk>.tabs,.blk>figure{margin-top:28px}

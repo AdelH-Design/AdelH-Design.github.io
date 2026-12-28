@@ -140,16 +140,30 @@
   if (toc) {
     const links = $$('ol a', toc);
     const secs = links.map(a => document.getElementById(a.hash.slice(1))).filter(Boolean);
+    let going = null, idle = 0;
+    const mark = id => links.forEach(a => {
+      const on = a.hash === '#' + id;
+      a.classList.toggle('on', on);
+      if (on && matchMedia('(max-width:960px)').matches) { const ol = a.closest('ol'); ol.scrollTo({ left: a.offsetLeft - ol.offsetLeft - ol.clientWidth / 2 + a.offsetWidth / 2, behavior: going || reduce ? 'auto' : 'smooth' }); }
+    });
     const spy = new IntersectionObserver(es => {
-      es.forEach(e => {
-        if (!e.isIntersecting) return;
-        links.forEach(a => {
-          const on = a.hash === '#' + e.target.id;
-          a.classList.toggle('on', on);
-          if (on && matchMedia('(max-width:960px)').matches) { const ol = a.closest('ol'); ol.scrollTo({ left: a.offsetLeft - ol.offsetLeft - ol.clientWidth / 2 + a.offsetWidth / 2, behavior: reduce ? 'auto' : 'smooth' }); }
-        });
-      });
+      if (going) return;
+      es.forEach(e => e.isIntersecting && mark(e.target.id));
     }, { rootMargin: '-30% 0px -60% 0px' });
+    // a clicked link stays marked until the page has stopped on its section
+    const land = () => { if (!going) return; const el = going; going = null; const y = scrollY; el.scrollIntoView({ block: 'start', behavior: 'instant' }); if (Math.abs(scrollY - y) < 3) scrollTo({ top: y, behavior: 'instant' }); };
+    const wait = () => { clearTimeout(idle); idle = setTimeout(land, 160); };
+    addEventListener('scroll', () => going && wait(), { passive: true });
+    ['wheel', 'touchstart', 'keydown'].forEach(k => addEventListener(k, () => { going = null; clearTimeout(idle); }, { passive: true }));
+    links.forEach(a => a.addEventListener('click', e => {
+      const el = document.getElementById(a.hash.slice(1));
+      if (!el || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      going = el; mark(el.id);
+      el.scrollIntoView({ block: 'start', behavior: reduce ? 'instant' : 'smooth' });
+      clearTimeout(idle); idle = setTimeout(land, 400);
+      try { history.replaceState(null, '', a.hash); } catch (_) {}
+    }));
     secs.forEach(s => spy.observe(s));
     const modeBtns = $$('[data-mode]', toc);
     const setMode = m => {
