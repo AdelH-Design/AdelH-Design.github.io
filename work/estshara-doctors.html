@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estshara Doctors App, case study by Adel Haitham</title>
+<meta name="description" content="Estshara Doctors App: one app for doctors who take the next patient and doctors who run their own practice. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Estshara Doctors App, case study by Adel Haitham">
+<meta property="og:description" content="Estshara Doctors App: one app for doctors who take the next patient and doctors who run their own practice. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelhaitham.com/work/estshara-doctors.html">
+<meta property="og:url" content="https://adelhaitham.com/work/estshara-doctors.html">
+<meta property="og:image" content="https://adelhaitham.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>.q-trio{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,32px)}
+.q-trio .phone{max-width:250px}
+.q-trio .phone:nth-child(2){transform:translateY(-24px)}
+.q-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.q-sum h2{font-size:16px;font-weight:600}
+.q-sum p{margin-top:6px;font-size:16px;color:var(--ink2);line-height:1.55}
+@media(max-width:760px){.q-sum{grid-template-columns:minmax(0,1fr)}.q-trio .phone:nth-child(3){display:none}.q-trio .phone:nth-child(2){transform:none}}
+/* journey stepper */
+.q-walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.q-walk .hold{display:grid;place-items:center}.q-walk .phone{max-width:280px}
+.q-side{display:grid;gap:16px}
+.q-side ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.q-side ol button{width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:8px;font-size:15px;color:var(--ink2);display:flex;gap:10px}
+.q-side ol button span{width:16px;color:var(--mute);font-variant-numeric:tabular-nums}
+.q-side ol button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+.q-side ol button[aria-pressed=true] span{color:var(--pin)}
+.q-side [data-note]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:16px;color:var(--ink2);min-height:8.6em}
+.q-side [data-note] b{display:block;color:var(--ink);font-weight:560;margin-bottom:4px}
+@media(max-width:760px){.q-walk{grid-template-columns:minmax(0,1fr)}}
+/* phone beside text */
+.q-pp{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.q-pp .phone{max-width:280px}
+.q-pp h3{font-size:21px;font-weight:600}
+.q-pp p{color:var(--ink2);margin-top:8px;font-size:16.5px;max-width:32em}
+@media(max-width:760px){.q-pp{grid-template-columns:minmax(0,1fr)}}
+.q-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:28px}
+.q-two figure{margin:0}
+.q-two .stage{padding-block:clamp(24px,3vw,40px) 0;overflow:hidden;height:clamp(420px,44vw,560px)}
+.q-two .phone{max-width:270px}
+.q-two figcaption{margin-top:16px;font-size:16px;color:var(--ink2)}
+.q-two figcaption b{display:block;color:var(--ink);font-size:18px;font-weight:600;margin-bottom:4px}
+@media(max-width:700px){.q-two{grid-template-columns:minmax(0,1fr)}.q-two .stage{height:480px}}
+
+
+.phone img{display:block;height:auto}
+/* old app beside the new home */
+.e-ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(28px,4.5vw,64px);align-items:center}
+.e-ba h3,.e-pr h3,.e-side h3{font-size:18px;font-weight:600}
+.e-old ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.e-old .phone{padding:3px;border-radius:13%/6.2%}.e-old .phone img{border-radius:11.8%/5.65%}
+.e-old li p{font-size:14px;color:var(--ink2);margin-top:10px;text-align:center;line-height:1.35}
+.e-new h3{text-align:center;margin-bottom:16px}.e-new .phone{max-width:250px}
+.e-old .why{margin-top:22px;font-size:16.5px;color:var(--ink2);max-width:30em}
+@media(max-width:860px){.e-ba{grid-template-columns:minmax(0,1fr);gap:40px}.e-old ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:138px;overflow-x:auto;scrollbar-width:none;gap:14px;margin-inline:-18px;padding-inline:18px}.e-old ul::-webkit-scrollbar{display:none}}
+/* what people said, and the screen it led to */
+.e-find{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,280px);gap:clamp(24px,5vw,72px);align-items:center}
+.e-find ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.e-find ol button{width:100%;display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 16px;align-items:center;text-align:left;border:0;background:none;border-radius:12px;padding:14px 16px;color:var(--ink2);font-size:16.5px;line-height:1.4}
+.e-find ol button b{font-family:var(--serif);font-weight:600;font-size:38px;line-height:1;color:var(--ink)}
+.e-find ol button b.w{font-family:var(--sans);font-size:15px;font-weight:560;line-height:1.3}
+.e-find ol button:hover{background:rgb(255 253 249/.6)}
+.e-find ol button[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink)}
+.e-find ol button[aria-pressed=true] b{color:var(--blue)}
+.e-find ol button i{display:none;grid-column:2;font-style:normal;font-size:15px;color:var(--ink2)}
+.e-find ol button[aria-pressed=true] i{display:block}
+@media(max-width:800px){.e-find{grid-template-columns:minmax(0,1fr)}.e-find .hold{order:-1}.e-find .phone{max-width:184px}.e-find ol button{grid-template-columns:70px minmax(0,1fr);padding:9px 12px;font-size:16px}.e-find ol button b{font-size:30px}}
+/* two phones that talk to each other */
+.e-pair{display:grid;grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;gap:clamp(16px,6vw,88px);margin-top:24px;position:relative}
+.e-pair figure{margin:0;min-width:0}.e-pair figcaption{font-size:15px;color:var(--ink2);text-align:center;margin-top:14px}
+.e-pair .phone{position:relative}
+.e-hot{position:absolute;border:0;background:none;padding:0;border-radius:6px;cursor:pointer}
+.e-hot::after{content:"";position:absolute;inset:-3px;border-radius:9px;border:2.5px solid var(--blue);opacity:0;transition:opacity .15s}
+.e-hot:hover::after,.e-hot[aria-pressed=true]::after{opacity:1}
+.e-hot[aria-pressed=true]{background:rgb(39 39 255/.1)}
+.e-hot.big{border-radius:999px}.e-hot.big::after{border-radius:999px}
+@media(prefers-reduced-motion:no-preference){.e-pair:not(.used) .e-hot::after{animation:ehot 1.8s ease-in-out infinite}}
+@keyframes ehot{0%,100%{opacity:.15}50%{opacity:.8}}
+.e-say{margin:24px auto 0;font-size:16.5px;color:var(--ink2);max-width:36em;text-align:center;min-height:1.6em}
+.e-say b{color:var(--ink);font-weight:560}
+.e-pair .scr{aspect-ratio:780/1640;position:relative;background:#fff;overscroll-behavior:contain}
+.e-pair .scr img{border-radius:0!important}.e-pair .scr .in{position:relative}
+.e-seg{text-align:center}
+.e-same{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.e-same b{display:block;font-size:17px;font-weight:600}.e-same li{font-size:16px;line-height:1.5;color:var(--ink2)}
+@media(max-width:700px){.e-say{min-height:4.6em}.e-same{grid-template-columns:minmax(0,1fr)}}
+/* three phones in a row */
+.e-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3.4vw,44px)}
+.e-row .phone{max-width:236px}.e-row h3{font-size:17px;font-weight:600;margin-top:18px}.e-row p{font-size:16px;color:var(--ink2);margin-top:4px;line-height:1.5}
+.e-row li{max-width:260px;margin-inline:auto}
+@media(max-width:760px){.e-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(66%,230px);overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding-inline:18px;gap:20px}.e-row::-webkit-scrollbar{display:none}.e-row li{margin:0}}
+#life .stage{height:auto;padding-block:clamp(24px,3vw,40px)}
+/* before and after testing */
+.e-pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.e-pr>div{display:grid;gap:22px;align-content:start}
+.e-pr .phone{max-width:264px}.e-pr h3{text-align:center}.e-pr .now h3{color:var(--blue)}
+.e-pr ul{list-style:none;margin:0 auto;padding:0;display:grid;gap:12px;max-width:24em}
+.e-pr li{font-size:16px;line-height:1.5;color:var(--ink2);padding-left:18px;position:relative}
+.e-pr li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:#CDBFA6}.e-pr .now li::before{background:var(--blue)}
+@media(max-width:760px){.e-pr{gap:14px}.e-pr li{font-size:15px;padding-left:14px}.e-pr>div{gap:16px}}
+
+/* doctors app */
+.d-trio{display:grid;grid-template-columns:repeat(3,minmax(0,250px));justify-content:center;gap:clamp(12px,3vw,32px);align-items:end}
+.d-trio figure{margin:0;min-width:0}.d-trio figure:nth-child(2){transform:translateY(-24px)}
+.d-trio figcaption{margin-top:14px;text-align:center;font-size:15px;color:var(--ink2)}
+@media(max-width:760px){.d-trio{grid-template-columns:repeat(2,minmax(0,1fr))}.d-trio figure:nth-child(2){display:none}.d-trio figcaption{font-size:14px}}
+/* the question that decides */
+.d-ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(24px,4vw,56px);align-items:start;justify-content:center}
+.d-ask .phone{max-width:250px}
+.d-open{display:grid;grid-template-columns:repeat(2,minmax(0,250px));justify-content:center;gap:clamp(12px,2.4vw,28px)}
+.d-ask h3{font-size:17px;font-weight:600;text-align:center;margin-bottom:16px}
+.d-ask figure,.d-open figure{margin:0;min-width:0}.d-ask .cap,.d-open figcaption{margin-top:12px;font-size:15px;color:var(--ink2);text-align:center}
+.d-scr{position:relative}
+@media(max-width:760px){.d-ask{grid-template-columns:minmax(0,1fr)}.d-ask>div:first-child{width:min(62%,230px);margin-inline:auto}}
+.d-t{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px;line-height:1.45;table-layout:fixed}
+.d-t th,.d-t td{text-align:left;vertical-align:top;padding:13px 16px;border-bottom:1px solid var(--line);font-weight:400;color:var(--ink2);transition:background .2s,color .2s}
+.d-t thead th{color:var(--ink);font-weight:600}.d-t tbody th{color:var(--ink);font-weight:560}
+.d-t col:first-child{width:24%}
+.d-t .on{background:var(--card);color:var(--ink)}.d-t thead .on{color:var(--blue);border-radius:12px 12px 0 0}
+@media(max-width:640px){.d-t{font-size:15px}.d-t th,.d-t td{padding:11px 9px}.d-t col:first-child{width:25%}}
+/* pick a moment, or use the phone */
+.d-play{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,280px);gap:clamp(24px,5vw,72px);align-items:center}
+.d-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.d-list button{width:100%;text-align:left;border:0;background:none;border-radius:12px;padding:13px 16px;font-size:16.5px;line-height:1.4;color:var(--ink2);cursor:pointer}
+.d-list button:hover{background:rgb(255 253 249/.6)}
+.d-list button b{display:block;font-weight:560;color:inherit}
+.d-list button span{display:none;margin-top:3px;font-size:16px;color:var(--ink2)}
+.d-list button[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink)}
+.d-list button[aria-pressed=true] span{display:block}
+.d-play .phone{max-width:280px}
+.d-play .e-hot::after,.d-ask .e-hot::after{border-radius:12px}
+@media(prefers-reduced-motion:no-preference){.hint:not(.used) .e-hot.lead::after{animation:ehot 1.8s ease-in-out infinite}}
+@media(max-width:800px){.d-play{grid-template-columns:minmax(0,1fr)}.d-play>.hold{order:-1}.d-play .phone{max-width:230px}.d-list button{padding:10px 12px;font-size:16px}}
+/* hours made for you */
+.d-one{display:grid;grid-template-columns:minmax(0,280px) minmax(0,26em);gap:clamp(24px,5vw,72px);align-items:center;justify-content:center}
+.d-one h3{font-size:20px;font-weight:600}.d-one p{margin-top:8px;font-size:16.5px;color:var(--ink2)}
+@media(max-width:760px){.d-one{grid-template-columns:minmax(0,1fr)}.d-one .phone{max-width:230px}}
+/* both ends of a prescription */
+.d-pair .in{position:relative}.d-pair .scr img{display:block;width:100%;height:auto}
+.d-box{position:absolute;left:2.2%;width:95.6%;border-radius:14px;box-shadow:0 0 0 2.5px var(--blue);background:rgb(39 39 255/.05);pointer-events:none;transition:top .35s,height .35s}
+@media(prefers-reduced-motion:reduce){.d-box{transition:none}}
+/* every screen, by who needs it */
+.d-map{display:flex;justify-content:center;gap:clamp(12px,3vw,40px)}
+.d-map>div{display:grid;gap:14px;align-content:start}
+.d-map i{display:block;width:clamp(11px,2.1vw,24px);aspect-ratio:1/2;border-radius:22%/11%}
+.d-g{display:grid;grid-template-rows:repeat(8,auto);grid-auto-flow:column;gap:clamp(3px,.5vw,6px);justify-content:start}
+.d-map .s i{background:var(--blue)}.d-map .e i{background:var(--ink)}.d-map .f i{background:#C2B08F}
+.d-k{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.d-k li{font-size:16px;line-height:1.5;color:var(--ink2)}.d-k b{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.d-k b::before{content:"";width:9px;height:18px;border-radius:2.5px;background:var(--c)}
+@media(max-width:700px){.d-k{grid-template-columns:minmax(0,1fr)}}
+.d-link{color:var(--blue)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#two">One question</a></li>
+      <li><a href="#queue">The next in line</a></li>
+      <li><a href="#day">A day of bookings</a></li>
+      <li><a href="#hours">Whose hours</a></li>
+      <li><a href="#approved">Getting approved</a></li>
+      <li><a href="#consult">The consultation</a></li>
+      <li><a href="#rx">Both ends</a></li>
+      <li><a href="#shared">What they share</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>Estshara Doctors App</h1>
+      <p class="sub">One app for doctors who take the next patient, and doctors who run their own practice.</p>
+      <p class="intro tell">Some doctors work for Estshara, on a schedule it sets every month. Others work for themselves, with their own hours, prices and clinics. I designed one app that fits both, and meets the <a class="d-link" href="estshara.html">patients app</a> in the middle.</p>
+      <dl class="facts">
+        <div><dt>Company</dt><dd>Estshara, healthcare</dd></div>
+        <div><dt>Role</dt><dd>Product designer</dd></div>
+        <div><dt>When</dt><dd>2021 to 2022</dd></div>
+        <div><dt>Scope</dt><dd>120 screens</dd></div>
+        <div><dt>Platforms</dt><dd>iOS and Android</dd></div>
+      </dl>
+      <div class="stage"><div class="d-trio">
+        <figure><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/line.webp" width="780" height="1560" alt="Estshara doctor: six patients in line" data-full="../assets/img/estshara-doctors/line-full.webp"></div><figcaption>Estshara doctor</figcaption></figure>
+        <figure><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/chat.webp" width="780" height="1560" alt="The chat, the same for both kinds of doctors"></div><figcaption>The same for both</figcaption></figure>
+        <figure><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/book.webp" width="780" height="1560" alt="Freelance doctor: a day of bookings" data-full="../assets/img/estshara-doctors/book-full.webp"></div><figcaption>Freelance doctor</figcaption></figure>
+      </div></div>
+      <div class="q-sum">
+        <div><h2>The problem</h2><p>The two work in opposite ways. One waits for whoever comes next. The other plans a week around online calls, clinics and home visits.</p></div>
+        <div><h2>The decision</h2><p>One app, not two. The consultation is shared, and only what surrounds it changes.</p></div>
+        <div><h2>The result</h2><p>64 of the 120 screens serve both. 14 are only for Estshara doctors, and 42 only for freelancers.</p></div>
+      </div>
+    </header>
+
+    <section class="blk" id="two">
+      <h2>One question decides which app opens</h2>
+      <p class="lead tell">It’s the last step of signing up. Whatever isn’t theirs never shows up. Pick an answer on the phone.</p>
+      <div class="stage d-ask hint" id="dask">
+        <div><h3>The question</h3><div class="phone"><div class="d-scr"><img src="../assets/img/estshara-doctors/join.webp" width="780" height="1560" alt="How would you like to work? Freelance doctor or Estshara doctor" loading="lazy"><button type="button" class="e-hot lead" data-k="f" aria-label="Freelance doctor" style="left:7.18%;top:23.910%;width:85.64%;height:11.795%"></button><button type="button" class="e-hot" data-k="e" aria-label="Estshara doctor" style="left:7.18%;top:36.923%;width:85.64%;height:11.795%"></button></div></div><p class="cap">Last step of signing up</p></div>
+        <div><h3 aria-live="polite" id="dwho">What an Estshara doctor opens</h3><div class="d-open"><figure><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/line.webp" width="780" height="1560" alt="Sessions: patients in line" data-full="../assets/img/estshara-doctors/line-full.webp" loading="lazy"></div><figcaption>Sessions</figcaption></figure><figure><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/prof-e.webp" width="780" height="1560" alt="Profile with schedule, account and statistics" data-full="../assets/img/estshara-doctors/prof-e-full.webp" loading="lazy"></div><figcaption>Profile</figcaption></figure></div></div>
+      </div>
+      <table class="d-t" id="dt"><colgroup><col><col><col></colgroup><thead><tr><td></td><th scope="col">Estshara doctor</th><th scope="col">Freelance doctor</th></tr></thead><tbody>
+        <tr><th scope="row">Patients</th><td>Come one after another</td><td>Book a time</td></tr>
+        <tr><th scope="row">Hours</th><td>Set by Estshara, every month</td><td>Set by the doctor, day by day</td></tr>
+        <tr><th scope="row">Where</th><td>Chat, call and video</td><td>Clinics and home visits too</td></tr>
+        <tr><th scope="row">Numbers</th><td>Statistics</td><td>Earnings, with every payment</td></tr>
+      </tbody></table>
+    </section>
+
+    <section class="blk" id="queue">
+      <h2>Estshara doctors: one patient at a time</h2>
+      <p class="lead tell">A line of waiting people is stressful enough. So the screen has one switch and one button. Use the phone, or pick a moment.</p>
+      <div class="stage d-play hint" id="dq">
+        <ol class="d-list" aria-label="Moments"><li><button type="button" data-s="off" aria-pressed="false"><b>Off duty is really off</b><span>No patients arrive until the doctor goes active.</span></button></li><li><button type="button" data-s="line" aria-pressed="false"><b>One button on the whole list</b><span>Six people in line, and only the first can be accepted. Everyone else shows their place.</span></button></li><li><button type="button" data-s="turn" aria-pressed="false"><b>Nobody gets skipped</b><span>Tap someone further down, and the app says who’s next.</span></button></li><li><button type="button" data-s="inactive" aria-pressed="false"><b>Leaving takes a yes</b><span>The switch asks first, so a stray tap doesn’t stop the patients.</span></button></li><li><button type="button" data-s="chat" aria-pressed="false"><b>Accept, and it starts</b><span>The chat opens with the patient’s history and files at the top.</span></button></li></ol>
+        <div class="hold"><div class="phone"><div class="d-scr"><img src="../assets/img/estshara-doctors/q-off.webp" width="780" height="1560" alt="" loading="lazy"><div data-hots></div></div></div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="day">
+      <h2>Freelance doctors: a day in three places</h2>
+      <p class="lead tell">The same day can hold a chat, a clinic visit and a home visit. They share one list, and each booking gets the one button it needs. Pick a booking.</p>
+      <div class="stage d-play" data-steps>
+        <ol class="d-list" aria-label="Bookings"><li><button type="button" data-go="0"><b>Chat at 4:00 pm</b><span>“Start” works from five minutes before. Any earlier, and the app says so.</span></button></li><li><button type="button" data-go="1"><b>Clinic visit at 4:30 pm</b><span>Nothing to start and nowhere to go, because the patient comes to the doctor.</span></button></li><li><button type="button" data-go="2"><b>Home visit at 6:20 pm</b><span>The button becomes the address, with the map and a phone number.</span></button></li><li><button type="button" data-go="3"><b>A call on Saturday</b><span>It’s in the list already, with a grey button until its time comes.</span></button></li></ol>
+        <div class="hold"><div class="phone" data-step><img class="zoomable" src="../assets/img/estshara-doctors/b-chat.webp" width="780" height="1560" alt="Too early to start: the chat opens 5 minutes before the booking" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara-doctors/b-clinic.webp" width="780" height="1560" alt="Clinic booking with one button, Patient details" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara-doctors/b-home.webp" width="780" height="1560" alt="Home visit address with a call link and a map button" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara-doctors/b-later.webp" width="780" height="1560" alt="Bookings on Saturday with grey Start buttons" loading="lazy"></div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="hours">
+      <h2>Hours that are given, and hours that are made</h2>
+      <p class="lead tell">For one doctor the schedule is something to read. For the other it’s something to build, and then to change when life gets in the way.</p>
+      <div class="tabs" data-tabs><div class="seg" role="tablist" aria-label="Kind of doctor"><button type="button" role="tab" id="dh0" aria-controls="dhp0" aria-selected="true">Freelance doctor</button><button type="button" role="tab" id="dh1" aria-controls="dhp1" aria-selected="false" tabindex="-1">Estshara doctor</button></div>
+        <div class="panelwrap">
+          <div role="tabpanel" id="dhp0" aria-labelledby="dh0"><div class="q-walk stage" data-steps>
+            <div class="hold"><div class="phone" data-step><img class="zoomable" src="../assets/img/estshara-doctors/setup.webp" width="780" height="1560" alt="Work schedule set up with three services" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara-doctors/online.webp" width="780" height="1560" alt="Online consultations with working days, hours and price" data-full="../assets/img/estshara-doctors/online-full.webp" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara-doctors/days.webp" width="780" height="1560" alt="Upcoming days with the number of bookings on each" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara-doctors/days-ask.webp" width="780" height="1560" alt="Take tomorrow off? Your 2 bookings will be cancelled" loading="lazy"></div><div class="phone" data-step hidden><img class="zoomable" src="../assets/img/estshara-doctors/days-off.webp" width="780" height="1560" alt="A day off in the list with an Undo button" loading="lazy"></div></div>
+            <div class="q-side">
+              <div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div>
+              <ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>Three services, set up apart</button></li><li><button type="button" data-go="1"><span>2</span>Hours and price on one page</button></li><li><button type="button" data-go="2"><span>3</span>Then every day shows its bookings</button></li><li><button type="button" data-go="3"><span>4</span>A day off says what it costs</button></li><li><button type="button" data-go="4"><span>5</span>And it can be undone</button></li></ol>
+              <div data-note><b>Three services, set up apart</b>Online, home visits and clinics each have their own days, hours and price.</div><div data-note hidden><b>Hours and price on one page</b>Pick the days, the hours, the session length and what it costs.</div><div data-note hidden><b>Then every day shows its bookings</b>Change a day’s hours or take it off, without touching the rest of the month.</div><div data-note hidden><b>A day off says what it costs</b>Two bookings cancelled, and those patients get their money back. All of it said before the tap.</div><div data-note hidden><b>And it can be undone</b>The day stays in the list with an Undo next to it.</div>
+            </div>
+          </div></div>
+          <div role="tabpanel" id="dhp1" aria-labelledby="dh1" hidden><div class="stage d-one"><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/sched-e.webp" width="780" height="1560" alt="Work schedule for July, set by Estshara" loading="lazy"></div><div><h3>Nothing to set up</h3><p>Estshara sets the month. The app shows it day by day, and doesn’t offer buttons that wouldn’t do anything.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk" id="approved">
+      <h2>Approved before the first patient</h2>
+      <p class="lead tell">From here on, both doctors see the same screens. Before anyone treats a patient, Estshara checks that they’re really a doctor.</p>
+      <div class="stage"><ol class="e-row" data-hs>
+        <li><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/docs.webp" width="780" height="1560" alt="Sign up step three, documents to upload" data-full="../assets/img/estshara-doctors/docs-full.webp" loading="lazy"></div><h3>Say why it’s needed</h3><p>What the papers are for, and that they stay private, comes before the first upload.</p></li>
+        <li><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/review.webp" width="780" height="1560" alt="Application under review, up to 3 working days" loading="lazy"></div><h3>Give the wait a length</h3><p>Up to 3 working days, and they can look around the app until then.</p></li>
+        <li><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/docs-again.webp" width="780" height="1560" alt="Three documents to upload again, each with its reason" loading="lazy"></div><h3>Refuse with a reason</h3><p>Each paper says what was wrong with it, and only those are asked for again.</p></li>
+      </ol></div>
+    </section>
+
+    <section class="blk" id="consult">
+      <h2>The consultation is the same for both</h2>
+      <p class="lead tell">Booked or next in line, once the patient joins it’s one doctor and one patient. The clock is running, so nothing needed is more than one tap away.</p>
+      <div class="stage"><ol class="e-row" data-hs>
+        <li><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/chat.webp" width="780" height="1560" alt="Chat with the time left, the patient’s history and five files at the top" loading="lazy"></div><h3>Time left, always in view</h3><p>History and files sit under it, above the conversation.</p></li>
+        <li><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/chat-hist.webp" width="780" height="1560" alt="The patient’s history opened over the chat" loading="lazy"></div><h3>History over the chat</h3><p>Chronic diseases and allergies come first. Close it, and the chat is where it was.</p></li>
+        <li><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/after.webp" width="780" height="1560" alt="The chat is finished, with a button to write the prescription" loading="lazy"></div><h3>One thing left to do</h3><p>The chat ends on the prescription, while it’s all still fresh.</p></li>
+      </ol></div>
+    </section>
+
+    <section class="blk" id="rx">
+      <h2>What the doctor writes is what the patient orders</h2>
+      <p class="lead tell">The doctor fills in fields, not a blank page. That’s why each part can arrive in the patients app with its own order button. Pick a part to see both ends.</p>
+      <div class="stage">
+        <div class="e-seg"><div class="seg" role="group" aria-label="Part of the prescription" id="dseg"><button type="button" data-k="med">Medicines</button><button type="button" data-k="lab">Lab test</button><button type="button" data-k="rad">Scan</button></div></div>
+        <div class="e-pair d-pair" id="drx">
+          <figure><div class="phone"><div class="scr" tabindex="0" role="group" aria-label="Doctor’s prescription form, scrolls"><div class="in"><img src="../assets/img/estshara-doctors/rx.webp" width="780" height="3289" alt="Prescription form with two medicines, a blood sugar test and a chest X-ray" loading="lazy"><div class="d-box"></div></div></div></div><figcaption>The doctor writes</figcaption></figure>
+          <figure><div class="phone"><div class="scr" tabindex="0" role="group" aria-label="Patient’s prescription, scrolls"><div class="in"><img src="../assets/img/estshara/rx-full.webp" width="780" height="2225" alt="The same prescription in the patients app, with a button to order each part" loading="lazy"><div class="d-box"></div></div></div></div><figcaption>The patient orders</figcaption></figure>
+        </div>
+        <p class="e-say" aria-live="polite" id="dsay"></p>
+      </div>
+    </section>
+
+    <section class="blk" id="shared">
+      <h2>More in common than apart</h2>
+      <p class="lead tell">Every screen in the app, by who needs it. More than half are drawn once and used by both, so a change to the chat or the prescription is made in one place.</p>
+      <div class="stage"><div class="d-map" role="img" aria-label="14 screens only for Estshara doctors, 64 shared, 42 only for freelance doctors"><div class="e"><div class="d-g" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="s"><div class="d-g" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="f"><div class="d-g" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div>
+      <ul class="d-k"><li style="--c:var(--ink)"><b>14 for Estshara doctors</b>The line, the switch, a schedule to read and statistics.</li><li style="--c:var(--blue)"><b>64 for both</b>Signing up, approval, chat, call and video, prescriptions, history and notifications.</li><li style="--c:#C2B08F"><b>42 for freelancers</b>Bookings, hours and prices, days off, clinics and earnings.</li></ul>
+    </section>
+
+    <a class="next" href="iep.html"><div><span>Next case study</span><b>IEP</b></div><span>Institutional Effectiveness Platform</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+(()=>{
+const A='../assets/img/estshara-doctors/',$=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// the sign up question
+const ask=$('#dask'),im=$$('.phone img',ask),dt=$('#dt');
+const K={e:['join','What an Estshara doctor opens',['line','Sessions: patients in line'],['prof-e','Profile with schedule, account and statistics']],f:['join-f','What a freelance doctor opens',['book','Sessions: a day of bookings'],['prof-f','Profile with clinics, prices and earnings']]};
+const kind=(k,user)=>{const[j,t,a,b]=K[k];im[0].src=A+j+'.webp';[a,b].forEach(([n,l],i)=>{im[i+1].src=A+n+'.webp';im[i+1].dataset.full=A+n+'-full.webp';im[i+1].alt=l});$('#dwho').textContent=t;
+  $$('tr',dt).forEach(r=>{r.children[1].classList.toggle('on',k==='e');r.children[2].classList.toggle('on',k==='f')});$$('.e-hot',ask).forEach(h=>h.setAttribute('aria-label',(h.dataset.k==='f'?'Freelance doctor':'Estshara doctor')+(h.dataset.k===k?', chosen':'')));if(user)ask.classList.add('used')};
+$$('.e-hot',ask).forEach(b=>b.addEventListener('click',()=>kind(b.dataset.k,true)));kind('e');
+// the line of patients: a small working copy
+const q=$('#dq'),qi=$('.phone img',q),hs=$('[data-hots]',q);let tm=0;
+const Q={off:['q-off','Sessions, not active',[[26,1022,728,100,'line','Go active',1],[620,221,116,76,'line','Turn the switch on']]],
+line:['line','Six patients in line, the first with an Accept button',[[56,713,668,78,'wait','Accept Adel Haitham',1],[26,843,728,299,'turn','Omar Hassan, second in line'],[26,1164,728,250,'turn','Noha Salem, third in line'],[620,221,116,76,'inactive','Turn the switch off']]],
+turn:['line-turn','One patient at a time. Start with the first in line',[[86,921,607,100,'line','OK',1]]],
+inactive:['line-inactive','Go inactive? You won’t get new patients until you’re active again',[[86,862,607,100,'off','Go inactive',1],[86,979,607,100,'line','Stay active']]],
+wait:['wait','Adel Haitham is joining your chat',[]],
+chat:['chat','Chat with Adel Haitham',[[30,195,350,78,'hist','Patient’s history',1],[30,84,60,66,'line','Back to the line']]],
+hist:['chat-hist','Adel’s history over the chat',[[672,253,70,70,'chat','Close',1]]]};
+Object.values(Q).forEach(([n])=>{new Image().src=A+n+'.webp'});
+const go=(s,user)=>{clearTimeout(tm);const[n,a,h]=Q[s],on=s==='wait'||s==='hist'?'chat':s,had=hs.contains(document.activeElement);qi.src=A+n+'.webp';qi.alt=a;
+  hs.innerHTML=h.map(([x,y,w,t,k,l,m])=>`<button type="button" class="e-hot${m?' lead':''}" data-s="${k}" aria-label="${l}" style="left:${x/7.8}%;top:${y/15.6}%;width:${w/7.8}%;height:${t/15.6}%"></button>`).join('');
+  $$('.d-list button',q).forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===on));if(user)q.classList.add('used');if(had&&hs.firstElementChild)hs.firstElementChild.focus({preventScroll:true});
+  if(s==='wait')tm=setTimeout(()=>{go('chat');if(had&&hs.firstElementChild)hs.firstElementChild.focus({preventScroll:true})},1500)};
+q.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)go(b.dataset.s==='chat'&&b.closest('.d-list')?'wait':b.dataset.s,true)});go('off');
+// both ends of the prescription
+const rx=$('#drx'),sc=$$('.scr',rx),bx=$$('.d-box',rx),HT=[3289,2225];
+const R={med:[[784,1080],[508,682],'<b>Two medicines, with dose, timing and days.</b> They arrive ready to order.'],lab:[[1885,438],[1212,408],'<b>The note travels with the test.</b> The patient knows to fast for six hours.'],rad:[[2345,440],[1643,410],'<b>A chest X-ray,</b> ready to book at a scan center.']};
+const pick=(k,user)=>{const r=R[k];$$('#dseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));$('#dsay').innerHTML=r[2];
+  sc.forEach((s,i)=>{const[t,h]=r[i];bx[i].style.top=t/HT[i]*100+'%';bx[i].style.height=h/HT[i]*100+'%';if(user){const f=s.clientWidth/780,room=(s.clientHeight-h*f)/2;s.scrollTo({top:t*f-Math.max(12,room),behavior:calm?'auto':'smooth'})}})};
+$$('#dseg button').forEach(b=>b.addEventListener('click',()=>pick(b.dataset.k,true)));pick('med');
+})();
+</script>
+</body>
+</html>
