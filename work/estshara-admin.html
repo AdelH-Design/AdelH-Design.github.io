@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estshara Admin Portal, case study by Adel Haitham</title>
+<meta name="description" content="Estshara Admin Portal: where one team runs the patients app and the doctors app, from who is waiting to who is on shift. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Estshara Admin Portal, case study by Adel Haitham">
+<meta property="og:description" content="Estshara Admin Portal: where one team runs the patients app and the doctors app, from who is waiting to who is on shift. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelhaitham.com/work/estshara-admin.html">
+<meta property="og:url" content="https://adelhaitham.com/work/estshara-admin.html">
+<meta property="og:image" content="https://adelhaitham.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>.q-trio{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,32px)}
+.q-trio .phone{max-width:250px}
+.q-trio .phone:nth-child(2){transform:translateY(-24px)}
+.q-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.q-sum h2{font-size:16px;font-weight:600}
+.q-sum p{margin-top:6px;font-size:16px;color:var(--ink2);line-height:1.55}
+@media(max-width:760px){.q-sum{grid-template-columns:minmax(0,1fr)}.q-trio .phone:nth-child(3){display:none}.q-trio .phone:nth-child(2){transform:none}}
+/* journey stepper */
+.q-walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.q-walk .hold{display:grid;place-items:center}.q-walk .phone{max-width:280px}
+.q-side{display:grid;gap:16px}
+.q-side ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.q-side ol button{width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:8px;font-size:15px;color:var(--ink2);display:flex;gap:10px}
+.q-side ol button span{width:16px;color:var(--mute);font-variant-numeric:tabular-nums}
+.q-side ol button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+.q-side ol button[aria-pressed=true] span{color:var(--pin)}
+.q-side [data-note]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:16px;color:var(--ink2);min-height:8.6em}
+.q-side [data-note] b{display:block;color:var(--ink);font-weight:560;margin-bottom:4px}
+@media(max-width:760px){.q-walk{grid-template-columns:minmax(0,1fr)}}
+/* phone beside text */
+.q-pp{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.q-pp .phone{max-width:280px}
+.q-pp h3{font-size:21px;font-weight:600}
+.q-pp p{color:var(--ink2);margin-top:8px;font-size:16.5px;max-width:32em}
+@media(max-width:760px){.q-pp{grid-template-columns:minmax(0,1fr)}}
+.q-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:28px}
+.q-two figure{margin:0}
+.q-two .stage{padding-block:clamp(24px,3vw,40px) 0;overflow:hidden;height:clamp(420px,44vw,560px)}
+.q-two .phone{max-width:270px}
+.q-two figcaption{margin-top:16px;font-size:16px;color:var(--ink2)}
+.q-two figcaption b{display:block;color:var(--ink);font-size:18px;font-weight:600;margin-bottom:4px}
+@media(max-width:700px){.q-two{grid-template-columns:minmax(0,1fr)}.q-two .stage{height:480px}}
+
+
+.phone img{display:block;height:auto}
+/* old app beside the new home */
+.e-ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(28px,4.5vw,64px);align-items:center}
+.e-ba h3,.e-pr h3,.e-side h3{font-size:18px;font-weight:600}
+.e-old ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.e-old .phone{padding:3px;border-radius:13%/6.2%}.e-old .phone img{border-radius:11.8%/5.65%}
+.e-old li p{font-size:14px;color:var(--ink2);margin-top:10px;text-align:center;line-height:1.35}
+.e-new h3{text-align:center;margin-bottom:16px}.e-new .phone{max-width:250px}
+.e-old .why{margin-top:22px;font-size:16.5px;color:var(--ink2);max-width:30em}
+@media(max-width:860px){.e-ba{grid-template-columns:minmax(0,1fr);gap:40px}.e-old ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:138px;overflow-x:auto;scrollbar-width:none;gap:14px;margin-inline:-18px;padding-inline:18px}.e-old ul::-webkit-scrollbar{display:none}}
+/* what people said, and the screen it led to */
+.e-find{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,280px);gap:clamp(24px,5vw,72px);align-items:center}
+.e-find ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.e-find ol button{width:100%;display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 16px;align-items:center;text-align:left;border:0;background:none;border-radius:12px;padding:14px 16px;color:var(--ink2);font-size:16.5px;line-height:1.4}
+.e-find ol button b{font-family:var(--serif);font-weight:600;font-size:38px;line-height:1;color:var(--ink)}
+.e-find ol button b.w{font-family:var(--sans);font-size:15px;font-weight:560;line-height:1.3}
+.e-find ol button:hover{background:rgb(255 253 249/.6)}
+.e-find ol button[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink)}
+.e-find ol button[aria-pressed=true] b{color:var(--blue)}
+.e-find ol button i{display:none;grid-column:2;font-style:normal;font-size:15px;color:var(--ink2)}
+.e-find ol button[aria-pressed=true] i{display:block}
+@media(max-width:800px){.e-find{grid-template-columns:minmax(0,1fr)}.e-find .hold{order:-1}.e-find .phone{max-width:184px}.e-find ol button{grid-template-columns:70px minmax(0,1fr);padding:9px 12px;font-size:16px}.e-find ol button b{font-size:30px}}
+/* two phones that talk to each other */
+.e-pair{display:grid;grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;gap:clamp(16px,6vw,88px);margin-top:24px;position:relative}
+.e-pair figure{margin:0;min-width:0}.e-pair figcaption{font-size:15px;color:var(--ink2);text-align:center;margin-top:14px}
+.e-pair .phone{position:relative}
+.e-hot{position:absolute;border:0;background:none;padding:0;border-radius:6px;cursor:pointer}
+.e-hot::after{content:"";position:absolute;inset:-3px;border-radius:9px;border:2.5px solid var(--blue);opacity:0;transition:opacity .15s}
+.e-hot:hover::after,.e-hot[aria-pressed=true]::after{opacity:1}
+.e-hot[aria-pressed=true]{background:rgb(39 39 255/.1)}
+.e-hot.big{border-radius:999px}.e-hot.big::after{border-radius:999px}
+@media(prefers-reduced-motion:no-preference){.e-pair:not(.used) .e-hot::after{animation:ehot 1.8s ease-in-out infinite}}
+@keyframes ehot{0%,100%{opacity:.15}50%{opacity:.8}}
+.e-say{margin:24px auto 0;font-size:16.5px;color:var(--ink2);max-width:36em;text-align:center;min-height:1.6em}
+.e-say b{color:var(--ink);font-weight:560}
+.e-pair .scr{aspect-ratio:780/1640;position:relative;background:#fff;overscroll-behavior:contain}
+.e-pair .scr img{border-radius:0!important}.e-pair .scr .in{position:relative}
+.e-seg{text-align:center}
+.e-same{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.e-same b{display:block;font-size:17px;font-weight:600}.e-same li{font-size:16px;line-height:1.5;color:var(--ink2)}
+@media(max-width:700px){.e-say{min-height:4.6em}.e-same{grid-template-columns:minmax(0,1fr)}}
+/* three phones in a row */
+.e-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3.4vw,44px)}
+.e-row .phone{max-width:236px}.e-row h3{font-size:17px;font-weight:600;margin-top:18px}.e-row p{font-size:16px;color:var(--ink2);margin-top:4px;line-height:1.5}
+.e-row li{max-width:260px;margin-inline:auto}
+@media(max-width:760px){.e-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(66%,230px);overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding-inline:18px;gap:20px}.e-row::-webkit-scrollbar{display:none}.e-row li{margin:0}}
+#life .stage{height:auto;padding-block:clamp(24px,3vw,40px)}
+/* before and after testing */
+.e-pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.e-pr>div{display:grid;gap:22px;align-content:start}
+.e-pr .phone{max-width:264px}.e-pr h3{text-align:center}.e-pr .now h3{color:var(--blue)}
+.e-pr ul{list-style:none;margin:0 auto;padding:0;display:grid;gap:12px;max-width:24em}
+.e-pr li{font-size:16px;line-height:1.5;color:var(--ink2);padding-left:18px;position:relative}
+.e-pr li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:#CDBFA6}.e-pr .now li::before{background:var(--blue)}
+@media(max-width:760px){.e-pr{gap:14px}.e-pr li{font-size:15px;padding-left:14px}.e-pr>div{gap:16px}}
+
+/* doctors app */
+.d-trio{display:grid;grid-template-columns:repeat(3,minmax(0,250px));justify-content:center;gap:clamp(12px,3vw,32px);align-items:end}
+.d-trio figure{margin:0;min-width:0}.d-trio figure:nth-child(2){transform:translateY(-24px)}
+.d-trio figcaption{margin-top:14px;text-align:center;font-size:15px;color:var(--ink2)}
+@media(max-width:760px){.d-trio{grid-template-columns:repeat(2,minmax(0,1fr))}.d-trio figure:nth-child(2){display:none}.d-trio figcaption{font-size:14px}}
+/* the question that decides */
+.d-ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(24px,4vw,56px);align-items:start;justify-content:center}
+.d-ask .phone{max-width:250px}
+.d-open{display:grid;grid-template-columns:repeat(2,minmax(0,250px));justify-content:center;gap:clamp(12px,2.4vw,28px)}
+.d-ask h3{font-size:17px;font-weight:600;text-align:center;margin-bottom:16px}
+.d-ask figure,.d-open figure{margin:0;min-width:0}.d-ask .cap,.d-open figcaption{margin-top:12px;font-size:15px;color:var(--ink2);text-align:center}
+.d-scr{position:relative}
+@media(max-width:760px){.d-ask{grid-template-columns:minmax(0,1fr)}.d-ask>div:first-child{width:min(62%,230px);margin-inline:auto}}
+.d-t{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px;line-height:1.45;table-layout:fixed}
+.d-t th,.d-t td{text-align:left;vertical-align:top;padding:13px 16px;border-bottom:1px solid var(--line);font-weight:400;color:var(--ink2);transition:background .2s,color .2s}
+.d-t thead th{color:var(--ink);font-weight:600}.d-t tbody th{color:var(--ink);font-weight:560}
+.d-t col:first-child{width:24%}
+.d-t .on{background:var(--card);color:var(--ink)}.d-t thead .on{color:var(--blue);border-radius:12px 12px 0 0}
+@media(max-width:640px){.d-t{font-size:15px}.d-t th,.d-t td{padding:11px 9px}.d-t col:first-child{width:25%}}
+/* pick a moment, or use the phone */
+.d-play{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,280px);gap:clamp(24px,5vw,72px);align-items:center}
+.d-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.d-list button{width:100%;text-align:left;border:0;background:none;border-radius:12px;padding:13px 16px;font-size:16.5px;line-height:1.4;color:var(--ink2);cursor:pointer}
+.d-list button:hover{background:rgb(255 253 249/.6)}
+.d-list button b{display:block;font-weight:560;color:inherit}
+.d-list button span{display:none;margin-top:3px;font-size:16px;color:var(--ink2)}
+.d-list button[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink)}
+.d-list button[aria-pressed=true] span{display:block}
+.d-play .phone{max-width:280px}
+.d-play .e-hot::after,.d-ask .e-hot::after{border-radius:12px}
+@media(prefers-reduced-motion:no-preference){.hint:not(.used) .e-hot.lead::after{animation:ehot 1.8s ease-in-out infinite}}
+@media(max-width:800px){.d-play{grid-template-columns:minmax(0,1fr)}.d-play>.hold{order:-1}.d-play .phone{max-width:230px}.d-list button{padding:10px 12px;font-size:16px}}
+/* hours made for you */
+.d-one{display:grid;grid-template-columns:minmax(0,280px) minmax(0,26em);gap:clamp(24px,5vw,72px);align-items:center;justify-content:center}
+.d-one h3{font-size:20px;font-weight:600}.d-one p{margin-top:8px;font-size:16.5px;color:var(--ink2)}
+@media(max-width:760px){.d-one{grid-template-columns:minmax(0,1fr)}.d-one .phone{max-width:230px}}
+/* both ends of a prescription */
+.d-pair .in{position:relative}.d-pair .scr img{display:block;width:100%;height:auto}
+.d-box{position:absolute;left:2.2%;width:95.6%;border-radius:14px;box-shadow:0 0 0 2.5px var(--blue);background:rgb(39 39 255/.05);pointer-events:none;transition:top .35s,height .35s}
+@media(prefers-reduced-motion:reduce){.d-box{transition:none}}
+/* every screen, by who needs it */
+.d-map{display:flex;justify-content:center;gap:clamp(12px,3vw,40px)}
+.d-map>div{display:grid;gap:14px;align-content:start}
+.d-map i{display:block;width:clamp(11px,2.1vw,24px);aspect-ratio:1/2;border-radius:22%/11%}
+.d-g{display:grid;grid-template-rows:repeat(8,auto);grid-auto-flow:column;gap:clamp(3px,.5vw,6px);justify-content:start}
+.d-map .s i{background:var(--blue)}.d-map .e i{background:var(--ink)}.d-map .f i{background:#C2B08F}
+.d-k{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.d-k li{font-size:16px;line-height:1.5;color:var(--ink2)}.d-k b{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.d-k b::before{content:"";width:9px;height:18px;border-radius:2.5px;background:var(--c)}
+@media(max-width:700px){.d-k{grid-template-columns:minmax(0,1fr)}}
+.d-link{color:var(--blue)}
+
+/* admin portal */
+.a-hero{position:relative;padding-bottom:clamp(20px,4%,44px)}
+.a-hero .browser{width:82%;margin-inline:auto}.a-hero .shot{aspect-ratio:1440/960;overflow:hidden}.a-hero .shot img{width:100%;height:auto}
+.a-hero .phone{position:absolute;bottom:0;width:19.5%;max-width:none;padding:clamp(3px,.45vw,6px);border-radius:13%/6.4%}
+.a-hero .phone img{border-radius:11.8%/5.8%}
+.a-hero .phone:nth-of-type(2){left:0}.a-hero .phone:nth-of-type(3){right:0}
+@media(max-width:720px){.a-hero .browser{width:100%}.a-hero{padding-bottom:34%}.a-hero .phone{width:27%}.a-hero .phone:nth-of-type(2){left:6%}.a-hero .phone:nth-of-type(3){right:6%}.a-hero .shot{aspect-ratio:1440/1000}}
+/* one consultation, three sides */
+.a-segs{display:flex;justify-content:center;margin-bottom:28px}
+.a-three{display:grid;grid-template-columns:minmax(0,216px) minmax(0,340px) minmax(0,216px);justify-content:center;align-items:center;gap:clamp(16px,3.4vw,48px);min-height:clamp(480px,44vw,590px)}
+.a-three figure{margin:0;min-width:0}.a-three figcaption{text-align:center;font-size:15px;color:var(--ink2);margin-top:14px}
+.a-three.two{grid-template-columns:minmax(0,216px) minmax(0,440px)}
+.a-panel{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);background:#fff}.a-panel img{width:100%;height:auto}
+.a-three .mid figcaption{font-weight:560;color:var(--ink)}
+@media(max-width:760px){.a-three,.a-three.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px;min-height:0}.a-three .mid{grid-column:1/-1;order:-1}.a-three.two .pt{grid-column:1/-1;max-width:190px;margin-inline:auto}.a-segs .seg button{padding:0 9px;font-size:13.5px}}
+/* questions for the live monitor */
+.a-qs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.a-qs button{border:1px solid var(--line2);background:var(--card);border-radius:999px;min-height:44px;padding:0 18px;font-size:15.5px;color:var(--ink2);transition:border-color .15s,color .15s,background .15s}
+.a-qs button:hover{border-color:var(--ink);color:var(--ink)}.a-qs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.a-say{margin-top:20px;font-size:16.5px;color:var(--ink2);max-width:44em;min-height:3.1em}.a-say b{color:var(--ink);font-weight:560}
+.a-mon{position:relative}.a-mon img{width:100%;height:auto}.a-mon svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.a-mon .dim{fill:#181D2E;fill-opacity:.58;transition:opacity .25s}.a-mon .ring{fill:none;stroke:var(--blue);stroke-width:4}
+@media(max-width:700px){.a-pan{overflow-x:auto;scrollbar-width:none}.a-pan::-webkit-scrollbar{display:none}.a-pan>*{width:780px;max-width:none}.a-say{min-height:6em}}
+/* a screen you can use */
+.a-use{position:relative}.a-use img{width:100%;height:auto}
+.a-use .e-hot::after{border-radius:10px;inset:-2px}
+@media(prefers-reduced-motion:no-preference){.hint:not(.used) .a-use .e-hot.lead::after{animation:ehot 1.8s ease-in-out infinite}}
+.a-view{aspect-ratio:1440/1024;overflow-y:auto;overscroll-behavior:auto;scrollbar-width:thin}
+.a-cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-top:20px;font-size:16.5px;color:var(--ink2)}.a-cap p{max-width:42em;flex:1 1 20em;min-height:3.1em}.a-cap b{color:var(--ink);font-weight:560}
+/* what the team decides, what the doctor reads */
+.a-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:clamp(20px,4vw,56px);align-items:center;margin-top:24px}
+.a-pair figure{margin:0;min-width:0}.a-pair figcaption{text-align:center;font-size:15px;color:var(--ink2);margin-top:14px}
+.a-pair .in{position:relative}.a-pair .phone{max-width:260px}.a-pair .phone .in{overflow:hidden;border-radius:31px}
+.a-box{position:absolute;border-radius:12px;box-shadow:0 0 0 2.5px var(--blue);background:rgb(39 39 255/.05);pointer-events:none;transition:all .35s}
+.a-pair .e-hot::after{border-radius:14px}.a-pair .e-hot[aria-pressed=true]{background:none}.a-pair .e-hot[aria-pressed=true]::after{opacity:0}
+@media(prefers-reduced-motion:reduce){.a-box{transition:none}}
+@media(max-width:760px){.a-pair{grid-template-columns:minmax(0,1fr);gap:28px}.a-pair .phone{max-width:230px}}
+/* switches that change the app */
+.a-set{display:grid;grid-template-columns:minmax(0,520px) minmax(0,260px);gap:clamp(24px,6vw,88px);align-items:center;justify-content:center}
+.a-set figure{margin:0;min-width:0}.a-set figcaption{text-align:center;font-size:15px;color:var(--ink2);margin-top:14px}
+.a-card{position:relative}.a-card .row{position:absolute;left:0;width:100%;background-size:100% auto}
+.a-card button{position:absolute;right:0;top:0;width:100%;height:100%;border:0;background:none;padding:0;border-radius:12px}
+.a-card button::after{content:"";position:absolute;right:3.2%;top:50%;width:12.4%;aspect-ratio:56/36;transform:translateY(-50%);border-radius:99px;border:2.5px solid var(--blue);opacity:0;transition:opacity .15s}
+.a-card button:hover::after,.a-card button:focus-visible::after{opacity:1}
+@media(prefers-reduced-motion:no-preference){.a-set:not(.used) .a-card .lead::after{animation:ehot 1.8s ease-in-out infinite}}
+.a-app{position:relative;overflow:hidden;border-radius:31px}
+.a-opts{position:absolute;left:7.2%;top:77.3%;width:85.6%;height:7.7%;display:flex;gap:2.4%}
+.a-opts span{flex:1 1 0;min-width:0;border:1px solid #E9EAEC;border-radius:10px;background:#fff;display:grid;place-items:center;overflow:hidden;transition:flex-grow .3s,opacity .2s}
+.a-opts span.sel{border-color:#22B6E8;background:#EDFAFF}
+.a-opts img{height:100%;width:auto;border-radius:0!important;max-width:none}
+.a-none{position:absolute;left:0;right:0;top:71.4%;height:15.6%;background:#F3F5F7}
+@media(max-width:760px){.a-set{grid-template-columns:minmax(0,1fr)}.a-set .phone{max-width:230px}}
+/* the same list */
+.a-pts{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.a-pts b{display:block;font-size:17px;font-weight:600;color:var(--ink)}.a-pts li{font-size:16px;line-height:1.5;color:var(--ink2)}
+@media(max-width:700px){.a-pts{grid-template-columns:minmax(0,1fr)}}
+.a-tabs{display:flex;margin-bottom:20px;overflow-x:auto;scrollbar-width:none}.a-tabs::-webkit-scrollbar{display:none}.a-tabs .seg{flex:none}
+.stp > .stage{padding:clamp(14px,2.4vw,32px)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#one">One chat, three views</a></li>
+      <li><a href="#live">Live Monitoring</a></li>
+      <li><a href="#shifts">Planning a month</a></li>
+      <li><a href="#papers">Approving doctors</a></li>
+      <li><a href="#phone">Booking for callers</a></li>
+      <li><a href="#settings">App on/off switches</a></li>
+      <li><a href="#numbers">The numbers</a></li>
+      <li><a href="#list">One layout for all lists</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>Estshara Admin Portal</h1>
+      <p class="sub">Where one team runs both apps: who’s waiting, who’s working and what went wrong.</p>
+      <p class="intro tell">Every consultation in the <a class="d-link" href="estshara.html">patients app</a> and the <a class="d-link" href="estshara-doctors.html">doctors app</a> passes through here. I designed the portal Estshara’s team uses to keep both moving, from approving a doctor to changing what patients see.</p>
+      <dl class="facts">
+        <div><dt>Company</dt><dd>Estshara, healthcare</dd></div>
+        <div><dt>Role</dt><dd>Product designer</dd></div>
+        <div><dt>When</dt><dd>2021 to 2022</dd></div>
+        <div><dt>Scope</dt><dd>106 screens</dd></div>
+        <div><dt>Platform</dt><dd>Web</dd></div>
+      </dl>
+      <div class="stage"><div class="a-hero">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img class=zoomable src="../assets/img/estshara-admin/live.webp" width="2000" height="1803" alt="Live monitor with doctors online and patients waiting, with a doctor, and just finished"></div></div>
+        <div class="phone"><img class=zoomable src="../assets/img/estshara/wait.webp" width="780" height="1640" alt="Patients app: the wait before a chat"></div>
+        <div class="phone"><img class=zoomable src="../assets/img/estshara-doctors/line.webp" width="780" height="1560" alt="Doctors app: patients in line"></div>
+      </div></div>
+      <div class="q-sum">
+        <div><h2>The problem</h2><p>Patients, two kinds of doctors, labs, pharmacies and insurance companies all depend on one team. When something stalls, a patient is the one waiting.</p></div>
+        <div><h2>The decision</h2><p>Build the portal around the consultation. The team sees the same people, orders and statuses as the apps, at the same moment.</p></div>
+        <div><h2>The result</h2><p>12 sections in one menu, for everything from tonight’s shift to next month’s promo code.</p></div>
+      </div>
+    </header>
+
+    <section class="blk" id="one">
+      <h2>One consultation, seen from three sides</h2>
+      <p class="lead tell">Adel has a fever and wants to chat with a doctor. Pick a moment to see what he, Dr. Omar and the team each have in front of them.</p>
+      <div class="stage">
+        <div class="a-segs"><div class="seg" role="group" aria-label="Moment" id="a1seg"><button type="button" data-k="wait">Waiting</button><button type="button" data-k="talk">Talking</button><button type="button" data-k="rx">Prescription</button><button type="button" data-k="order">Lab test</button></div></div>
+        <div class="a-three" id="a1">
+          <figure class="pt"><div class="phone"><img class="zoomable" src="../assets/img/estshara/wait.webp" width="780" height="1640" alt="" loading="lazy"></div><figcaption>The patient</figcaption></figure>
+          <figure class="mid"><div class="a-panel"><img class="zoomable" src="../assets/img/estshara-admin/c-wait.webp" width="734" height="1032" alt="" loading="lazy"></div><figcaption>The team</figcaption></figure>
+          <figure class="dr"><div class="phone"><img class="zoomable" src="../assets/img/estshara-doctors/line.webp" width="780" height="1560" alt="" loading="lazy"></div><figcaption>The doctor</figcaption></figure>
+        </div>
+        <p class="e-say" aria-live="polite" id="a1say"></p>
+      </div>
+    </section>
+
+    <section class="blk" id="live">
+      <h2>Ask it what’s happening right now</h2>
+      <p class="lead tell">The live monitor stays open all day, so it has to answer at a glance. Pick a question.</p>
+      <div class="stage" id="a2">
+        <div class="a-qs" role="group" aria-label="Questions"><button type="button" data-q="-1">Everything</button><button type="button" data-q="0">How busy is it?</button><button type="button" data-q="1">Who’s waited longest?</button><button type="button" data-q="2">Who’s free?</button><button type="button" data-q="3">Did anything go wrong?</button></div>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-mon"><img src="../assets/img/estshara-admin/live.webp" width="2000" height="1803" alt="Live monitor for Estshara doctors" loading="lazy"><svg viewBox="0 0 1440 1298" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg></div></div></div>
+        <p class="a-say" aria-live="polite" id="a2say"></p>
+      </div>
+    </section>
+
+    <section class="blk" id="shifts">
+      <h2>Planning a month of shifts</h2>
+      <p class="lead tell">Estshara doctors work the hours the team gives them. The plan is built from three pieces that get reused: hours, days and doctors.</p>
+      <div class="stp" data-steps>
+        <div class="stage"><div data-step><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/estshara-admin/sched.webp" width="2000" height="1756" alt="Schedule for August with a colored shift on each day" loading="lazy"></div></div><div data-step hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/estshara-admin/sched-hours.webp" width="2000" height="1756" alt="New shift popup with a name and hours" loading="lazy"></div></div><div data-step hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/estshara-admin/sched-day.webp" width="2000" height="1756" alt="Add a shift popup with six saved shifts" loading="lazy"></div></div><div data-step hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/estshara-admin/sched-fill.webp" width="2000" height="1756" alt="Add a speciality popup with six dermatology doctors chosen" loading="lazy"></div></div></div>
+        <div class="stp-side">
+          <div class="step-ui"><button type="button" class="btn" data-prev>Back</button><button type="button" class="btn dark" data-next>Next step</button><span class="count" data-count></span></div>
+          <ol aria-label="Steps"><li><button type="button" data-go="0"><span>1</span>The month at a glance</button></li><li><button type="button" data-go="1"><span>2</span>Hours are named once</button></li><li><button type="button" data-go="2"><span>3</span>A day takes a shift</button></li><li><button type="button" data-go="3"><span>4</span>A shift takes doctors</button></li></ol>
+          <div data-note><b>The month at a glance</b>Each shift has a color, and an empty day asks for one. The day on the right shows who’s covering it.</div><div data-note hidden><b>Hours are named once</b>“Morning” means 8 am to 1 pm everywhere, so nobody types times again.</div><div data-note hidden><b>A day takes a shift</b>Pick from the saved ones. The hours come with it.</div><div data-note hidden><b>A shift takes doctors</b>Choose a speciality and only its doctors show. The button says how many are about to be added.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk" id="papers">
+      <h2>A refusal the doctor can fix</h2>
+      <p class="lead tell">Before a doctor sees a patient, the team checks seven papers. Refusing one means saying what’s wrong, and the doctor reads those same words. Pick a paper on either side.</p>
+      <div class="stage">
+        <div class="a-pair" id="a4">
+          <figure><div class="a-panel"><div class="in"><img src="../assets/img/estshara-admin/papers.webp" width="1648" height="1468" alt="Seven papers: four accepted and three refused, each with a reason" loading="lazy"><div class="a-box"></div><button type="button" class="e-hot" data-s="0" aria-label="National ID, front" style="left:2.91%;top:12.26%;width:46.24%;height:25.48%"></button><button type="button" class="e-hot" data-s="1" aria-label="National ID, back" style="left:50.85%;top:12.26%;width:46.24%;height:25.48%"></button><button type="button" class="e-hot" data-s="2" aria-label="Master’s degree" style="left:2.91%;top:39.65%;width:46.24%;height:25.48%"></button></div></div><figcaption>The team decides</figcaption></figure>
+          <figure><div class="phone"><div class="in"><img src="../assets/img/estshara-doctors/docs-again.webp" width="780" height="1560" alt="Doctors app: three documents to upload again, each with its reason" loading="lazy"><div class="a-box"></div><button type="button" class="e-hot" data-s="0" aria-label="National ID, front in the doctors app" style="left:4.87%;top:24.74%;width:90.26%;height:15.77%"></button><button type="button" class="e-hot" data-s="1" aria-label="National ID, back in the doctors app" style="left:4.87%;top:41.99%;width:90.26%;height:15.77%"></button><button type="button" class="e-hot" data-s="2" aria-label="Master’s degree in the doctors app" style="left:4.87%;top:59.17%;width:90.26%;height:15.77%"></button></div></div><figcaption>The doctor reads</figcaption></figure>
+        </div>
+        <p class="e-say" aria-live="polite" id="a4say"></p>
+      </div>
+    </section>
+
+    <section class="blk" id="phone">
+      <h2>For the patient who calls instead</h2>
+      <p class="lead tell">Not everyone opens the app. The team can book for them, and a phone number is enough to bring up the rest. Use the screen.</p>
+      <div class="stage hint" id="a5">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-use"><img src="../assets/img/estshara-admin/call0.webp" width="2000" height="1488" alt="" loading="lazy"><div data-hots></div></div></div></div>
+        <div class="a-cap"><p aria-live="polite" id="a5say"></p><button type="button" class="btn" data-s="0" id="a5re">Start over</button></div>
+      </div>
+    </section>
+
+    <section class="blk" id="settings">
+      <h2>Changing the app without a new release</h2>
+      <p class="lead tell">The team decides which ways of talking are open. Turn one off here, and it’s gone from the patient’s phone. Try the switches.</p>
+      <div class="stage a-set" id="a6">
+        <figure><div class="a-panel a-card" style="aspect-ratio:520/350;background:url(../assets/img/estshara-admin/set-a.webp) 0 0/100% auto"></div><figcaption>The team’s settings</figcaption></figure>
+        <figure><div class="phone"><div class="a-app"><img src="../assets/img/estshara-admin/p-base.webp" width="780" height="1640" alt="Patients app: consultation details" loading="lazy"><div class="a-opts" aria-live="polite"></div><div class="a-none" hidden></div></div></div><figcaption>The patient’s phone</figcaption></figure>
+      </div>
+      <p class="cap">Banners, specialities and Estshara PLUS plans are edited the same way.</p>
+    </section>
+
+    <section class="blk" id="numbers">
+      <h2>Every number has a page behind it</h2>
+      <p class="lead tell">The first page compares today with the target for this hour. When something falls behind, the next page shows where. Click a number, scroll, and come back.</p>
+      <div class="stage hint" id="a7">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-view" tabindex="0" role="group" aria-label="Statistics, scrolls"><div class="a-use"><img src="../assets/img/estshara-admin/n-home.webp" width="2000" height="1422" alt="" loading="lazy"><div data-hots></div></div></div></div></div>
+        <div class="a-cap"><p aria-live="polite" id="a7say"></p></div>
+      </div>
+    </section>
+
+    <section class="blk" id="list">
+      <h2>Learn one list, and you know them all</h2>
+      <p class="lead tell">Most of the day is spent finding someone. So doctors, companies and orders all sit in the same kind of list. Switch between them and watch how little moves.</p>
+      <div class="stage" data-tabs>
+        <div class="a-tabs" data-hs><div class="seg" role="tablist" aria-label="Lists"><button type="button" role="tab" id="al0" aria-controls="alp0" aria-selected="true">Doctors</button><button type="button" role="tab" id="al1" aria-controls="alp1" aria-selected="false" tabindex=-1>Patients</button><button type="button" role="tab" id="al2" aria-controls="alp2" aria-selected="false" tabindex=-1>Companies</button><button type="button" role="tab" id="al3" aria-controls="alp3" aria-selected="false" tabindex=-1>Consultations</button><button type="button" role="tab" id="al4" aria-controls="alp4" aria-selected="false" tabindex=-1>Orders</button></div></div>
+        <div role="tabpanel" id="alp0" aria-labelledby="al0"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/estshara-admin/l-doc.webp" width="1800" height="1328" alt="All doctors, with speciality, rating and status" loading="lazy"></div></div><div role="tabpanel" id="alp1" aria-labelledby="al1" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/estshara-admin/l-pat.webp" width="1800" height="1328" alt="All patients, with insurance and plan" loading="lazy"></div></div><div role="tabpanel" id="alp2" aria-labelledby="al2" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/estshara-admin/l-comp.webp" width="1800" height="1328" alt="Insurance companies and employers" loading="lazy"></div></div><div role="tabpanel" id="alp3" aria-labelledby="al3" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/estshara-admin/l-cons.webp" width="1800" height="1328" alt="Every consultation, with doctor, type and status" loading="lazy"></div></div><div role="tabpanel" id="alp4" aria-labelledby="al4" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/estshara-admin/l-ord.webp" width="1800" height="1328" alt="Medical test orders, with lab, price and status" loading="lazy"></div></div>
+      </div>
+      <ul class="a-pts"><li><b>Search comes first</b>By name, phone number or ID, whichever the caller has at hand.</li><li><b>Color means status</b>Green is fine, blue is on its way, and red needs a look.</li><li><b>One button on each row</b>Always in the same place, and it opens the whole story.</li></ul>
+    </section>
+
+    <a class="next" href="iep.html"><div><span>Next case study</span><b>IEP</b></div><span>Institutional Effectiveness Platform</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+(()=>{
+const A='../assets/img/estshara-admin/',P='../assets/img/estshara/',D='../assets/img/estshara-doctors/',$=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const set=(i,s,w,h,a)=>{i.width=w;i.height=h;i.src=s;i.alt=a};
+const hots=(L,W,H)=>L.map(([x,y,w,h,k,l,m])=>`<button type="button" class="e-hot${m?' lead':''}" data-s="${k}" aria-label="${l}" style="left:${x/W*100}%;top:${y/H*100}%;width:${w/W*100}%;height:${h/H*100}%"></button>`).join('');
+// one consultation, three sides
+const t=$('#a1'),[ti,tm,td]=[$('.pt img',t),$('.mid img',t),$('.dr img',t)];
+const O={wait:[[P+'wait',1640,'About five minutes left before the chat'],[A+'c-wait',734,1032,'Waiting column: Adel at the top with 10:21'],[D+'line',1560,'Adel is first in line'],'<b>Adel has waited ten minutes, so his card turns red.</b> He sees how long is left, and Dr. Omar sees him first in line.'],
+talk:[[P+'chat',1640,'Chat with Dr. Omar Magdy'],[A+'c-talk',734,1032,'With a doctor column: Adel with Dr. Omar Magdy for 2:14'],[D+'chat',1560,'Chat with Adel and the time left'],'<b>His card has moved to “With a doctor”.</b> The clock now counts the chat, and the team leaves it to the two of them.'],
+rx:[[P+'rx',1640,'Prescription with medicines and a lab test'],[A+'c-rx',880,1442,'The same prescription in the portal'],[A+'d-rx',1560,'Prescription form filled in by the doctor'],'<b>One prescription, three copies that match.</b> If Adel calls to ask about a dose, the team is reading the same line.'],
+order:[[P+'prep',1640,'Order placed, get ready for your blood sugar test'],[A+'c-order',1096,900,'Medical test order at El Borg Labs, on its way'],null,'<b>Dr. Omar is done, but the team isn’t.</b> They follow the test Adel ordered until the lab has been to his home.']};
+Object.values(O).forEach(([a,b,c])=>[a,b,c].forEach(x=>{if(x)new Image().src=x[0]+'.webp'}));
+const mom=k=>{const[a,b,c,s]=O[k];set(ti,a[0]+'.webp',780,a[1],a[2]);set(tm,b[0]+'.webp',b[1],b[2],b[3]);t.classList.toggle('two',!c);$('.dr',t).hidden=!c;if(c)set(td,c[0]+'.webp',780,c[1],c[2]);$('#a1say').innerHTML=s;$$('#a1seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k))};
+$$('#a1seg button').forEach(b=>b.addEventListener('click',()=>mom(b.dataset.k)));mom('wait');
+// questions for the live monitor
+const m=$('#a2'),pan=$('.a-pan',m);
+const QS=[[[[276,589,367,48],[661,589,367,48]],'<b>21 people are waiting, and 3 are with a doctor.</b> The two numbers sit side by side, so a long line shows before anyone complains.'],
+[[[290,644,339,141]],'<b>Adel, for 10 minutes and 21 seconds.</b> The longest wait is always on top. It goes from green to amber to red as time passes.'],
+[[[826,371,158,146],[1184,371,158,146]],'<b>Dr. Mariam and Dr. Yasser.</b> Doctors are grouped by speciality, because a free dermatologist can’t help someone with a fever.'],
+[[[1059,834,339,178]],'<b>Laila’s call ended after 1.2 minutes, with a problem reported.</b> It shows up next to the ones that went well, while she can still be called back.']];
+const rr=([x,y,w,h],r=16)=>`M${x+r} ${y}h${w-2*r}a${r} ${r} 0 0 1 ${r} ${r}v${h-2*r}a${r} ${r} 0 0 1 ${-r} ${r}h${2*r-w}a${r} ${r} 0 0 1 ${-r} ${-r}v${2*r-h}a${r} ${r} 0 0 1 ${r} ${-r}z`;
+const plain=()=>{$('.dim',m).setAttribute('d','');$('.ring',m).innerHTML='';$('#a2say').innerHTML='<b>Doctors on top, patients below.</b> Patients move from left to right: waiting, with a doctor, then finished.';$$('.a-qs button',m).forEach(x=>x.setAttribute('aria-pressed',x.dataset.q==='-1'))};
+const ask=(i,user)=>{const[b,s]=QS[i],o=b.map(([x,y,w,h])=>[x-5,y-5,w+10,h+10]);$('.dim',m).setAttribute('d','M0 0H1440V1298H0z'+o.map(q=>rr(q)).join(''));$('.ring',m).innerHTML=o.map(q=>`<path d="${rr(q)}"/>`).join('');$('#a2say').innerHTML=s;
+  $$('.a-qs button',m).forEach(x=>x.setAttribute('aria-pressed',+x.dataset.q===i));if(pan.scrollWidth>pan.clientWidth+4){const f=pan.scrollWidth/1440,[x,,w]=o[0];pan.scrollTo({left:(x+w/2)*f-pan.clientWidth/2,behavior:user&&!calm?'smooth':'auto'})}};
+$$('.a-qs button',m).forEach(b=>b.addEventListener('click',()=>+b.dataset.q<0?plain():ask(+b.dataset.q,true)));plain();
+// a refused paper, on both sides
+const p=$('#a4'),bx=$$('.a-box',p),PB=[[[24,90,381,187],[419,90,381,187],[24,291,381,187]],[[38,386,704,246],[38,655,704,246],[38,923,704,246]]],PS=[[824,734],[780,1560]];
+const why=['<b>“The picture is blurry.”</b> The doctor takes a new photo, and the other papers stay as they were.','<b>“This isn’t the back of the ID.”</b> A wrong photo is an easy mistake to fix, once someone says so.','<b>“The picture is blurry.”</b> Four papers were accepted, so only three come back for a second look.'];
+const paper=i=>{bx.forEach((b,k)=>{const[x,y,w,h]=PB[k][i],[W,H]=PS[k];b.style.cssText=`left:${x/W*100}%;top:${y/H*100}%;width:${w/W*100}%;height:${h/H*100}%`});$('#a4say').innerHTML=why[i];$$('.e-hot',p).forEach(h=>h.setAttribute('aria-pressed',+h.dataset.s===i))};
+$$('.e-hot',p).forEach(h=>h.addEventListener('click',()=>paper(+h.dataset.s)));paper(1);
+// booking for a patient who calls
+const c=$('#a5'),ci=$('.a-use img',c),ch=$('[data-hots]',c);
+const CS=[['An empty booking form',[[300,275,354,46,1,'Type the phone number',1]],'<b>Start with the number they’re calling from.</b> Click the phone field.'],
+['Four patients whose number matches',[[307,347,406,56,2,'Choose Adel Haitham',1],[307,403,406,168,2,'Choose Adel Haitham']],'<b>Matches show up while typing.</b> Choose Adel.'],
+['Name, insurance and plan filled in',[],'<b>His insurance and what’s left of his plan are already there.</b> It can be free too, but only with a reason. This time, the last call dropped.']];
+[1,2].forEach(i=>{new Image().src=A+'call'+i+'.webp'});
+const call=(i,user)=>{const had=ch.contains(document.activeElement),[a,h,s]=CS[i];ci.src=A+'call'+i+'.webp';ci.alt=a;ch.innerHTML=hots(h,1440,1071);$('#a5say').innerHTML=s;$('#a5re').hidden=!i;if(user)c.classList.add('used');if(i<2&&!user)c.classList.remove('used');if(had)(ch.firstElementChild||$('#a5re')).focus({preventScroll:true})};
+c.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)call(+b.dataset.s,true)});call(0);
+// switches that change the patient's phone
+const g=$('#a6'),cd=$('.a-card',g),W=[['chat','Chat',90,79],['call','Call',169,79],['video','Video',248,78]],on={chat:true,call:false,video:true},base={chat:'a',call:'b',video:'a'};
+cd.innerHTML=W.map(([k,l,y,h])=>`<div class="row" data-r="${k}" style="top:${y/3.5}%;height:${h/3.5}%"><button type="button" role="switch" data-t="${k}" aria-label="${l}"${k==='call'?' class="lead"':''}></button></div>`).join('');new Image().src=A+'set-b.webp';
+const draw=()=>{W.forEach(([k,,y,h])=>{const f=on[k]?base[k]:base[k]==='a'?'b':'a',r=$(`[data-r=${k}]`,cd);r.style.backgroundImage=`url(${A}set-${f}.webp)`;r.style.backgroundPosition=`0 ${y/(350-h)*100}%`;$('button',r).setAttribute('aria-checked',on[k])});
+  $('.a-opts',g).innerHTML=['call','chat','video'].filter(k=>on[k]).map(k=>`<span${k==='chat'?' class="sel"':''}><img src="${A}p-${k}.webp" width="170" height="113" alt="${{call:'Call',chat:'Chat',video:'Video'}[k]}"></span>`).join('');$('.a-none',g).hidden=on.chat||on.call||on.video};
+$$('button',cd).forEach(b=>b.addEventListener('click',()=>{on[b.dataset.t]=!on[b.dataset.t];g.classList.add('used');draw()}));draw();
+// numbers, and the pages behind them
+const n=$('#a7'),ni=$('.a-use img',n),nh=$('[data-hots]',n),nv=$('.a-view',n);
+const bk=[276,100,40,40,'home','Back to today',1],card=(i,k,l,m)=>[276+288*(i%4),180+210*Math.floor(i/4),272,188,k,l,m],wide=(i,k,l)=>[276+576*(i%2),648+112*Math.floor(i/2),560,96,k,l];
+const NS={home:[1422,2000,1024,'Today’s numbers against their targets',[card(0,'cons','Consultations, 34% below target',1),card(1,'serv','Medical tests'),card(2,'serv','Radiology'),card(3,'serv','Pharmacy orders'),card(4,'pat','Active patients'),card(5,'cons','Average wait'),card(6,'cons','Rating'),card(7,'rev','Revenue'),wide(0,'cons','Estshara consultations'),wide(1,'free','Freelance doctors'),wide(2,'serv','Services'),wide(3,'rev','Revenue page'),wide(4,'pat','Patients and doctors'),wide(5,'comp','Companies')],'<b>Two numbers are red this morning.</b> Consultations are 34% below target, so start there.'],
+cons:[3058,1800,2446,'Estshara consultations in detail',[bk],'<b>Scroll down to the ratings.</b> Nutrition has 2.8 while the rest are above 3.5, and it’s the only orange bar.'],
+free:[2322,1800,1858,'Freelance doctors in detail',[bk],'<b>Bookings that didn’t happen get their own color.</b> For a freelancer, that’s an hour they kept free.'],
+serv:[1447,1800,1157,'Services in detail',[bk],'<b>Tests, scans and medicines, side by side.</b> The same three colors, so the odd one out is easy to spot.'],
+rev:[1307,1800,1045,'Revenue in detail',[bk],'<b>One total, split two ways.</b> What was sold on the left, and who paid for it on the right.'],
+pat:[1608,1800,1286,'Patients and doctors in detail',[bk],'<b>The blue fades as people stop coming back.</b> A pale row is a day worth asking about.'],
+comp:[1450,1800,1160,'Companies in detail',[bk],'<b>One company at a time.</b> This is the page to open before a renewal meeting.']};
+const page=(k,user)=>{const[h,w,H,a,L,s]=NS[k],had=nh.contains(document.activeElement);set(ni,A+'n-'+k+'.webp',w,h,a);nh.innerHTML=hots(L,1440,H);nv.scrollTop=0;$('#a7say').innerHTML=s;if(user)n.classList.add('used');if(had)nh.firstElementChild.focus({preventScroll:true})};
+n.addEventListener('click',e=>{const b=e.target.closest('.e-hot');if(b)page(b.dataset.s,true)});page('home');
+n.addEventListener('pointerover',()=>Object.keys(NS).forEach(k=>{new Image().src=A+'n-'+k+'.webp'}),{once:true});
+})();
+</script>
+</body>
+</html>
