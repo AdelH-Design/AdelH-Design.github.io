@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pylon Energy Management, case study by Adel Haitham</title>
+<meta name="description" content="Pylon Energy Management: a portal that helps a factory see where its energy goes, catch what’s wasting it, and know the bill before it comes. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Pylon Energy Management, case study by Adel Haitham">
+<meta property="og:description" content="Pylon Energy Management: a portal that helps a factory see where its energy goes, catch what’s wasting it, and know the bill before it comes. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelhaitham.com/work/pylon-ems.html">
+<meta property="og:url" content="https://adelhaitham.com/work/pylon-ems.html">
+<meta property="og:image" content="https://adelhaitham.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>.q-trio{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,32px)}
+.q-trio .phone{max-width:250px}
+.q-trio .phone:nth-child(2){transform:translateY(-24px)}
+.q-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.q-sum h2{font-size:16px;font-weight:600}
+.q-sum p{margin-top:6px;font-size:16px;color:var(--ink2);line-height:1.55}
+@media(max-width:760px){.q-sum{grid-template-columns:minmax(0,1fr)}.q-trio .phone:nth-child(3){display:none}.q-trio .phone:nth-child(2){transform:none}}
+/* journey stepper */
+.q-walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.q-walk .hold{display:grid;place-items:center}.q-walk .phone{max-width:280px}
+.q-side{display:grid;gap:16px}
+.q-side ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.q-side ol button{width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:8px;font-size:15px;color:var(--ink2);display:flex;gap:10px}
+.q-side ol button span{width:16px;color:var(--mute);font-variant-numeric:tabular-nums}
+.q-side ol button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+.q-side ol button[aria-pressed=true] span{color:var(--pin)}
+.q-side [data-note]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:16px;color:var(--ink2);min-height:8.6em}
+.q-side [data-note] b{display:block;color:var(--ink);font-weight:560;margin-bottom:4px}
+@media(max-width:760px){.q-walk{grid-template-columns:minmax(0,1fr)}}
+/* phone beside text */
+.q-pp{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.q-pp .phone{max-width:280px}
+.q-pp h3{font-size:21px;font-weight:600}
+.q-pp p{color:var(--ink2);margin-top:8px;font-size:16.5px;max-width:32em}
+@media(max-width:760px){.q-pp{grid-template-columns:minmax(0,1fr)}}
+.q-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:28px}
+.q-two figure{margin:0}
+.q-two .stage{padding-block:clamp(24px,3vw,40px) 0;overflow:hidden;height:clamp(420px,44vw,560px)}
+.q-two .phone{max-width:270px}
+.q-two figcaption{margin-top:16px;font-size:16px;color:var(--ink2)}
+.q-two figcaption b{display:block;color:var(--ink);font-size:18px;font-weight:600;margin-bottom:4px}
+@media(max-width:700px){.q-two{grid-template-columns:minmax(0,1fr)}.q-two .stage{height:480px}}
+
+
+.phone img{display:block;height:auto}
+/* old app beside the new home */
+.e-ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(28px,4.5vw,64px);align-items:center}
+.e-ba h3,.e-pr h3,.e-side h3{font-size:18px;font-weight:600}
+.e-old ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.e-old .phone{padding:3px;border-radius:13%/6.2%}.e-old .phone img{border-radius:11.8%/5.65%}
+.e-old li p{font-size:14px;color:var(--ink2);margin-top:10px;text-align:center;line-height:1.35}
+.e-new h3{text-align:center;margin-bottom:16px}.e-new .phone{max-width:250px}
+.e-old .why{margin-top:22px;font-size:16.5px;color:var(--ink2);max-width:30em}
+@media(max-width:860px){.e-ba{grid-template-columns:minmax(0,1fr);gap:40px}.e-old ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:138px;overflow-x:auto;scrollbar-width:none;gap:14px;margin-inline:-18px;padding-inline:18px}.e-old ul::-webkit-scrollbar{display:none}}
+/* what people said, and the screen it led to */
+.e-find{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,280px);gap:clamp(24px,5vw,72px);align-items:center}
+.e-find ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.e-find ol button{width:100%;display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 16px;align-items:center;text-align:left;border:0;background:none;border-radius:12px;padding:14px 16px;color:var(--ink2);font-size:16.5px;line-height:1.4}
+.e-find ol button b{font-family:var(--serif);font-weight:600;font-size:38px;line-height:1;color:var(--ink)}
+.e-find ol button b.w{font-family:var(--sans);font-size:15px;font-weight:560;line-height:1.3}
+.e-find ol button:hover{background:rgb(255 253 249/.6)}
+.e-find ol button[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink)}
+.e-find ol button[aria-pressed=true] b{color:var(--blue)}
+.e-find ol button i{display:none;grid-column:2;font-style:normal;font-size:15px;color:var(--ink2)}
+.e-find ol button[aria-pressed=true] i{display:block}
+@media(max-width:800px){.e-find{grid-template-columns:minmax(0,1fr)}.e-find .hold{order:-1}.e-find .phone{max-width:184px}.e-find ol button{grid-template-columns:70px minmax(0,1fr);padding:9px 12px;font-size:16px}.e-find ol button b{font-size:30px}}
+/* two phones that talk to each other */
+.e-pair{display:grid;grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;gap:clamp(16px,6vw,88px);margin-top:24px;position:relative}
+.e-pair figure{margin:0;min-width:0}.e-pair figcaption{font-size:15px;color:var(--ink2);text-align:center;margin-top:14px}
+.e-pair .phone{position:relative}
+.e-hot{position:absolute;border:0;background:none;padding:0;border-radius:6px;cursor:pointer}
+.e-hot::after{content:"";position:absolute;inset:-3px;border-radius:9px;border:2.5px solid var(--blue);opacity:0;transition:opacity .15s}
+.e-hot:hover::after,.e-hot[aria-pressed=true]::after{opacity:1}
+.e-hot[aria-pressed=true]{background:rgb(39 39 255/.1)}
+.e-hot.big{border-radius:999px}.e-hot.big::after{border-radius:999px}
+@media(prefers-reduced-motion:no-preference){.e-pair:not(.used) .e-hot::after{animation:ehot 1.8s ease-in-out infinite}}
+@keyframes ehot{0%,100%{opacity:.15}50%{opacity:.8}}
+.e-say{margin:24px auto 0;font-size:16.5px;color:var(--ink2);max-width:36em;text-align:center;min-height:1.6em}
+.e-say b{color:var(--ink);font-weight:560}
+.e-pair .scr{aspect-ratio:780/1640;position:relative;background:#fff;overscroll-behavior:contain}
+.e-pair .scr img{border-radius:0!important}.e-pair .scr .in{position:relative}
+.e-seg{text-align:center}
+.e-same{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.e-same b{display:block;font-size:17px;font-weight:600}.e-same li{font-size:16px;line-height:1.5;color:var(--ink2)}
+@media(max-width:700px){.e-say{min-height:4.6em}.e-same{grid-template-columns:minmax(0,1fr)}}
+/* three phones in a row */
+.e-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3.4vw,44px)}
+.e-row .phone{max-width:236px}.e-row h3{font-size:17px;font-weight:600;margin-top:18px}.e-row p{font-size:16px;color:var(--ink2);margin-top:4px;line-height:1.5}
+.e-row li{max-width:260px;margin-inline:auto}
+@media(max-width:760px){.e-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(66%,230px);overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding-inline:18px;gap:20px}.e-row::-webkit-scrollbar{display:none}.e-row li{margin:0}}
+#life .stage{height:auto;padding-block:clamp(24px,3vw,40px)}
+/* before and after testing */
+.e-pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.e-pr>div{display:grid;gap:22px;align-content:start}
+.e-pr .phone{max-width:264px}.e-pr h3{text-align:center}.e-pr .now h3{color:var(--blue)}
+.e-pr ul{list-style:none;margin:0 auto;padding:0;display:grid;gap:12px;max-width:24em}
+.e-pr li{font-size:16px;line-height:1.5;color:var(--ink2);padding-left:18px;position:relative}
+.e-pr li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:#CDBFA6}.e-pr .now li::before{background:var(--blue)}
+@media(max-width:760px){.e-pr{gap:14px}.e-pr li{font-size:15px;padding-left:14px}.e-pr>div{gap:16px}}
+
+/* doctors app */
+.d-trio{display:grid;grid-template-columns:repeat(3,minmax(0,250px));justify-content:center;gap:clamp(12px,3vw,32px);align-items:end}
+.d-trio figure{margin:0;min-width:0}.d-trio figure:nth-child(2){transform:translateY(-24px)}
+.d-trio figcaption{margin-top:14px;text-align:center;font-size:15px;color:var(--ink2)}
+@media(max-width:760px){.d-trio{grid-template-columns:repeat(2,minmax(0,1fr))}.d-trio figure:nth-child(2){display:none}.d-trio figcaption{font-size:14px}}
+/* the question that decides */
+.d-ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(24px,4vw,56px);align-items:start;justify-content:center}
+.d-ask .phone{max-width:250px}
+.d-open{display:grid;grid-template-columns:repeat(2,minmax(0,250px));justify-content:center;gap:clamp(12px,2.4vw,28px)}
+.d-ask h3{font-size:17px;font-weight:600;text-align:center;margin-bottom:16px}
+.d-ask figure,.d-open figure{margin:0;min-width:0}.d-ask .cap,.d-open figcaption{margin-top:12px;font-size:15px;color:var(--ink2);text-align:center}
+.d-scr{position:relative}
+@media(max-width:760px){.d-ask{grid-template-columns:minmax(0,1fr)}.d-ask>div:first-child{width:min(62%,230px);margin-inline:auto}}
+.d-t{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px;line-height:1.45;table-layout:fixed}
+.d-t th,.d-t td{text-align:left;vertical-align:top;padding:13px 16px;border-bottom:1px solid var(--line);font-weight:400;color:var(--ink2);transition:background .2s,color .2s}
+.d-t thead th{color:var(--ink);font-weight:600}.d-t tbody th{color:var(--ink);font-weight:560}
+.d-t col:first-child{width:24%}
+.d-t .on{background:var(--card);color:var(--ink)}.d-t thead .on{color:var(--blue);border-radius:12px 12px 0 0}
+@media(max-width:640px){.d-t{font-size:15px}.d-t th,.d-t td{padding:11px 9px}.d-t col:first-child{width:25%}}
+/* pick a moment, or use the phone */
+.d-play{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,280px);gap:clamp(24px,5vw,72px);align-items:center}
+.d-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.d-list button{width:100%;text-align:left;border:0;background:none;border-radius:12px;padding:13px 16px;font-size:16.5px;line-height:1.4;color:var(--ink2);cursor:pointer}
+.d-list button:hover{background:rgb(255 253 249/.6)}
+.d-list button b{display:block;font-weight:560;color:inherit}
+.d-list button span{display:none;margin-top:3px;font-size:16px;color:var(--ink2)}
+.d-list button[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink)}
+.d-list button[aria-pressed=true] span{display:block}
+.d-play .phone{max-width:280px}
+.d-play .e-hot::after,.d-ask .e-hot::after{border-radius:12px}
+@media(prefers-reduced-motion:no-preference){.hint:not(.used) .e-hot.lead::after{animation:ehot 1.8s ease-in-out infinite}}
+@media(max-width:800px){.d-play{grid-template-columns:minmax(0,1fr)}.d-play>.hold{order:-1}.d-play .phone{max-width:230px}.d-list button{padding:10px 12px;font-size:16px}}
+/* hours made for you */
+.d-one{display:grid;grid-template-columns:minmax(0,280px) minmax(0,26em);gap:clamp(24px,5vw,72px);align-items:center;justify-content:center}
+.d-one h3{font-size:20px;font-weight:600}.d-one p{margin-top:8px;font-size:16.5px;color:var(--ink2)}
+@media(max-width:760px){.d-one{grid-template-columns:minmax(0,1fr)}.d-one .phone{max-width:230px}}
+/* both ends of a prescription */
+.d-pair .in{position:relative}.d-pair .scr img{display:block;width:100%;height:auto}
+.d-box{position:absolute;left:2.2%;width:95.6%;border-radius:14px;box-shadow:0 0 0 2.5px var(--blue);background:rgb(39 39 255/.05);pointer-events:none;transition:top .35s,height .35s}
+@media(prefers-reduced-motion:reduce){.d-box{transition:none}}
+/* every screen, by who needs it */
+.d-map{display:flex;justify-content:center;gap:clamp(12px,3vw,40px)}
+.d-map>div{display:grid;gap:14px;align-content:start}
+.d-map i{display:block;width:clamp(11px,2.1vw,24px);aspect-ratio:1/2;border-radius:22%/11%}
+.d-g{display:grid;grid-template-rows:repeat(8,auto);grid-auto-flow:column;gap:clamp(3px,.5vw,6px);justify-content:start}
+.d-map .s i{background:var(--blue)}.d-map .e i{background:var(--ink)}.d-map .f i{background:#C2B08F}
+.d-k{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.d-k li{font-size:16px;line-height:1.5;color:var(--ink2)}.d-k b{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.d-k b::before{content:"";width:9px;height:18px;border-radius:2.5px;background:var(--c)}
+@media(max-width:700px){.d-k{grid-template-columns:minmax(0,1fr)}}
+.d-link{color:var(--blue)}
+
+
+/* energy management */
+.m-app{--b:#1F6FEB;--i:#1B2740;--m:#5B6880;--l:#E4E9F1;--r:#C2363A;font-family:Poppins,var(--sans,system-ui),sans-serif;color:var(--i);background:#fff;border-radius:16px;box-shadow:var(--shadow);letter-spacing:0}
+.m-hero{position:relative;padding-bottom:clamp(14px,3%,34px)}
+.m-hero .browser{width:90%}.m-hero .shot{aspect-ratio:1440/940;overflow:hidden}.m-hero .shot img{width:100%;height:auto}
+.m-pop{position:absolute;right:0;bottom:0;width:29%;border-radius:clamp(8px,1.4vw,18px);overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgb(214 57 62/.3),0 22px 44px -16px rgb(22 22 43/.45)}
+.m-pop img{display:block;width:100%;height:auto}
+@media(max-width:720px){.m-hero .browser{width:100%}.m-hero{padding-bottom:18%}.m-pop{width:44%;right:4%}}
+.a-use{position:relative}.a-use img{display:block;width:100%;height:auto}
+.a-use .e-hot::after{border-radius:10px;inset:-2px}
+@media(max-width:700px){.stage:has(.a-pan){padding:8px 8px 20px}.stage:has(.a-pan) :is(.a-qs,.a-say,.a-cap,.m-say){padding-inline:10px}.stage:has(.a-pan) .a-qs{padding-top:12px}
+.a-use .e-hot::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+#m4 .a-use{overflow:hidden}#m4 .e-hot::before{width:200vw;height:128%}#m4 .e-hot.lead::before{width:max(100%,36px)}}
+.a-cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-top:20px;font-size:16.5px;color:var(--ink2)}.a-cap p{max-width:42em;flex:1 1 20em;min-height:3.1em}.a-cap b,.m-say b{color:var(--ink);font-weight:560}
+.m-say{margin-top:20px;font-size:16.5px;color:var(--ink2);max-width:44em;min-height:3.1em}
+/* where an alarm limit goes */
+.m-lim{padding:clamp(16px,2.4vw,28px)}
+.m-lim .res{display:flex;align-items:center;gap:12px;margin:0 0 10px;min-height:42px;font-size:clamp(18px,2.2vw,24px);line-height:1.3}.m-lim .res b{font-weight:600}
+.m-lim .res i{flex:none;width:42px;height:42px;border-radius:50%;background:#EDF1F6;display:grid;place-items:center;color:#53607A;transition:background .2s,color .2s}.m-lim .res i svg{width:22px;height:22px}
+.m-lim .res.bad i{background:#FDEBEB;color:var(--r)}.m-lim .res.ok i{background:#E3F5EB;color:#0F7F4C}
+.m-lim .plot svg{display:block;width:100%;height:auto;overflow:visible}.m-lim svg text{font-size:14px;fill:#5B6880}.m-lim svg .t{fill:#1B2740;font-weight:500}.m-lim svg .j{fill:#C2363A;font-weight:600}
+.m-bell{opacity:0}.m-bell.on{opacity:1}.m-bell>g{transform-box:fill-box;transform-origin:center}
+@media(prefers-reduced-motion:no-preference){.m-bell.on>g{animation:mring .5s ease-out}}
+@keyframes mring{0%{transform:scale(.2)}45%{transform:scale(1.35) rotate(-14deg)}70%{transform:scale(1) rotate(10deg)}100%{transform:none}}
+@media(max-width:700px){#m2q{gap:6px;flex-wrap:nowrap}#m2q button{padding:0 13px;font-size:15px;white-space:nowrap}#m2say{min-height:7.6em}}@media(max-width:400px){.m-lim .res{font-size:17px;gap:10px}}
+/* what it does: a question lights up its answer */
+.a-mon{position:relative}.a-mon img{display:block;width:100%;height:auto;aspect-ratio:1440/960;object-fit:cover;object-position:top}.a-mon svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.a-mon .dim{fill:#181D2E;fill-opacity:.58}.a-mon .ring{fill:none;stroke:var(--blue);stroke-width:4}
+@media(max-width:700px){#m0 .a-qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#m0 .a-qs button{padding:0 8px;font-size:14.5px;white-space:nowrap}}
+/* a number becomes an answer */
+.m-num{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(24px,4vw,56px);align-items:center}
+.n-card{width:100%;max-width:430px;margin-inline:auto;padding:26px 28px;min-height:452px;display:flex;flex-direction:column;justify-content:center}
+.n-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;min-height:50px}.n-top b{display:block;font-weight:600;font-size:21px;line-height:1.3}.n-top span{font-size:14px;color:var(--m)}
+.n-bad{font-size:14px!important;font-weight:500;color:var(--r)!important;background:#FDEBEB;border-radius:99px;padding:6px 13px;white-space:nowrap}
+.n-g{position:relative;margin:6px auto 0;width:min(100%,270px)}.n-g svg{display:block;width:100%;height:auto;overflow:visible}.n-g path{fill:none;stroke-width:20;stroke-linecap:round}
+.n-v{text-align:center;font-weight:600;font-size:58px;line-height:1.05;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.n-v small{display:block;font-size:15px;font-weight:400;color:var(--m);letter-spacing:0;margin-top:6px}
+.n-g .n-v{position:absolute;left:0;right:0;bottom:-6px;font-size:46px}
+.n-why{background:#FEF3F3;border-radius:12px;padding:13px 16px;margin-top:26px;font-size:15px;line-height:1.45}.n-why b{font-weight:600}
+.n-who{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:15px}.n-who i{flex:none;width:36px;height:36px;border-radius:50%;background:#0B1F4D;color:#fff;font:600 12.5px/36px Poppins,sans-serif;text-align:center}
+@media(prefers-reduced-motion:no-preference){.n-in{animation:nin .4s ease-out}}@keyframes nin{from{opacity:0;transform:translateY(10px)}}
+.n-q{list-style:none;margin:0;padding:0;display:grid;gap:8px}.n-q button{width:100%;min-height:52px;text-align:left;border:1px solid var(--line2);background:var(--card);border-radius:12px;padding:10px 16px;font-size:16.5px;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:12px;transition:border-color .15s,background .15s}
+.n-q button:hover:not(:disabled){border-color:var(--ink)}.n-q button:disabled{color:var(--mute);cursor:default;background:none}.n-q button span{font-size:14.5px;color:var(--ink2)}
+.n-q button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.n-q button[aria-pressed=true] span{color:#fff;opacity:.8}
+@media(prefers-reduced-motion:no-preference){.n-q button.now{animation:nq 1.8s ease-in-out infinite}}@keyframes nq{50%{box-shadow:0 0 0 4px rgb(39 39 255/.16);border-color:var(--blue)}}
+.m-num .m-say{margin-top:18px;min-height:5em}
+@media(max-width:820px){.m-num{grid-template-columns:minmax(0,1fr)}.n-card{padding:20px;min-height:420px}.n-q{grid-template-columns:repeat(2,minmax(0,1fr))}.n-q button{flex-direction:column;align-items:flex-start;gap:0;padding:9px 13px;font-size:15.5px}.n-q button span{font-size:13.5px}}
+/* where you are in the walk */
+.m-rail{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 20px;padding:0}.m-rail li{border-top:4px solid var(--line2);padding-top:9px;font-size:15px;color:var(--mute);line-height:1.35;transition:border-color .2s,color .2s}
+.m-rail li.on{border-color:var(--blue);color:var(--ink)}.m-rail li[aria-current]{font-weight:560}
+@media(max-width:700px){.m-rail{padding:12px 10px 0;margin-bottom:14px}.m-rail li{font-size:13.5px}}
+/* the reason behind it */
+.m-why{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;margin-top:22px;font-size:17px;line-height:1.55;color:var(--ink2)}.m-why b{color:var(--ink);font-weight:560}.m-why span{max-width:40em}
+@media(max-width:700px){.m-why{grid-template-columns:minmax(0,1fr)}}
+/* a batch */
+.m-batch{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.m-batch .e-hot[aria-pressed=true]{background:none}.m-lit{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.m-lit .dim{fill:#181D2E;fill-opacity:.5}.m-lit .ring{fill:none;stroke:var(--blue);stroke-width:4}
+@media(max-width:700px){#m4say{min-height:6.2em}}@media(hover:none){.m-batch .e-hot:hover:not([aria-pressed=true])::after{opacity:0}}
+/* the bill */
+.m-calc{display:grid;grid-template-columns:minmax(0,560px) minmax(0,300px);gap:clamp(24px,4vw,56px);align-items:center;justify-content:center}
+.m-calc .a-use{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}.m-calc .e-hot[aria-pressed=true]{background:none}
+.m-calc p{font-size:16.5px;color:var(--ink2);min-height:8.6em}.m-calc p b{color:var(--ink);font-weight:560;display:block;font-size:20px;line-height:1.35;margin-bottom:8px}
+@media(max-width:820px){.m-calc{grid-template-columns:minmax(0,1fr)}.m-calc p{min-height:7em}}
+/* the rest */
+.a-tabs{display:flex;margin-bottom:20px;overflow-x:auto;scrollbar-width:none}.a-tabs::-webkit-scrollbar{display:none}.a-tabs .seg{flex:none}
+.m-modal{background:#55576F;border-radius:10px;display:grid;place-items:center;aspect-ratio:1440/930;padding:3%}.m-modal img{height:100%;min-height:0;width:auto;max-width:100%;object-fit:contain;border-radius:12px}
+/* asking */
+.a-qs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.a-qs button{border:1px solid var(--line2);background:var(--card);border-radius:999px;min-height:44px;padding:0 18px;font-size:15.5px;color:var(--ink2);transition:border-color .15s,color .15s,background .15s}
+.a-qs button:hover{border-color:var(--ink);color:var(--ink)}.a-qs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.k-app{position:relative;height:730px;overflow:hidden;background:#F1F4F9;font-family:Poppins,sans-serif;letter-spacing:0;color:#1B2740}.k-app>img{position:absolute;left:0;top:0;height:100%;width:auto;max-width:none}
+.k-pan{position:absolute;right:0;top:0;bottom:0;width:min(100%,410px);background:#fff;box-shadow:-10px 0 34px rgb(18 33 74/.16);display:flex;flex-direction:column}
+.k-top{display:flex;align-items:center;gap:12px;padding:13px 18px;border-bottom:1px solid #E4E9F1;line-height:1.35}.k-top b{display:block;font-weight:600;font-size:15px}.k-top small{font-size:12px;color:#5B6880}.k-top>svg{margin-left:auto;color:#53607A}
+.k-i{flex:none;width:32px;height:32px;border-radius:50%;background:#E8F0FE;color:#1857BD;display:grid;place-items:center}.k-i svg{width:17px;height:17px}.k-top .k-i{width:36px;height:36px;background:#1F6FEB;color:#fff}
+.k-log{position:relative;flex:1 1 0;min-height:0;overflow-y:auto;scrollbar-width:thin;padding:18px 18px 6px;display:flex;flex-direction:column;gap:14px}.k-log::before{content:"";margin-top:auto}
+.k-me{align-self:flex-end;max-width:88%;background:#1F6FEB;color:#fff;border-radius:16px;padding:11px 16px;font-size:14px;line-height:1.5}
+.k-ai{display:flex;gap:10px;align-items:flex-start}.k-ai>div{background:#F5F8FC;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.5;min-width:0}.k-ai p{margin:0 0 10px}.k-ai p:last-child{margin:0}
+.k-ai.w>div{flex:1}.k-bars{background:#fff;border-radius:12px;padding:12px 14px;font-size:13px;display:grid;gap:7px;margin:0 0 12px}.k-bars b{font-weight:500}.k-bars div{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center}.k-bars i{display:flex;align-items:center;gap:9px;font-style:normal;font-weight:500}.k-bars i::before{content:"";width:calc(var(--v)*(100% - 44px));height:15px;border-radius:4px;background:#8DB7F7}.k-bars .hi i::before{background:#E0620D}
+.k-ln{font-weight:500;font-size:13.5px;color:#1857BD}
+.k-dots{display:flex;gap:5px;padding:7px 2px}.k-dots i{width:7px;height:7px;border-radius:50%;background:#1F6FEB}
+.k-ch{display:flex;flex-wrap:wrap;gap:8px;padding:8px 18px 12px;min-height:20px}.k-ch button{border:1px solid #B9D2FA;background:#fff;color:#1857BD;border-radius:99px;min-height:42px;padding:0 17px;font:500 14px Poppins,sans-serif;transition:background .15s,border-color .15s}.k-ch button:hover{background:#E8F0FE;border-color:#1F6FEB}.k-ch button:disabled{opacity:.45}
+.k-in{padding:0 18px 14px}.k-in>div{display:flex;align-items:center;gap:12px;border:1px solid #CFD7E4;border-radius:16px;padding:7px 8px 7px 16px;color:#66738C;font-size:14px;transition:border-color .15s}.k-in span{flex:1;min-width:0;white-space:nowrap;overflow:hidden}.k-in.on>div{border-color:#1F6FEB}.k-in.on span{color:#1B2740}.k-in u{flex:none;width:38px;height:38px;border-radius:12px;background:#1F6FEB;color:#fff;display:grid;place-items:center;text-decoration:none;transition:transform .12s}.k-in.go u{transform:scale(.86)}.k-in small{display:block;margin-top:7px;font-size:12px;color:#66738C}
+@media(prefers-reduced-motion:no-preference){.k-new{animation:nin .3s ease-out}.k-dots i{animation:mdot 1s infinite}.k-dots i:nth-child(2){animation-delay:.15s}.k-dots i:nth-child(3){animation-delay:.3s}}
+@keyframes mdot{50%{opacity:.25}}
+@media(max-width:700px){.k-app{height:640px}.k-top small{font-size:11px;letter-spacing:-.01em}.k-app>img{display:none}.k-log,.k-ch,.k-in{padding-inline:12px}.stage:has(.k-app){padding:8px 8px 20px}.stage:has(.k-app) .a-cap{padding-inline:10px}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#tour">What it does</a></li>
+      <li><a href="#idea">The idea behind it</a></li>
+      <li><a href="#oven">When a machine goes wrong</a></li>
+      <li><a href="#limit">Deciding what’s too high</a></li>
+      <li><a href="#batch">The batch tracker</a></li>
+      <li><a href="#bill">No surprise bill</a></li>
+      <li><a href="#spark">Asking in plain words</a></li>
+      <li><a href="#rest">The rest of the portal</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>Pylon Energy Management</h1>
+      <p class="sub">Helps a factory see where its energy goes, catch what’s wasting it, and know the bill before it comes.</p>
+      <p class="intro tell">Pylon’s <a class="d-link" href="pylon.html">customers portal</a> is for homes. This one is for factories. It reads the meters around the plant, for electricity, gas, water and air, and turns them into something people can act on. I started by auditing the existing system, with research, usability tests and analytics, then designed the screens you see here.</p>
+      <dl class="facts">
+        <div><dt>Company</dt><dd>Pylon, YC-backed</dd></div>
+        <div><dt>Role</dt><dd>Senior Product Designer</dd></div>
+        <div><dt>When</dt><dd>January to September 2024</dd></div>
+        <div><dt>Scope</dt><dd>79 screens</dd></div>
+        <div><dt>Platform</dt><dd>Web</dd></div>
+      </dl>
+      <div class="stage"><div class="m-hero">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img class=zoomable src="../assets/img/pylon-ems/overview.webp" width="2000" height="1333" alt="Energy overview: electricity, gas, water and carbon for the month, with what they cost and where the electricity went"></div></div>
+        <div class="m-pop"><img src="../assets/img/pylon-ems/gauge.webp" width="815" height="621" alt="The oven’s gauge: 523 kW now, too high"></div>
+      </div></div>
+      <div class="q-sum">
+        <div><h2>The problem</h2><p>A factory has dozens of machines and gets one electricity bill for all of them. It can’t say which machine made it so high, and by then the money is spent.</p></div>
+        <div><h2>The decision</h2><p>Build the portal around the questions people ask, not around the meters. Every answer opens into the reason behind it.</p></div>
+        <div><h2>The result</h2><p>Four clicks take someone from “something’s wrong” to “I’m on it”. And the bill can be read before it arrives.</p></div>
+      </div>
+    </header>
+
+    <section class="blk" id="tour">
+      <h2>Four questions, one portal</h2>
+      <p class="lead tell">Meet a paint factory in 6th October City. These are the questions its team asks all the time, and where the portal answers each one. Pick a question.</p>
+      <div class="stage" id="m0">
+        <div class="a-qs" role="group" aria-label="Questions"><button type="button" data-q="0">What did we spend?</button><button type="button" data-q="1">Where does it go?</button><button type="button" data-q="2">Is anything wrong?</button><button type="button" data-q="3">What will we pay?</button></div>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-mon"><img src="../assets/img/pylon-ems/overview.webp" width="2000" height="1333" alt="" loading="lazy"><svg viewBox="0 0 1440 960" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg></div></div></div>
+        <p class="m-say" aria-live="polite" id="m0say"></p>
+      </div>
+    </section>
+
+    <section class="blk" id="idea">
+      <h2>A number isn’t an answer</h2>
+      <p class="lead tell">This is all a meter sends: its own serial number and a reading. Anyone who sees it will have four questions, so the design has to answer all four. Pick them in order.</p>
+      <div class="stage m-num" id="m8">
+        <div class="m-app n-card" id="m8c"></div>
+        <div><ol class="n-q"><li><button type="button" data-n="1">Which machine?<span>A name</span></button></li><li><button type="button" data-n="2">Is that bad?<span>A limit</span></button></li><li><button type="button" data-n="3">Since when?<span>A time</span></button></li><li><button type="button" data-n="4">Who’s on it?<span>A person</span></button></li></ol><p class="m-say" aria-live="polite" id="m8say"></p></div>
+      </div>
+    </section>
+
+    <section class="blk" id="oven">
+      <h2>What happens when a machine goes wrong</h2>
+      <p class="lead tell">Here are the same four answers in the real portal. It’s 2:30 PM, and the oven is using far more power than it should. Click through it the way the team would.</p>
+      <div class="stage hint" id="m1">
+        <ol class="m-rail" aria-label="Steps"><li>Notice it</li><li>Look closer</li><li>Find the reason</li><li>Take it on</li></ol>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-use"><img src="../assets/img/pylon-ems/w-live.webp" width="2000" height="1422" alt="" loading="lazy"><div data-hots></div></div></div></div>
+        <div class="a-cap"><p aria-live="polite" id="m1say"></p><button type="button" class="btn" data-s="0" id="m1re">Start over</button></div>
+      </div>
+      <p class="m-why"><b>The decision</b><span>Open the reason inside the same card, not on another page. The name and the live numbers stay in place while the chart changes under them, so nobody loses sight of the oven while finding out what’s wrong with it.</span></p>
+    </section>
+
+    <section class="blk" id="limit">
+      <h2>Who decides what “too high” means?</h2>
+      <p class="lead tell">The factory does, by giving the oven a limit. Get the limit wrong and the alarm is useless. Here’s the same afternoon with three different limits.</p>
+      <div class="stage">
+        <div class="a-qs" role="group" aria-label="Where the limit is" id="m2q"><button type="button" data-l="330">Too low</button><button type="button" data-l="540">Too high</button><button type="button" data-l="400">Just right</button></div>
+        <div class="m-app m-lim" id="m2"><p class="res"><i aria-hidden="true"></i><b></b></p><div class="plot"></div></div>
+        <p class="m-say" aria-live="polite" id="m2say"></p>
+      </div>
+      <p class="m-why"><b>The decision</b><span>Give every machine its own limit, not one for the whole factory. 340 kW is a normal day for the oven. For an air unit, 31 is already too much.</span></p>
+    </section>
+
+    <section class="blk" id="batch">
+      <h2>The batch tracker</h2>
+      <p class="lead tell">A batch is one run of paint, from the first mill to packing. Search for its number, and the tracker shows three things: what it cost, which machines used the most, and what held it up.</p>
+      <div class="stage" id="m4">
+        <div class="a-qs" role="group" aria-label="What the batch tracker shows"><button type="button" data-q="0">What it cost</button><button type="button" data-q="1">What used the most</button><button type="button" data-q="2">What held it up</button></div>
+        <div class="m-batch"><div class="a-pan"><div class="a-use"><img src="../assets/img/pylon-ems/batch.webp" width="2000" height="1178" alt="Batch 219384: 50 tons of interior matt, 20,150 kWh, EGP 48,360, with a timeline of six machines" loading="lazy"><svg class="m-lit" viewBox="0 0 1136 669" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg><div data-hots></div></div></div></div>
+        <p class="m-say" aria-live="polite" id="m4say"></p>
+      </div>
+      <p class="m-why"><b>The decision</b><span>Put the energy and the delays in one picture. The red block is a machine that stood still, and you can see everything after it waiting.</span></p>
+    </section>
+
+    <section class="blk" id="bill">
+      <h2>Read the bill before it arrives</h2>
+      <p class="lead tell">The portal works out the month’s bill the same way the electricity company does. This is April’s. One of these lines paid for electricity, and the other two are fines. Pick a line.</p>
+      <div class="stage hint m-calc" id="m6">
+        <div class="a-use"><img src="../assets/img/pylon-ems/bill.webp" width="1344" height="974" alt="Expected bill for April: electricity EGP 2,463,200, power factor fine EGP 12,400, over your contract power EGP 28,900, total EGP 2,504,500" loading="lazy"><div data-hots></div></div>
+        <p aria-live="polite" id="m6say"></p>
+      </div>
+      <p class="m-why"><b>The decision</b><span>Give each fine its own line, with what caused it right underneath. Hidden inside one big total, nobody would know there was something to fix.</span></p>
+    </section>
+
+    <section class="blk" id="spark">
+      <h2>Or just ask</h2>
+      <p class="lead tell">Not everyone knows which page to open, or what to look for in a chart. So they can ask Spark AI the way they’d ask a colleague.</p>
+      <div class="stage" id="m7">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="k-app"><img src="../assets/img/pylon-ems/spark.webp" width="2000" height="1422" alt="The Energy by load page, behind the Spark AI chat" loading="lazy"><div class="k-pan"><div class="k-top"><span class="k-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.14 1.58a.5.5 0 0 1 0 .96L15.5 14.06a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0zM20 3v4M22 5h-4M4 17v2M5 18H3"/></svg></span><div><b>Spark AI</b><small>Knows your meters, batches and tariff</small></div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></div><div class="k-log" role="log" aria-label="Chat with Spark AI" tabindex="0"></div><div class="k-ch" role="group" aria-label="Questions to ask"></div><div class="k-in" aria-hidden="true"><div><span>Ask about your energy</span><u><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></svg></u></div><small>Check important numbers in Reports.</small></div></div></div></div>
+        <div class="a-cap"><p id="m7say"></p><button type="button" class="btn" id="m7re" hidden>Start over</button></div>
+      </div>
+      <p class="m-why"><b>The decision</b><span>Always show the numbers behind an answer, and link to the page they came from. An answer you can’t check is one you can’t act on.</span></p>
+    </section>
+
+    <section class="blk" id="rest">
+      <h2>The parts that keep it running</h2>
+      <p class="lead tell">Behind those answers are the pages where the factory sets itself up: its meters, its machines, its alarms and what it made each day.</p>
+      <div class="stage" data-tabs>
+        <div class="a-tabs" data-hs><div class="seg" role="tablist" aria-label="Pages"><button type="button" role="tab" id="rt0" aria-controls="rp0" aria-selected="true">Meters</button><button type="button" role="tab" id="rt1" aria-controls="rp1" aria-selected="false" tabindex=-1>Anomalies</button><button type="button" role="tab" id="rt2" aria-controls="rp2" aria-selected="false" tabindex=-1>Power map</button><button type="button" role="tab" id="rt3" aria-controls="rp3" aria-selected="false" tabindex=-1>Production</button><button type="button" role="tab" id="rt4" aria-controls="rp4" aria-selected="false" tabindex=-1>A new alarm</button><button type="button" role="tab" id="rt5" aria-controls="rp5" aria-selected="false" tabindex=-1>A new meter</button></div></div>
+        <div role="tabpanel" id="rp0" aria-labelledby="rt0"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/pylon-ems/r-meters.webp" width="1800" height="1128" alt="The Meters page: a tree of 21 meters and everything about the oven’s one" loading="lazy"></div><p class="m-say"><b>Every meter, and where it belongs.</b> The tree follows the factory floor, line by line, so people find a machine the way they’d walk to it.</p></div><div role="tabpanel" id="rp1" aria-labelledby="rt1" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/pylon-ems/r-anom.webp" width="1800" height="1129" alt="Anomalies: six unusual readings on the oven this month, with the latest one open" loading="lazy"></div><p class="m-say"><b>Everything unusual, in one place.</b> The oven’s page shows what’s happening now. This one keeps the whole month, for every meter, with how sure Spark AI is about each.</p></div><div role="tabpanel" id="rp2" aria-labelledby="rt2" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/pylon-ems/r-map.webp" width="1800" height="1128" alt="Line diagram: how power moves from the grid to each machine" loading="lazy"></div><p class="m-say"><b>How power gets to each machine.</b> When something goes red, you can see what feeds it and what else could be affected.</p></div><div role="tabpanel" id="rp3" aria-labelledby="rt3" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/pylon-ems/r-records.webp" width="1800" height="1128" alt="Production records: what ran, what stopped and when" loading="lazy"></div><p class="m-say"><b>What ran, what stopped and when.</b> The production team fills this in, and it’s how a batch gets its cost.</p></div><div role="tabpanel" id="rp4" aria-labelledby="rt4" hidden><div class="m-modal"><img class=zoomable src="../assets/img/pylon-ems/r-alarm.webp" width="1379" height="1219" alt="Add an alarm: which meters, when to tell people, how, and who" loading="lazy"></div><p class="m-say"><b>Reads like a sentence.</b> Which meters, tell people when, how, and who. It also asks whether someone must confirm it.</p></div><div role="tabpanel" id="rp5" aria-labelledby="rt5" hidden><div class="m-modal"><img class=zoomable src="../assets/img/pylon-ems/c11.webp" width="1280" height="1102" alt="Add a calculated meter: Chiller 1 plus Chiller 2 minus Chiller 3" loading="lazy"></div><p class="m-say"><b>A meter that doesn’t exist.</b> Some things have no meter of their own, so you can build one by adding and subtracting the others.</p></div>
+      </div>
+    </section>
+
+    <a class="next" href="qardy.html"><div><span>Next case study</span><b>Qardy Customer Portal</b></div><span>Business financing, app and web</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2026</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+(()=>{
+const A='../assets/img/pylon-ems/',$=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)],N=n=>Math.round(n).toLocaleString('en-US');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const hots=(L,W,H)=>L.map(([x,y,w,h,k,l,m])=>`<button type="button" class="e-hot${m?' lead':''}" data-s="${k}" aria-label="${l}" style="left:${x/W*100}%;top:${y/H*100}%;width:${w/W*100}%;height:${h/H*100}%"></button>`).join('');
+// a walk through screens: the reader clicks the real control
+const walk=(root,F,W,H,say,re,tick)=>{const i=$('.a-use img',root),hs=$('[data-hots]',root);
+  const go=(k,user)=>{const had=hs.contains(document.activeElement),[f,a,h,t]=F[k];i.src=A+f+'.webp';i.alt=a;hs.innerHTML=hots(h,W,H);say.innerHTML=t;re.hidden=!k;root.classList.toggle('used',!!k);if(tick)tick(k);
+    if(had)(hs.firstElementChild||re).focus({preventScroll:true})};
+  root.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)go(+b.dataset.s,true)});
+  root.addEventListener('pointerover',()=>F.forEach(x=>{new Image().src=A+x[0]+'.webp'}),{once:true});go(0)};
+const rail=$$('#m1 .m-rail li');
+walk($('#m1'),[
+['w-live','Live monitoring: seven gauges, the oven’s is red at 523 kW',[[1139,251,274,209,1,'Open the oven',1]],'<b>Seven machines, and only one is red.</b> The color does the searching, so nobody has to read seven numbers. Click the oven.'],
+['w-real','Real-time readings for the oven: steady near 340 kW, then up to 523 kW, with a See anomaly button on the chart',[[1151,496,135,36,2,'See anomaly',1]],'<b>It was fine for two hours, then it climbed.</b> The chart marks where it stopped being normal, and the way to the reason is right beside it. Click See anomaly.'],
+['w-why','The oven’s card now shows the anomaly: 523 kW, 31% over the 400 kW limit, since 2:18 PM',[[1234,891,135,41,3,'Go to alarm',1],[548,429,172,41,1,'Back to readings']],'<b>The reason opens right where you are.</b> Same page, same oven, and the way back is one click. The sentence under the chart is short enough to read out to maintenance over the phone. Click Go to alarm.'],
+['w-alarm','Alarms: three are waiting to be confirmed',[[1239,317,105,34,4,'Confirm the oven power alarm',1]],'<b>Someone has to say “I’ve got this”.</b> Confirm the first alarm.'],
+['w-done','Alarms: the oven power alarm is confirmed by Adel',[],'<b>Adel’s name is on it, so two people don’t run to the same oven.</b> It still says “Still going”, because confirming an alarm doesn’t fix a machine.']],1440,1024,$('#m1say'),$('#m1re'),k=>rail.forEach((l,i)=>{l.classList.toggle('on',i<=k);i===Math.min(k,3)?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')}));
+// a question lights up its answer
+{const m=$('#m0'),i=$('.a-mon img',m),B=$$('.a-qs button',m),Q=[
+['overview','Energy overview for 1 to 13 May',[276,441,456,314],'<b>EGP 1.44 million in 13 days, 4% more than the same days in April.</b> The first page talks about money before anything else, because that’s what a manager is asked about.'],
+['overview','Energy overview, electricity by load',[747,441,665,314],'<b>Mostly to the mills.</b> The bigger and darker the block, the more it used. You can see where to start saving without reading a single number.'],
+['w-live','Live monitoring, with the oven in red',[1139,251,274,209],'<b>Yes, the oven.</b> This page updates every few seconds, and a machine that goes over its limit turns red.'],
+['t-bill','Reports, the expected bill for April',[276,295,560,406],'<b>EGP 2,504,500 for April, line by line.</b> It’s worked out from the meters, so it’s there before the electricity company sends theirs.']];
+const rr=([x,y,w,h],r=16)=>`M${x+r} ${y}h${w-2*r}a${r} ${r} 0 0 1 ${r} ${r}v${h-2*r}a${r} ${r} 0 0 1 ${-r} ${r}h${2*r-w}a${r} ${r} 0 0 1 ${-r} ${-r}v${2*r-h}a${r} ${r} 0 0 1 ${r} ${-r}z`;
+const ask=k=>{const[f,a,[x,y,w,h],s]=Q[k],o=rr([x-6,y-6,w+12,h+12]);i.src=A+f+'.webp';i.alt=a;$('.dim',m).setAttribute('d','M0 0H1440V960H0z'+o);$('.ring',m).innerHTML=`<path d="${o}"/>`;$('#m0say').innerHTML=s;B.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.q===k))};
+m.addEventListener('pointerover',()=>Q.forEach(q=>{new Image().src=A+q[0]+'.webp'}),{once:true});B.forEach(b=>b.addEventListener('click',()=>ask(+b.dataset.q)));ask(0)}
+// a number becomes an answer
+{const c=$('#m8c'),B=$$('#m8 .n-q button'),arc=(p,s)=>{const t=Math.PI*(1-p);return `<path d="M20 120A100 100 0 0 1 ${(120+100*Math.cos(t)).toFixed(1)} ${(120-100*Math.sin(t)).toFixed(1)}" stroke="${s}"/>`};
+const S=['<b>523 of what?</b> Nobody can do anything with this yet.','<b>It’s the oven, on line A.</b> People know their machines by name, so the serial number goes away.','<b>Yes. Its limit is 400.</b> Next to a limit, the number finally means something, so it can turn red.','<b>For 12 minutes.</b> That tells you if it’s a blip or a real problem, and where to look first.','<b>Adel is.</b> It’s the same 523 the meter sent, and now it’s being dealt with.'];
+const draw=n=>{const y=k=>k===n?' n-in':'';
+c.innerHTML=(n?`<div class="n-top${y(1)}"><div><b>Oven</b><span>Line A</span></div>${n>1?`<span class="n-bad${y(2)}">Too high</span>`:''}</div>`:'')
++(n<2?`<div class="n-v" style="margin:${n?'34px 0 50px':0}">523${n?'<small>kW now</small>':'<small>SN 48-20931</small>'}</div>`:`<div class="n-g${y(2)}"><svg viewBox="0 0 240 132" aria-hidden="true">${arc(1,'#E5EAF2')}${arc(523/560,'#D6393E')}</svg><div class="n-v">523<small>kW now, limit is 400</small></div></div>`)
++(n>2?`<p class="n-why${y(3)}"><b>31% over its limit since 2:18 PM.</b> It has not come back down.</p>`:'')+(n>3?`<div class="n-who${y(4)}"><i>AH</i>Confirmed by Adel, 2:30 PM</div>`:'');
+B.forEach((b,i)=>{b.disabled=i>n;b.setAttribute('aria-pressed',i<n);b.classList.toggle('now',i===n)});$('#m8say').innerHTML=S[n]};
+B.forEach(b=>b.addEventListener('click',()=>draw(+b.dataset.n)));draw(0)}
+// a line of the bill
+{const m=$('#m6'),h=$('[data-hots]',m),T=['<b>Electricity, EGP 2,463,200</b>What the machines really used. The price goes up in steps, so the last units of the month cost more than the first.','<b>A fine for wasted power, EGP 12,400</b>On two days, the machines drew more power than they put to work. Electricity companies charge factories for that.','<b>A fine for 90 seconds, EGP 28,900</b>The factory pulled more power than its contract allows. Starting the big machines a few minutes apart is enough to avoid it.'];
+h.innerHTML=hots([[12,78,536,70,0,'Electricity'],[12,160,536,70,1,'Power factor fine'],[12,242,536,70,2,'Over your contract power',1]],560,406);
+const pick=(i,u)=>{$$('.e-hot',h).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===i));if(u)m.classList.add('used');$('#m6say').innerHTML=i<0?'<b>EGP 41,300 of this bought nothing</b>Two of the three lines are fines, and both could have been avoided. The last one took only 90 seconds.':T[i]};
+h.addEventListener('click',e=>{const b=e.target.closest('.e-hot');if(b)pick(+b.dataset.s,true)});pick(-1)}
+// where an alarm limit goes
+{const m=$('#m2'),qs=$$('#m2q button'),a=[318,322,330,341,336,328,319,325,334,342,347,339,330,326,331,340,346,351,344,335,329,334,341,338].map((v,i)=>[i*5,v]).concat([338,341,345,344,350,353,361,378,408,447,478,496,511,519,523].map((v,i)=>[122+i*2,v]));
+const BELL='<path d="M-5.2 3.2H5.2c-1.4-1.2-1.9-2.6-1.9-4.8a3.3 3.3 0 0 0-6.6 0c0 2.2-.5 3.6-1.9 4.8zM-1.4 5.6a1.6 1.6 0 0 0 2.8 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>',ic=p=>`<svg viewBox="-9 -9 18 18">${p}</svg>`;
+const OUT={330:['bad',ic(BELL),'It rang 4 times for nothing','<b>The oven always goes up and down a little.</b> And at 2:18, when something really is wrong, the alarm is already ringing. By then, nobody looks.'],540:['bad',ic('<path d="M-6-6 6 6M6-6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>'),'It never rang','<b>The oven went wrong, and nobody was told.</b> It never got as high as the limit.'],400:['ok',ic('<path d="M-6 .5-2 4.5 6-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'),'It rang once, at 2:18 PM','<b>Quiet all day, then one alarm at the right moment.</b> It rings when someone really needs to go and look.']};
+let sm,W,H,x,y,L=330,raf=0,played=false;
+const frame=()=>{sm=m.clientWidth<520;W=sm?316:900;H=sm?270:310;x=t=>8+t/150*(W-22);y=v=>14+(570-v)/290*(H-50);const pts=a.map(([t,v])=>x(t).toFixed(1)+' '+y(v).toFixed(1)).join('L');
+$('.plot',m).innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="The oven’s power from 12:00 to 2:30 PM: about 340 kW until 2:18 PM, then up to 523 kW"><defs><clipPath id="m2t"><rect y="-20" height="${H+20}" width="0"/></clipPath><clipPath id="m2c"><rect width="${W}" height="0"/></clipPath></defs><path d="M8 ${y(280)}H${W-14}" stroke="#C3CDDC"/>${(sm?[0,60,150]:[0,30,60,90,120,150]).map(t=>`<text x="${x(t)}" y="${H-8}" text-anchor="${t?t===150?'end':'middle':'start'}">${['12:00 PM','12:30 PM','1:00 PM','1:30 PM','2:00 PM','2:30 PM'][t/30]}</text>`).join('')}<path d="M${pts}" fill="none" stroke="#C9D6EA" stroke-width="2.5" stroke-linejoin="round"/><g class="lm"></g><g clip-path="url(#m2t)"><path d="M${pts}V${y(280)}H${x(0)}Z" fill="#1F6FEB" fill-opacity=".09"/><path d="M${pts}" fill="none" stroke="#1F6FEB" stroke-width="3" stroke-linejoin="round"/><g clip-path="url(#m2c)"><path d="M${pts}" fill="none" stroke="#D6393E" stroke-width="4.5" stroke-linejoin="round"/></g></g><text class="t" x="8" y="${y(sm?362:360)}">Normal, about 340 kW</text><text class="j" x="${x(sm?130:134)}" y="${y(478)}" text-anchor="end">Something’s wrong</text><g class="bl"></g></svg>`};
+const cross=()=>{const c=[];for(let i=1;i<a.length;i++)if(a[i][1]>L&&a[i-1][1]<=L){const[[t0,v0],[t1,v1]]=[a[i-1],a[i]];c.push(t0+(L-v0)/(v1-v0)*(t1-t0))}return c};
+const pick=(l,go)=>{cancelAnimationFrame(raf);L=l;const c=cross(),res=$('.res',m),low=L<350,[k,icon,s,say]=OUT[L];qs.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===L));
+  $('#m2c rect').setAttribute('height',y(L));$('.lm',m).innerHTML=`<path d="M8 ${y(L)}H${W-14}" stroke="#1B2740" stroke-width="1.8" stroke-dasharray="7 5"/><text class="t" x="8" y="${y(L)+(low?30:-10)}">Alarm limit, ${L} kW</text>`;
+  $('.bl',m).innerHTML=c.map(t=>`<g class="m-bell" transform="translate(${x(t)} ${y(L)})"><g color="#fff"><circle r="13" fill="#D6393E" stroke="#fff" stroke-width="3"/>${BELL}</g></g>`).join('');
+  const B=$$('.m-bell',m),clip=$('#m2t rect'),end=()=>{clip.setAttribute('width',W);B.forEach(b=>b.classList.add('on'));res.className='res '+k;$('i',res).innerHTML=icon;$('b',res).textContent=s;$('#m2say').innerHTML=say};
+  if(!go||calm)return end();
+  res.className='res';$('i',res).innerHTML=ic(BELL);$('#m2say').innerHTML='';const T=2600;let t0;
+  const step=n=>{t0=t0||n;const q=Math.min(1,(n-t0)/T),now=q*150;clip.setAttribute('width',x(now));let z=0;c.forEach((t,i)=>{if(now>=t){B[i].classList.add('on');z++}});const h=Math.floor(now/60),mm=String(Math.floor(now%60)).padStart(2,'0');$('b',res).textContent=`${h||12}:${mm} PM`+(z?`, rang ${z===1?'once':z+' times'}`:', quiet');if(q<1)raf=requestAnimationFrame(step);else end()};raf=requestAnimationFrame(step)};
+frame();pick(330,false);qs.forEach(b=>b.addEventListener('click',()=>pick(+b.dataset.l,true)));
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();if(!played){played=true;pick(L,true)}}},{threshold:.6}).observe(m);
+addEventListener('resize',()=>{if(sm!==m.clientWidth<520){frame();pick(L,false)}})}
+// a batch
+{const m=$('#m4'),h=$('[data-hots]',m),x0=276,y0=647,Q=[['Mill 1',410,1012,202,'2h 30m','5,650','13,560',28],['Mill 2',471,1058,222,'2h 45m','4,900','11,760',24],['Mixer 1',693,1104,182,'2h 15m, including the stop,','2,300','5,520',11],['Oven',875,1150,263,'3h 15m','5,600','13,440',28],['Mixer 2',1138,1196,81,'1 hour','900','2,160',4],['Packing',1219,1242,60,'45 minutes','800','1,920',4]];
+h.innerHTML=hots([...Q.map((q,i)=>[q[1]-x0,q[2]-y0,q[3],36,i,q[0]]),[760-x0,1104-y0,68,36,6,'The stoppage on Mixer 1',1]],1136,669);
+const qs=$$('.a-qs button',m),say=$('#m4say'),dim=$('.dim',m),ring=$('.ring',m);
+const rr=([x,y,w,h],r=12)=>`M${x+r} ${y}h${w-2*r}a${r} ${r} 0 0 1 ${r} ${r}v${h-2*r}a${r} ${r} 0 0 1 ${-r} ${r}h${2*r-w}a${r} ${r} 0 0 1 ${-r} ${-r}v${2*r-h}a${r} ${r} 0 0 1 ${r} ${-r}z`;
+const A3=[[[[240,177,216,89],[680,177,216,89]],'<b>EGP 48,360 for 50 tons, or EGP 967 a ton.</b> Now there’s a real energy cost to put into the price of the paint.'],[[[129,361,212,44],[594,499,273,44]],'<b>Mill 1 and the oven, with more than half of it between them.</b> That’s where a saving counts the most. Pick any bar to see what it spent.'],[[[899,86,216,89],[479,453,78,44]],'<b>Mixer 1 stopped for 50 minutes when a part overheated.</b> The oven had to wait for it, so the whole batch finished later.']];
+const bars=i=>$$('.e-hot',h).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===i));
+const show=k=>{const[b,s]=A3[k],o=b.map(v=>rr(v));dim.setAttribute('d','M0 0H1136V669H0z'+o.join(''));ring.innerHTML=o.map(d=>`<path d="${d}"/>`).join('');bars(-1);qs.forEach((x,i)=>x.setAttribute('aria-pressed',i===k));say.innerHTML=s};
+const pick=i=>{const q=Q[i];if(!q)return show(2);dim.setAttribute('d','');ring.innerHTML='';qs.forEach(x=>x.setAttribute('aria-pressed',false));bars(i);say.innerHTML=`<b>${q[0]} spent EGP ${q[6]}.</b> It ran for ${q[4]} and took ${q[7]}% of this batch’s energy.`};
+const rest=()=>{dim.setAttribute('d','');ring.innerHTML='';bars(-1);qs.forEach(x=>x.setAttribute('aria-pressed',false));say.innerHTML='<b>This is one batch, 50 tons of interior matt paint.</b> Pick one of the three, or any bar, to see what the tracker says about it.'};
+qs.forEach(b=>b.addEventListener('click',()=>b.getAttribute('aria-pressed')==='true'?rest():show(+b.dataset.q)));
+h.addEventListener('click',e=>{const b=e.target.closest('.e-hot');if(b)pick(+b.dataset.s,true)});rest()}
+// asking Spark AI: a small chat that really answers
+{const m=$('#m7'),log=$('.k-log',m),ch=$('.k-ch',m),inp=$('.k-in',m),tx=$('span',inp),say=$('#m7say'),re=$('#m7re'),SP=$('.k-i',m).innerHTML;let t=[],done=[],busy=false;
+const wait=(f,n)=>calm?f():t.push(setTimeout(f,n));
+const add=(c,h)=>{const d=document.createElement('div');d.className=c+' k-new';d.innerHTML=h;log.append(d);log.scrollTo({top:log.scrollHeight,behavior:calm?'auto':'smooth'});return d};
+const ai=(h,w)=>add('k-ai'+(w?' w':''),`<span class="k-i">${SP}</span><div>${h}</div>`);
+const Q=[()=>'Why was Monday our highest day?',()=>done.includes(0)?'What did that cost us?':'What did Monday cost us?'];
+const R=[()=>ai('<p>The plant used 45,300 kWh on Monday 11 May. That is 32% more than your daily average.</p><p>The oven explains part of it. It ran 20 hours, the longest day this month.</p><div class="k-bars"><b>Oven, kWh each day</b>'+[['8 May',3.3],['9 May',4.6],['10 May',5.2],['11 May',6.4],['12 May',4.9]].map(([d,v])=>`<div${v>6?' class="hi"':''}>${d}<i style="--v:${v/6.4}">${v}k</i></div>`).join('')+'</div><span class="k-ln">Open the oven in Consumption details</span>',true),()=>ai('<p>EGP 108,720 for the day, at step 3 of your tariff. An average day costs EGP 82,560.</p>')];
+const S=[()=>'<b>It gives the reason, not only the number.</b> The oven ran for 20 hours that day, longer than any other day this month.',f=>f?'<b>It remembers what “that” means.</b> EGP 108,720, worked out with the plant’s own tariff.':'<b>The answer comes in money.</b> EGP 108,720, worked out with the plant’s own tariff.'];
+const chips=()=>{ch.innerHTML=[0,1].filter(i=>!done.includes(i)).map(i=>`<button type="button" data-q="${i}">${Q[i]()}</button>`).join('')};
+const reset=()=>{t.forEach(clearTimeout);t=[];done=[];busy=false;log.innerHTML='';inp.className='k-in';tx.textContent='Ask about your energy';ai('<p>Hi Adel. What would you like to know about your energy?</p>');chips();re.hidden=true;say.innerHTML='<b>The chat opens on top of the page you’re on.</b> Pick a question to send it.'};
+const ask=i=>{if(busy)return;busy=true;const q=Q[i](),f=done.includes(0),had=ch.contains(document.activeElement);$$('button',ch).forEach(b=>b.disabled=true);tx.textContent=q;inp.className='k-in on';if(had)log.focus({preventScroll:true});
+  wait(()=>inp.classList.add('go'),420);
+  wait(()=>{inp.className='k-in';tx.textContent='Ask about your energy';ch.innerHTML='';add('k-me',q);re.hidden=false},580);
+  let d;wait(()=>{d=ai('<div class="k-dots"><i></i><i></i><i></i></div>')},950);
+  wait(()=>{d.remove();R[i]();done.push(i);busy=false;chips();say.innerHTML=S[i](f);const me=$$('.k-me',log).pop();log.scrollTo({top:Math.min(log.scrollHeight,me.offsetTop-14),behavior:calm?'auto':'smooth'})},2150)};
+ch.addEventListener('click',e=>{const b=e.target.closest('button');if(b)ask(+b.dataset.q)});re.addEventListener('click',()=>{reset();const b=$('button',ch);if(b)b.focus({preventScroll:true})});reset()}
+})();
+</script>
+</body>
+</html>

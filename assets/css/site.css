@@ -240,3 +240,19 @@ body.skim .tell{display:none}
 .totop:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:50%}
 @media(max-width:760px){.totop{right:16px;bottom:max(16px,calc(env(safe-area-inset-bottom) + 8px))}}
 @media print{.totop{display:none}}
+
+/* phone on its side: header and sections scroll away, so the screens get the full height */
+@media(max-height:500px) and (max-width:960px) and (orientation:landscape){.nav,.toc{position:static}}
+
+/* ---------- a hand that shows what can be clicked ---------- */
+.cue-hand{position:absolute;left:0;top:0;width:34px;height:34px;z-index:20;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.cue-hand.on{opacity:1;visibility:visible}
+.cue-hand svg{display:block;width:100%;height:100%;overflow:visible;transform-origin:33% 8%;filter:drop-shadow(0 3px 5px rgb(22 22 43/.28))}
+.cue-hand::before{content:"";position:absolute;left:11px;top:3px;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:2.5px solid var(--blue);opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.cue-hand.on svg{animation:cuetap 1.5s ease-in-out .35s 4}
+.cue-hand.on::before{animation:cuering 1.5s ease-out .35s 4}
+}
+@keyframes cuetap{0%,100%{transform:translate(5px,8px)}38%{transform:none}48%{transform:scale(.86)}60%{transform:none}}
+@keyframes cuering{0%,44%{opacity:0;transform:scale(.3)}50%{opacity:.9}85%,100%{opacity:0;transform:scale(1.35)}}
+@media print{.cue-hand{display:none}}

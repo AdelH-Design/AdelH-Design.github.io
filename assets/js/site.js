@@ -525,3 +525,52 @@
   const yr = $('#yr');
   if (yr) yr.textContent = new Date().getFullYear();
 }
+
+/* A hand taps the next pill, tab or row in a group until that group has been used once. */
+(() => {
+  const root = document.querySelector('.cs-main');
+  if (!root) return;
+  const groups = [...root.querySelectorAll('.seg, .a-qs, .k-ch, .n-q, .q-ch, .qs, .ls, .d-list, #heard ol, #ia ul, .xl')]
+    .map(el => ({ el, used: false }));
+  if (!groups.length) return;
+  const hand = document.createElement('div');
+  hand.className = 'cue-hand';
+  hand.setAttribute('aria-hidden', 'true');
+  hand.innerHTML = '<svg viewBox="0 0 24 24" stroke="#16162B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#fff"><path d="M7 15l-1.8-1.8a2 2 0 0 0-2.8 2.8l3.6 3.7C7.5 21.1 9.2 22 12 22h2a8 8 0 0 0 8-8v-3a2 2 0 0 0-4 0v-1a2 2 0 0 0-4 0V9a2 2 0 0 0-4 0V4a2 2 0 0 0-4 0v10"/><path d="M10 9v2M14 10v1.5M18 11v1" fill="none"/></svg>';
+  document.body.append(hand);
+  const isOn = b => b.getAttribute('aria-pressed') === 'true' || b.getAttribute('aria-selected') === 'true';
+  // the button after the selected one, if it can be seen
+  const target = g => {
+    const all = [...g.querySelectorAll('button')].filter(b => b.offsetParent && !b.disabled);
+    if (g.querySelectorAll('button').length < 2) return;
+    const k = all.findIndex(isOn), scroller = g.closest('.a-tabs, [data-hs]') || document.documentElement;
+    const right = Math.min(innerWidth, scroller === document.documentElement ? innerWidth : scroller.getBoundingClientRect().right);
+    const seen = b => { const r = b.getBoundingClientRect(); return r.left >= 0 && r.left + r.width * .8 <= right; };
+    return all.slice(k + 1).concat(all.slice(0, Math.max(k, 0))).find(b => !isOn(b) && seen(b));
+  };
+  let now = null, spot = '';
+  const place = () => {
+    const top = innerWidth <= 960 ? 150 : 90;
+    let pick = null, btn = null;
+    for (const g of groups) {
+      if (g.used || !g.el.offsetParent) continue;
+      const r = g.el.getBoundingClientRect();
+      if (r.top < top || r.top > innerHeight - 90) continue;
+      btn = target(g.el);
+      if (btn) { pick = g; break; }
+    }
+    if (pick && matchMedia('(hover:hover)').matches && btn.matches(':hover')) pick = null;
+    if (!pick) { hand.classList.remove('on'); now = null; spot = ''; return; }
+    const r = btn.getBoundingClientRect(), tall = r.height > 58;
+    const x = Math.round(r.left + scrollX + (tall ? r.width - 34 : r.width * .74) - 11);
+    const y = Math.round(r.top + scrollY + r.height - (tall ? 20 : 8));
+    if (spot !== x + ',' + y) { hand.style.left = x + 'px'; hand.style.top = y + 'px'; spot = x + ',' + y; }
+    if (now !== pick) {
+      hand.classList.remove('on'); void hand.offsetWidth;
+      hand.classList.add('on'); now = pick;
+    }
+  };
+  groups.forEach(g => g.el.addEventListener('click', e => { if (e.isTrusted && e.target.closest('button')) { g.used = true; place(); } }));
+  setInterval(() => { if (!document.hidden) place(); }, 350);
+  addEventListener('resize', place);
+})();
