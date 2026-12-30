@@ -256,3 +256,7 @@ body.skim .tell{display:none}
 @keyframes cuetap{0%,100%{transform:translate(5px,8px)}38%{transform:none}48%{transform:scale(.86)}60%{transform:none}}
 @keyframes cuering{0%,44%{opacity:0;transform:scale(.3)}50%{opacity:.9}85%,100%{opacity:0;transform:scale(1.35)}}
 @media print{.cue-hand{display:none}}
+
+/* the reason behind a screen */
+.m-why{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;margin-top:28px;font-size:17px;line-height:1.55;color:var(--ink2)}.m-why b{color:var(--ink);font-weight:560}.m-why span{max-width:40em}
+@media(max-width:700px){.m-why{grid-template-columns:minmax(0,1fr);margin-top:22px}}

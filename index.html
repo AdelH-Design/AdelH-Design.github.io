@@ -66,8 +66,8 @@
 .case:hover .stage{background:#E8DECC}
 .case h3{font-size:24px;font-weight:600;letter-spacing:-.02em;margin-top:18px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .case:hover h3 b{color:var(--blue)}
-.case h3 b{font-weight:600;transition:color .15s}
-.case h3 small{font-size:15px;font-weight:400;color:var(--mute);letter-spacing:0;white-space:nowrap}
+.case h3 b{min-width:0;font-weight:600;transition:color .15s}
+.case h3 small{flex:none;font-size:15px;font-weight:400;color:var(--mute);letter-spacing:0;white-space:nowrap}
 .case p{color:var(--ink2);margin-top:6px;max-width:34em}
 .case .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .case .tags span{font-size:13px;color:var(--ink2);border:1px solid var(--line2);border-radius:999px;padding:3px 10px;background:var(--card)}
@@ -143,6 +143,7 @@ a.tile:hover .nz-pk .ck{transform:scale(1.15)}
 .row-x::-webkit-scrollbar{display:none}
 .row-x>.case{scroll-snap-align:start;min-width:0}
 .row-x .case h3{flex-wrap:wrap;row-gap:2px}
+.row-x .nz-sk b{white-space:nowrap;letter-spacing:-.04em;font-size:9.5px}
 .kz-case .stage .kz-mark{width:100%;height:100%;min-height:0;border-radius:0;background:none}
 .kz-case .tags a{color:var(--blue);text-decoration:none}
 @media(max-width:760px){.row-x{grid-auto-columns:84%;margin-inline:calc(-1 * var(--g));padding-inline:var(--g);scroll-padding-inline:var(--g)}.rw-b{display:none}}
@@ -400,8 +401,11 @@ button.v-o{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:bor
 .ct .btn:hover{border-color:#fff}
 .ct .btn.blue{background:var(--blue);border-color:var(--blue)}
 .ct .btn.blue:hover{background:var(--blue-2);border-color:var(--blue-2)}
-.ct .mail{margin-top:18px;font-size:15px;color:#9599C6;position:relative}
-.ct .mail b{color:#fff;font-weight:500}
+.ct .mail{margin-top:14px;position:relative}
+.ct .mail button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;color:#B4B8DE;transition:background .15s,color .15s}
+.ct .mail button:hover{background:rgb(255 255 255/.08);color:#fff}.ct .mail button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ct .mail b{color:#fff;font-weight:500}.ct .cp{display:inline-flex;align-items:center;gap:6px;min-width:70px}
+.ct .cp svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .cc p.cs{display:block;padding:0;margin:8px 0 0;max-width:none}
 .btn.blue{background:var(--blue);color:#fff;border-color:var(--blue)}
 .btn.blue:hover{background:var(--blue-2);border-color:var(--blue-2)}
@@ -421,7 +425,7 @@ button.v-o{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:bor
 @media(max-width:960px){.res{grid-template-columns:repeat(2,minmax(0,1fr))}.res a:nth-of-type(n){padding:22px 18px 24px}.res a:nth-of-type(odd){border-left:0;padding-left:0}.res a:nth-of-type(even){padding-right:0}.res a:nth-of-type(n+3){border-top:1px solid var(--line)}}
 @media(max-width:420px){.res .t{font-size:15.5px}.res .f{font-size:14px}}
 .stage>.nz{background:none;padding:0 clamp(14px,2.2vw,30px);min-height:0;width:100%;box-sizing:border-box}
-@media(max-width:520px){.stage>.nz{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:0 14px}.stage>.nz .nz-b{padding:8px}.stage>.nz .nz-sk b{font-size:9px}.stage>.nz .nz-l{font-size:10.5px;line-height:1.25;white-space:normal;text-align:center;min-height:2.5em}}
+@media(max-width:520px){.stage>.nz{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:0 14px}.stage>.nz .nz-b{padding:8px}.stage>.nz .nz-sk b{font-size:8px}.stage>.nz .nz-l{font-size:10.5px;line-height:1.25;white-space:normal;text-align:center;min-height:2.5em}}
 </style>
 </head>
 <body>
@@ -447,7 +451,7 @@ button.v-o{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:bor
   <div class="hero-g">
     <div>
       <h1 class="serif" id="h1">Heavy enterprise software, made simple. <em>Designed AI-first, shipped as real code.</em></h1>
-      <p class="lead2">I’m Adel, the senior product designer behind the software that gets universities accredited, businesses financed and homes powered. At Naseej I led the team’s move to AI-first, where agents draft a hundred versions and the real work is knowing which one to ship.</p>
+      <p class="lead2">I’m Adel, the senior product designer for software people can’t afford to get wrong: a doctor’s prescription, a business loan, a university’s accreditation, a home’s electricity. At Naseej I led the team’s move to AI-first, where agents draft a hundred versions and the real work is knowing which one to ship.</p>
       <div class="acts"><a class="btn blue" href="#work">See the work</a><a class="btn" href="#contact">Get in touch</a></div>
     </div>
     <div class="field" id="field" aria-hidden="true">
@@ -467,10 +471,10 @@ button.v-o{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:bor
 <section id="work" aria-labelledby="wh" style="padding-bottom:clamp(72px,9vw,112px)">
   <div class="wrap sw-head">
     <h2 class="serif big2" id="wh">Selected work</h2>
+    <p class="lead2" style="margin-top:14px">Four products in four industries: education, business financing, electricity and healthcare.</p>
   </div>
   <div class="wrap">
     <div class="cases">
-      <div class="grp grp-n"><h3>At Naseej</h3><p>Enterprise software for universities and libraries, where I also led the design team’s move to <span style="white-space:nowrap">AI-first</span> work.</p></div>
       <a class="case" href="work/iep.html">
         <div class="stage"><div class="c-medad c-iep">
           <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/iep/run-01.webp" width="1440" height="862" alt="" loading="lazy"></div>
@@ -480,33 +484,37 @@ button.v-o{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:bor
         <p>How a university plans, assesses, accredits and governs itself. Five modules, redesigned to feel like one.</p>
         <div class="tags"><span>4,500+ users</span><span>Enterprise SaaS</span><span>Complex workflows</span><span>Arabic and English</span></div>
       </a>
-      <a class="case" href="work/discover-admin.html">
-        <div class="stage"><div class="c-medad">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/discover/ai-agents.webp" width="1440" height="862" alt="" loading="lazy"></div>
-          <div class="drawer"><img src="assets/img/discover/ai-newmode.webp" width="559" height="862" alt="" loading="lazy"></div>
+      <a class="case" href="work/qardy.html">
+        <div class="stage"><div class="c-qd">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/qardy/app/web-home-active.webp" width="2000" height="1250" alt="" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/qardy/app/matches.webp" width="780" height="1688" alt="" loading="lazy"></div>
         </div></div>
-        <h3><b>Discover Admin Portal</b> <small>Naseej, 2026</small></h3>
-        <p>Where a library configures search, AI agents and its own pages, without a developer.</p>
-        <div class="tags"><span>AI configuration</span><span>Information architecture</span><span>Page builder</span></div>
+        <h3><b>Qardy Customer Portal</b> <small>Qardy, 2026</small></h3>
+        <p>A business financing app that shows you what fits before it asks for your paperwork. Then the same product on the web.</p>
+        <div class="tags"><span>Fintech</span><span>Live on iOS, Android and web</span><span>5× more completed applications</span></div>
       </a>
-      <a class="case" href="work/naseej-design.html">
-        <div class="stage"><div class="nz" aria-hidden="true"><div class="nz-s"><div class="nz-b nz-ds"><span class="sw"><i></i><i></i><i></i><i></i></span><span class="aa serif">Aa</span><span class="bt"></span><span class="in"></span></div><span class="nz-l">Design system</span></div><i class="nz-ar"></i><div class="nz-s"><div class="nz-b nz-sk"><b>admin-ui</b><i></i><i></i><i class="u"></i><i></i></div><span class="nz-l">Skill</span></div><i class="nz-ar"></i><div class="nz-s"><div class="nz-b nz-dr"><i class="scr"></i><i class="scr"></i><i class="scr"></i><i class="scr"></i><i class="scr"></i><i class="scr"></i></div><span class="nz-l">Agents draft</span></div><i class="nz-ar"></i><div class="nz-s"><div class="nz-b nz-pk"><i class="scr on"></i><span class="ck"></span></div><span class="nz-l">Designer decides</span></div></div></div>
-        <h3><b>AI at Naseej</b> <small>Naseej, 2026</small></h3>
-        <p>How I moved the design team to AI-first work: design systems and skills agents follow, and designers who decide.</p>
-        <div class="tags"><span>Design systems</span><span>AI skills</span><span>Design leadership</span></div>
-      </a>
-      <div class="grp grp-x"><h3>More case studies</h3><div class="grp-act"><button class="rw-b" type="button" data-d="-1" aria-label="Scroll back"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg></button><button class="rw-b" type="button" data-d="1" aria-label="Scroll forward"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button><a class="all-btn" href="work/all.html">All case studies</a></div></div>
-      <div class="row-x" id="rowx">
       <a class="case" href="work/pylon.html">
         <div class="stage"><div class="c-pylon">
           <div class="phone"><img src="assets/img/pylon/app/transfer.webp" width="780" height="1688" alt="" loading="lazy"></div>
           <div class="phone"><img src="assets/img/pylon/app/pending.webp" width="780" height="1688" alt="" loading="lazy"></div>
           <div class="phone"><img src="assets/img/pylon/app/ok.webp" width="780" height="1688" alt="" loading="lazy"></div>
         </div></div>
-        <h3><b>Pylon Customers Portal</b> <small>Pylon, YC-backed</small></h3>
+        <h3><b>Pylon Customers Portal</b> <small>Pylon, 2023</small></h3>
         <p>Prepaid electricity, designed for the gap between paying and having power.</p>
-        <div class="tags"><span>Utilities</span><span>Mobile app</span><span>78% fewer support calls</span></div>
+        <div class="tags"><span>Utilities</span><span>YC-backed</span><span>Mobile app</span><span>78% fewer support calls</span></div>
       </a>
+      <a class="case" href="work/estshara.html">
+        <div class="stage"><div class="c-pylon">
+          <div class="phone"><img src="assets/img/estshara/home.webp" width="780" height="1640" alt="" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/estshara/doctor.webp" width="780" height="1640" alt="" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/estshara/t-prof-b.webp" width="780" height="1640" alt="" loading="lazy"></div>
+        </div></div>
+        <h3><b>Estshara Patients App</b> <small>Estshara, 2021</small></h3>
+        <p>An app for talking to a doctor became the place for everything that comes after.</p>
+        <div class="tags"><span>Healthcare</span><span>Mobile app</span><span>Shaped by a survey of 170 people</span></div>
+      </a>
+      <div class="grp grp-x"><h3>More case studies</h3><div class="grp-act"><button class="rw-b" type="button" data-d="-1" aria-label="Scroll back"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg></button><button class="rw-b" type="button" data-d="1" aria-label="Scroll forward"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button><a class="all-btn" href="work/all.html">All case studies</a></div></div>
+      <div class="row-x" id="rowx">
       <a class="case" href="work/pylon-ems.html">
         <div class="stage"><div class="c-qd c-ad c-em">
           <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/pylon-ems/card.webp" width="2000" height="1250" alt="" loading="lazy"></div>
@@ -516,24 +524,24 @@ button.v-o{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:bor
         <p>Shows a factory where its energy goes, what it costs, and which machine to look at.</p>
         <div class="tags"><span>Utilities</span><span>B2B, web</span><span>AI assistant</span></div>
       </a>
-      <a class="case" href="work/qardy.html">
-        <div class="stage"><div class="c-qd">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/qardy/app/web-home-active.webp" width="2000" height="1250" alt="" loading="lazy"></div>
-          <div class="phone"><img src="assets/img/qardy/app/matches.webp" width="780" height="1688" alt="" loading="lazy"></div>
-        </div></div>
-        <h3><b>Qardy Customer Portal</b> <small>Live on iOS and Android</small></h3>
-        <p>A business financing app that shows you what fits before it asks for your paperwork. Then the same product on the web.</p>
-        <div class="tags"><span>Fintech</span><span>App and web</span><span>5× more completed applications</span></div>
-      </a>
-      <a class="case" href="work/estshara.html">
+      <a class="case" href="work/pylon-handheld.html">
         <div class="stage"><div class="c-pylon">
-          <div class="phone"><img src="assets/img/estshara/home.webp" width="780" height="1640" alt="" loading="lazy"></div>
-          <div class="phone"><img src="assets/img/estshara/doctor.webp" width="780" height="1640" alt="" loading="lazy"></div>
-          <div class="phone"><img src="assets/img/estshara/t-prof-b.webp" width="780" height="1640" alt="" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/pylon-handheld/list-c.webp" width="780" height="1688" alt="" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/pylon-handheld/r1.webp" width="780" height="1688" alt="" loading="lazy"></div>
+          <div class="phone"><img src="assets/img/pylon-handheld/ops-c.webp" width="780" height="1688" alt="" loading="lazy"></div>
         </div></div>
-        <h3><b>Estshara Patients App</b> <small>Healthcare, iOS and Android</small></h3>
-        <p>An app for talking to a doctor became the place for everything that comes after.</p>
-        <div class="tags"><span>Healthcare</span><span>Mobile app</span><span>360+ screens</span></div>
+        <h3><b>Pylon Handheld</b> <small>Pylon, YC-backed</small></h3>
+        <p>The app an electricity company’s field teams use to run their day and work on a client’s meter.</p>
+        <div class="tags"><span>Utilities</span><span>Mobile app</span><span>Field teams</span></div>
+      </a>
+      <a class="case" href="work/discover-admin.html">
+        <div class="stage"><div class="c-medad">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/discover/ai-agents.webp" width="1440" height="862" alt="" loading="lazy"></div>
+          <div class="drawer"><img src="assets/img/discover/ai-newmode.webp" width="559" height="862" alt="" loading="lazy"></div>
+        </div></div>
+        <h3><b>Discover Admin Portal</b> <small>Naseej, 2026</small></h3>
+        <p>Where a library configures search, AI agents and its own pages, without a developer.</p>
+        <div class="tags"><span>AI configuration</span><span>Information architecture</span><span>Page builder</span></div>
       </a>
       <a class="case" href="work/estshara-doctors.html">
         <div class="stage"><div class="c-pylon">
@@ -553,6 +561,12 @@ button.v-o{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:bor
         <h3><b>Estshara Admin Portal</b> <small>Healthcare, web</small></h3>
         <p>Where one team runs both apps: who’s waiting, who’s working and what went wrong.</p>
         <div class="tags"><span>Healthcare</span><span>Admin portal</span><span>106 screens</span></div>
+      </a>
+      <a class="case" href="work/naseej-design.html">
+        <div class="stage"><div class="nz" aria-hidden="true"><div class="nz-s"><div class="nz-b nz-ds"><span class="sw"><i></i><i></i><i></i><i></i></span><span class="aa serif">Aa</span><span class="bt"></span><span class="in"></span></div><span class="nz-l">Design system</span></div><i class="nz-ar"></i><div class="nz-s"><div class="nz-b nz-sk"><b>admin-ui</b><i></i><i></i><i class="u"></i><i></i></div><span class="nz-l">Skill</span></div><i class="nz-ar"></i><div class="nz-s"><div class="nz-b nz-dr"><i class="scr"></i><i class="scr"></i><i class="scr"></i><i class="scr"></i><i class="scr"></i><i class="scr"></i></div><span class="nz-l">Agents draft</span></div><i class="nz-ar"></i><div class="nz-s"><div class="nz-b nz-pk"><i class="scr on"></i><span class="ck"></span></div><span class="nz-l">Designer decides</span></div></div></div>
+        <h3><b>AI at Naseej</b> <small>Naseej, 2026</small></h3>
+        <p>How I moved the design team to AI-first work: design systems and skills agents follow, and designers who decide.</p>
+        <div class="tags"><span>Design systems</span><span>AI skills</span><span>Design leadership</span></div>
       </a>
       </div>
       
@@ -739,10 +753,9 @@ does it belong here, on web, or in admin?
     <p>I’m open to senior and lead product design roles. Send me what you’re building and where it gets hard.</p>
     <div class="row2">
       <a class="btn blue" href="mailto:adelhaitham864@yahoo.com">Email me</a>
-      <button class="btn" type="button" data-copy="adelhaitham864@yahoo.com">Copy email</button>
       <a class="btn" href="https://www.linkedin.com/in/adelhaitham/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-    <p class="mail">Email <b>adelhaitham864@yahoo.com</b></p>
+    <div class="mail"><button type="button" data-copy="adelhaitham864@yahoo.com"><b>adelhaitham864@yahoo.com</b><span class="cp"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.8"/><path d="M10.5 5.5V4.3a1.8 1.8 0 0 0-1.8-1.8H4.3a1.8 1.8 0 0 0-1.8 1.8v4.4a1.8 1.8 0 0 0 1.8 1.8h1.2"/></svg><span data-lab aria-live="polite">Copy</span></span></button></div>
   </div>
 </section>
 </main>

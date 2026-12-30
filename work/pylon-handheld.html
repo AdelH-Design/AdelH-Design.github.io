@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pylon Handheld, case study by Adel Haitham</title>
+<meta name="description" content="Pylon Handheld: the mobile app an electricity company’s field teams use to run their day, talk to a client’s meter, and read it with the camera. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Pylon Handheld, case study by Adel Haitham">
+<meta property="og:description" content="Pylon Handheld: the mobile app an electricity company’s field teams use to run their day, talk to a client’s meter, and read it with the camera. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelhaitham.com/work/pylon-handheld.html">
+<meta property="og:url" content="https://adelhaitham.com/work/pylon-handheld.html">
+<meta property="og:image" content="https://adelhaitham.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>.q-trio{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,32px)}
+.q-trio .phone{max-width:250px}
+.q-trio .phone:nth-child(2){transform:translateY(-24px)}
+.q-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.q-sum h2{font-size:16px;font-weight:600}
+.q-sum p{margin-top:6px;font-size:16px;color:var(--ink2);line-height:1.55}
+@media(max-width:760px){.q-sum{grid-template-columns:minmax(0,1fr)}.q-trio .phone:nth-child(3){display:none}.q-trio .phone:nth-child(2){transform:none}}
+/* journey stepper */
+.q-walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.q-walk .hold{display:grid;place-items:center}.q-walk .phone{max-width:280px}
+.q-side{display:grid;gap:16px}
+.q-side ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.q-side ol button{width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:8px;font-size:15px;color:var(--ink2);display:flex;gap:10px}
+.q-side ol button span{width:16px;color:var(--mute);font-variant-numeric:tabular-nums}
+.q-side ol button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+.q-side ol button[aria-pressed=true] span{color:var(--pin)}
+.q-side [data-note]{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:16px;color:var(--ink2);min-height:8.6em}
+.q-side [data-note] b{display:block;color:var(--ink);font-weight:560;margin-bottom:4px}
+@media(max-width:760px){.q-walk{grid-template-columns:minmax(0,1fr)}}
+/* phone beside text */
+.q-pp{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.q-pp .phone{max-width:280px}
+.q-pp h3{font-size:21px;font-weight:600}
+.q-pp p{color:var(--ink2);margin-top:8px;font-size:16.5px;max-width:32em}
+@media(max-width:760px){.q-pp{grid-template-columns:minmax(0,1fr)}}
+.q-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:28px}
+.q-two figure{margin:0}
+.q-two .stage{padding-block:clamp(24px,3vw,40px) 0;overflow:hidden;height:clamp(420px,44vw,560px)}
+.q-two .phone{max-width:270px}
+.q-two figcaption{margin-top:16px;font-size:16px;color:var(--ink2)}
+.q-two figcaption b{display:block;color:var(--ink);font-size:18px;font-weight:600;margin-bottom:4px}
+@media(max-width:700px){.q-two{grid-template-columns:minmax(0,1fr)}.q-two .stage{height:480px}}
+
+
+.phone img{display:block;height:auto}
+/* old app beside the new home */
+.e-ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(28px,4.5vw,64px);align-items:center}
+.e-ba h3,.e-pr h3,.e-side h3{font-size:18px;font-weight:600}
+.e-old ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.e-old .phone{padding:3px;border-radius:13%/6.2%}.e-old .phone img{border-radius:11.8%/5.65%}
+.e-old li p{font-size:14px;color:var(--ink2);margin-top:10px;text-align:center;line-height:1.35}
+.e-new h3{text-align:center;margin-bottom:16px}.e-new .phone{max-width:250px}
+.e-old .why{margin-top:22px;font-size:16.5px;color:var(--ink2);max-width:30em}
+@media(max-width:860px){.e-ba{grid-template-columns:minmax(0,1fr);gap:40px}.e-old ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:138px;overflow-x:auto;scrollbar-width:none;gap:14px;margin-inline:-18px;padding-inline:18px}.e-old ul::-webkit-scrollbar{display:none}}
+/* what people said, and the screen it led to */
+.e-find{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,280px);gap:clamp(24px,5vw,72px);align-items:center}
+.e-find ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.e-find ol button{width:100%;display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 16px;align-items:center;text-align:left;border:0;background:none;border-radius:12px;padding:14px 16px;color:var(--ink2);font-size:16.5px;line-height:1.4}
+.e-find ol button b{font-family:var(--serif);font-weight:600;font-size:38px;line-height:1;color:var(--ink)}
+.e-find ol button b.w{font-family:var(--sans);font-size:15px;font-weight:560;line-height:1.3}
+.e-find ol button:hover{background:rgb(255 253 249/.6)}
+.e-find ol button[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink)}
+.e-find ol button[aria-pressed=true] b{color:var(--blue)}
+.e-find ol button i{display:none;grid-column:2;font-style:normal;font-size:15px;color:var(--ink2)}
+.e-find ol button[aria-pressed=true] i{display:block}
+@media(max-width:800px){.e-find{grid-template-columns:minmax(0,1fr)}.e-find .hold{order:-1}.e-find .phone{max-width:184px}.e-find ol button{grid-template-columns:70px minmax(0,1fr);padding:9px 12px;font-size:16px}.e-find ol button b{font-size:30px}}
+/* two phones that talk to each other */
+.e-pair{display:grid;grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;gap:clamp(16px,6vw,88px);margin-top:24px;position:relative}
+.e-pair figure{margin:0;min-width:0}.e-pair figcaption{font-size:15px;color:var(--ink2);text-align:center;margin-top:14px}
+.e-pair .phone{position:relative}
+.e-hot{position:absolute;border:0;background:none;padding:0;border-radius:6px;cursor:pointer}
+.e-hot::after{content:"";position:absolute;inset:-3px;border-radius:9px;border:2.5px solid var(--blue);opacity:0;transition:opacity .15s}
+.e-hot:hover::after,.e-hot[aria-pressed=true]::after{opacity:1}
+.e-hot[aria-pressed=true]{background:rgb(39 39 255/.1)}
+.e-hot.big{border-radius:999px}.e-hot.big::after{border-radius:999px}
+@media(prefers-reduced-motion:no-preference){.e-pair:not(.used) .e-hot::after{animation:ehot 1.8s ease-in-out infinite}}
+@keyframes ehot{0%,100%{opacity:.15}50%{opacity:.8}}
+.e-say{margin:24px auto 0;font-size:16.5px;color:var(--ink2);max-width:36em;text-align:center;min-height:1.6em}
+.e-say b{color:var(--ink);font-weight:560}
+.e-pair .scr{aspect-ratio:780/1640;position:relative;background:#fff;overscroll-behavior:contain}
+.e-pair .scr img{border-radius:0!important}.e-pair .scr .in{position:relative}
+.e-seg{text-align:center}
+.e-same{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.e-same b{display:block;font-size:17px;font-weight:600}.e-same li{font-size:16px;line-height:1.5;color:var(--ink2)}
+@media(max-width:700px){.e-say{min-height:4.6em}.e-same{grid-template-columns:minmax(0,1fr)}}
+/* three phones in a row */
+.e-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3.4vw,44px)}
+.e-row .phone{max-width:236px}.e-row h3{font-size:17px;font-weight:600;margin-top:18px}.e-row p{font-size:16px;color:var(--ink2);margin-top:4px;line-height:1.5}
+.e-row li{max-width:260px;margin-inline:auto}
+@media(max-width:760px){.e-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(66%,230px);overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding-inline:18px;gap:20px}.e-row::-webkit-scrollbar{display:none}.e-row li{margin:0}}
+#life .stage{height:auto;padding-block:clamp(24px,3vw,40px)}
+/* before and after testing */
+.e-pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.e-pr>div{display:grid;gap:22px;align-content:start}
+.e-pr .phone{max-width:264px}.e-pr h3{text-align:center}.e-pr .now h3{color:var(--blue)}
+.e-pr ul{list-style:none;margin:0 auto;padding:0;display:grid;gap:12px;max-width:24em}
+.e-pr li{font-size:16px;line-height:1.5;color:var(--ink2);padding-left:18px;position:relative}
+.e-pr li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:#CDBFA6}.e-pr .now li::before{background:var(--blue)}
+@media(max-width:760px){.e-pr{gap:14px}.e-pr li{font-size:15px;padding-left:14px}.e-pr>div{gap:16px}}
+
+/* doctors app */
+.d-trio{display:grid;grid-template-columns:repeat(3,minmax(0,250px));justify-content:center;gap:clamp(12px,3vw,32px);align-items:end}
+.d-trio figure{margin:0;min-width:0}.d-trio figure:nth-child(2){transform:translateY(-24px)}
+.d-trio figcaption{margin-top:14px;text-align:center;font-size:15px;color:var(--ink2)}
+@media(max-width:760px){.d-trio{grid-template-columns:repeat(2,minmax(0,1fr))}.d-trio figure:nth-child(2){display:none}.d-trio figcaption{font-size:14px}}
+/* the question that decides */
+.d-ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(24px,4vw,56px);align-items:start;justify-content:center}
+.d-ask .phone{max-width:250px}
+.d-open{display:grid;grid-template-columns:repeat(2,minmax(0,250px));justify-content:center;gap:clamp(12px,2.4vw,28px)}
+.d-ask h3{font-size:17px;font-weight:600;text-align:center;margin-bottom:16px}
+.d-ask figure,.d-open figure{margin:0;min-width:0}.d-ask .cap,.d-open figcaption{margin-top:12px;font-size:15px;color:var(--ink2);text-align:center}
+.d-scr{position:relative}
+@media(max-width:760px){.d-ask{grid-template-columns:minmax(0,1fr)}.d-ask>div:first-child{width:min(62%,230px);margin-inline:auto}}
+.d-t{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px;line-height:1.45;table-layout:fixed}
+.d-t th,.d-t td{text-align:left;vertical-align:top;padding:13px 16px;border-bottom:1px solid var(--line);font-weight:400;color:var(--ink2);transition:background .2s,color .2s}
+.d-t thead th{color:var(--ink);font-weight:600}.d-t tbody th{color:var(--ink);font-weight:560}
+.d-t col:first-child{width:24%}
+.d-t .on{background:var(--card);color:var(--ink)}.d-t thead .on{color:var(--blue);border-radius:12px 12px 0 0}
+@media(max-width:640px){.d-t{font-size:15px}.d-t th,.d-t td{padding:11px 9px}.d-t col:first-child{width:25%}}
+/* pick a moment, or use the phone */
+.d-play{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,280px);gap:clamp(24px,5vw,72px);align-items:center}
+.d-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.d-list button{width:100%;text-align:left;border:0;background:none;border-radius:12px;padding:13px 16px;font-size:16.5px;line-height:1.4;color:var(--ink2);cursor:pointer}
+.d-list button:hover{background:rgb(255 253 249/.6)}
+.d-list button b{display:block;font-weight:560;color:inherit}
+.d-list button span{display:none;margin-top:3px;font-size:16px;color:var(--ink2)}
+.d-list button[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink)}
+.d-list button[aria-pressed=true] span{display:block}
+.d-play .phone{max-width:280px}
+.d-play .e-hot::after,.d-ask .e-hot::after{border-radius:12px}
+@media(prefers-reduced-motion:no-preference){.hint:not(.used) .e-hot.lead::after{animation:ehot 1.8s ease-in-out infinite}}
+@media(max-width:800px){.d-play{grid-template-columns:minmax(0,1fr)}.d-play>.hold{order:-1}.d-play .phone{max-width:230px}.d-list button{padding:10px 12px;font-size:16px}}
+/* hours made for you */
+.d-one{display:grid;grid-template-columns:minmax(0,280px) minmax(0,26em);gap:clamp(24px,5vw,72px);align-items:center;justify-content:center}
+.d-one h3{font-size:20px;font-weight:600}.d-one p{margin-top:8px;font-size:16.5px;color:var(--ink2)}
+@media(max-width:760px){.d-one{grid-template-columns:minmax(0,1fr)}.d-one .phone{max-width:230px}}
+/* both ends of a prescription */
+.d-pair .in{position:relative}.d-pair .scr img{display:block;width:100%;height:auto}
+.d-box{position:absolute;left:2.2%;width:95.6%;border-radius:14px;box-shadow:0 0 0 2.5px var(--blue);background:rgb(39 39 255/.05);pointer-events:none;transition:top .35s,height .35s}
+@media(prefers-reduced-motion:reduce){.d-box{transition:none}}
+/* every screen, by who needs it */
+.d-map{display:flex;justify-content:center;gap:clamp(12px,3vw,40px)}
+.d-map>div{display:grid;gap:14px;align-content:start}
+.d-map i{display:block;width:clamp(11px,2.1vw,24px);aspect-ratio:1/2;border-radius:22%/11%}
+.d-g{display:grid;grid-template-rows:repeat(8,auto);grid-auto-flow:column;gap:clamp(3px,.5vw,6px);justify-content:start}
+.d-map .s i{background:var(--blue)}.d-map .e i{background:var(--ink)}.d-map .f i{background:#C2B08F}
+.d-k{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.d-k li{font-size:16px;line-height:1.5;color:var(--ink2)}.d-k b{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.d-k b::before{content:"";width:9px;height:18px;border-radius:2.5px;background:var(--c)}
+@media(max-width:700px){.d-k{grid-template-columns:minmax(0,1fr)}}
+.d-link{color:var(--blue)}
+
+
+/* energy management */
+.m-app{--b:#1F6FEB;--i:#1B2740;--m:#5B6880;--l:#E4E9F1;--r:#C2363A;font-family:Poppins,var(--sans,system-ui),sans-serif;color:var(--i);background:#fff;border-radius:16px;box-shadow:var(--shadow);letter-spacing:0}
+/* the reason behind it */
+.m-why{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;margin-top:22px;font-size:17px;line-height:1.55;color:var(--ink2)}.m-why b{color:var(--ink);font-weight:560}.m-why span{max-width:40em}
+@media(max-width:700px){.m-why{grid-template-columns:minmax(0,1fr)}}
+/* asking */
+.a-qs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.a-qs button{border:1px solid var(--line2);background:var(--card);border-radius:999px;min-height:44px;padding:0 18px;font-size:15.5px;color:var(--ink2);transition:border-color .15s,color .15s,background .15s}
+.a-qs button:hover{border-color:var(--ink);color:var(--ink)}.a-qs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.m-say b{color:var(--ink);font-weight:560}
+.a-tabs{display:flex;margin-bottom:24px;overflow-x:auto;scrollbar-width:none}.a-tabs::-webkit-scrollbar{display:none}.a-tabs .seg{flex:none}
+.m-rail{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 clamp(22px,3vw,36px);padding:0}.m-rail li{border-top:4px solid var(--line2);padding-top:9px;font-size:15px;color:var(--mute);line-height:1.35;transition:border-color .2s,color .2s}
+.m-rail li.on{border-color:var(--blue);color:var(--ink)}.m-rail li[aria-current]{font-weight:560}
+@media(max-width:700px){.m-rail{margin-bottom:20px}.m-rail li{font-size:13px}}
+/* handheld: a phone you can use */
+.h-scr{position:relative;overflow:hidden!important;container-type:inline-size;background:#F1F4F9;font-family:Poppins,sans-serif;letter-spacing:0}
+.h-scr>*{--u:calc(100cqw/390)}
+.h-scr img{display:block;width:100%;height:auto;border-radius:0!important}
+.h-v{height:100%;overflow-y:auto;scrollbar-width:none}.h-v::-webkit-scrollbar{display:none}.h-v:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+.h-in{position:relative}.h-v::after{content:"";display:block;height:calc(var(--nb,0)*var(--u))}.h-tp,.h-bt{position:absolute;left:0;right:0}.h-tp{top:0}.h-bt{bottom:0}.h-ov{position:absolute;inset:0;pointer-events:none}.h-ov>*{pointer-events:auto}
+.h-scr .e-hot::after{border-radius:14px}
+.h-ring{position:absolute;border-radius:14px;box-shadow:0 0 0 3px var(--blue);background:rgb(39 39 255/.06);pointer-events:none}
+.h-two{display:grid;grid-template-columns:minmax(0,280px) minmax(0,25em);gap:clamp(24px,6vw,84px);align-items:center;justify-content:center}
+.h-tx h3{font-size:21px;font-weight:600;line-height:1.3}.h-tx p{margin-top:8px;font-size:17px;line-height:1.55;color:var(--ink2)}.h-tx{min-height:13em}.h-tx .btn{margin-top:20px}
+.h-say{min-height:9.5em}
+@media(max-width:760px){.h-two{grid-template-columns:minmax(0,1fr)}.h-two .phone,.d-play .phone{max-width:248px}.h-tx,.h-say{min-height:0}.h-tx{min-height:9em}}
+.h-sun{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 60% at 82% 12%,rgb(255 252 235/.92),rgb(255 250 225/.62) 38%,rgb(255 250 230/.4) 70%,rgb(255 250 230/.3));transition:opacity .4s}
+#p1 .a-qs{margin-bottom:28px}#p0 .d-list,#p3 .d-list{gap:10px}#p0 .d-list button,#p3 .d-list button{box-shadow:0 0 0 1px var(--line2)}#p0 .d-list button:hover,#p3 .d-list button:hover{box-shadow:0 0 0 1px var(--ink)}
+/* swipe to try again */
+.h-sw{position:absolute;left:calc(34*var(--u));top:calc(384*var(--u));width:calc(322*var(--u));height:calc(64*var(--u));background:#E8F0FE;border-radius:calc(20*var(--u));touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.h-sw span{position:absolute;left:calc(106*var(--u));top:0;line-height:calc(64*var(--u));font-size:calc(16.5*var(--u));font-weight:500;color:#1857BD;white-space:nowrap}
+.h-sw button{position:absolute;left:calc(6*var(--u));top:calc(6*var(--u));width:calc(88*var(--u));height:calc(52*var(--u));border:0;border-radius:calc(16*var(--u));background:#1F6FEB;color:#fff;display:grid;place-items:center;cursor:grab;touch-action:none}.h-sw button:active{cursor:grabbing}
+.h-sw button::before{content:"";position:absolute;inset:-8px 0}.h-sw svg{width:calc(22*var(--u));height:calc(22*var(--u))}
+@media(prefers-reduced-motion:no-preference){.h-sw:not(.on) button{animation:hsw 2.2s ease-in-out infinite}}@keyframes hsw{0%,55%,100%{transform:none}75%{transform:translateX(calc(16*var(--u)))}}
+.h-spin{position:absolute;border-radius:50%;border:calc(8*var(--u)) solid var(--a);border-top-color:var(--c);transform:translate(-50%,-50%)}
+.h-spin::before{content:"";position:absolute;inset:calc(-11*var(--u));border-radius:50%;border:calc(3*var(--u)) solid var(--g)}
+@media(prefers-reduced-motion:no-preference){.h-spin{animation:hspin .9s linear infinite}}@keyframes hspin{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(1turn)}}
+/* the camera */
+.h-cam{position:absolute;inset:0;background:#0A1530;color:#fff;text-align:center}
+.h-pic{position:absolute;left:calc(16*var(--u));top:calc(142*var(--u));width:calc(358*var(--u));height:calc(282*var(--u));border-radius:calc(24*var(--u));overflow:hidden}
+.h-pic img{height:112%;width:112%;max-width:none;object-fit:cover;margin:-6% 0 0 -6%;filter:blur(calc(var(--bl,6)*1px))}
+.h-pic svg{position:absolute;inset:calc(12*var(--u));width:calc(100% - 24*var(--u));height:calc(100% - 24*var(--u));color:var(--k);overflow:visible}
+.h-cam b{position:absolute;left:0;right:0;top:calc(444*var(--u));font-size:calc(52*var(--u));line-height:calc(68*var(--u));font-weight:600;font-variant-numeric:tabular-nums}
+.h-bar{position:absolute;left:calc(85*var(--u));top:calc(522*var(--u));width:calc(220*var(--u));height:calc(8*var(--u));border-radius:9px;background:#2A3A60;overflow:hidden}.h-bar i{display:block;height:100%;background:var(--k);border-radius:9px}
+.h-cam p{position:absolute;left:0;right:0;top:calc(540*var(--u));font-size:calc(16*var(--u));color:var(--k)}
+.h-cam button{position:absolute;left:calc(16*var(--u));top:calc(746*var(--u));width:calc(358*var(--u));height:calc(56*var(--u));border:0;border-radius:calc(16*var(--u));background:#1F6FEB;color:#fff;font:500 calc(16*var(--u))/1 Poppins,sans-serif;display:flex;align-items:center;justify-content:center;gap:calc(10*var(--u))}.h-cam button svg{width:calc(20*var(--u));height:calc(20*var(--u))}
+.h-cam button:disabled{background:#24355C;color:#A9B6D3;cursor:not-allowed}
+@media(prefers-reduced-motion:no-preference){.h-cam.rdy button{animation:nq2 1.6s ease-in-out infinite}.h-cam.shk .h-pic img{animation:hshk .5s linear infinite}}@keyframes nq2{50%{box-shadow:0 0 0 5px rgb(120 170 255/.4)}}
+@keyframes hshk{25%{transform:translate(calc(var(--s)*1px),calc(var(--s)*-.7px))}50%{transform:translate(calc(var(--s)*-.8px),calc(var(--s)*.5px))}75%{transform:translate(calc(var(--s)*.5px),calc(var(--s)*.9px))}}
+.h-hold{margin-top:20px;display:block}.h-hold span{display:flex;justify-content:space-between;font-size:15px;color:var(--ink2);margin-bottom:4px}.h-hold i{font-style:normal}.h-hold input{width:100%;height:44px;margin:0;accent-color:var(--blue);cursor:grab}
+@media(max-width:760px){#p5 .h-tx{display:flex;flex-direction:column}#p5 .h-hold{order:-1;margin:-6px 0 18px}}
+.h-btns{display:flex;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#tour">What it does</a></li>
+      <li><a href="#street">Made for the field</a></li>
+      <li><a href="#order">One order, start to finish</a></li>
+      <li><a href="#ops">Ten commands</a></li>
+      <li><a href="#retry">When a meter goes quiet</a></li>
+      <li><a href="#camera">Reading with the camera</a></li>
+      <li><a href="#rest">The rest of the app</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>Pylon Handheld</h1>
+      <p class="sub">The app an electricity company’s field teams use to run their day, and to work on the meter in front of them.</p>
+      <p class="intro tell">Pylon’s <a class="d-link" href="pylon.html">customers portal</a> is for the people who pay for electricity. This app is for the workers who go out and keep their meters running. It tells them where to go, who’s going with them and what to bring. Then it lets them do the job from the phone: read a meter, turn the power on or off, or update its software.</p>
+      <dl class="facts">
+        <div><dt>Company</dt><dd>Pylon, YC-backed</dd></div>
+        <div><dt>Role</dt><dd>Senior Product Designer</dd></div>
+        <div><dt>When</dt><dd>March to May 2023</dd></div>
+        <div><dt>Scope</dt><dd>End-to-end design</dd></div>
+        <div><dt>Platform</dt><dd>Mobile app</dd></div>
+      </dl>
+      <div class="stage"><div class="q-trio">
+        <div class="phone"><img src="../assets/img/pylon-handheld/list-c.webp" width="780" height="1688" alt="Work orders: today’s six orders, with the address, the meter and what to bring"></div>
+        <div class="phone"><img src="../assets/img/pylon-handheld/r1.webp" width="780" height="1688" alt="Capture reading: a photo of a meter, and the number the app read from it, 23949"></div>
+        <div class="phone"><img src="../assets/img/pylon-handheld/ops-c.webp" width="780" height="1688" alt="Meter operations: read meter, connect relay, disconnect relay and more"></div>
+      </div></div>
+      <div class="q-sum">
+        <div><h2>The problem</h2><p>A field worker opens this app standing at someone’s meter, with one hand free, a client waiting and maybe no internet. A desk system squeezed onto a phone won’t work there.</p></div>
+        <div><h2>The decision</h2><p>Give every screen one job and one big button for it. And before the app touches a client’s power, say in plain words what’s about to happen.</p></div>
+        <div><h2>The result</h2><p>Three taps take a worker from the day’s list to “Working”. Ten meter commands and photo readings fit in the same phone, and readings taken offline wait until they can be sent.</p></div>
+      </div>
+    </header>
+
+    <section class="blk" id="tour">
+      <h2>The whole job, in four places</h2>
+      <p class="lead tell">It’s 9:30 on a Tuesday morning, and this is what a worker sees first. Pick a place, or tap the phone.</p>
+      <div class="stage d-play" id="p0">
+        <ul class="d-list" aria-label="Places in the app">
+          <li><button type="button" data-k="list"><b>Work orders</b><span>Today’s jobs in order of time. Each one says where it is, who’s coming along and what to take from the store.</span></button></li>
+          <li><button type="button" data-k="ops"><b>Meter operations</b><span>The phone connects to the meter and gives it a command, like turning the power back on.</span></button></li>
+          <li><button type="button" data-k="start"><b>Meter capturing</b><span>Point the camera at the meter’s screen, and the app reads the number.</span></button></li>
+          <li><button type="button" data-k="find"><b>Field visits</b><span>A record of what the worker found at a home, for electricity or water.</span></button></li>
+        </ul>
+        <div class="hold"><div class="phone"><div class="scr h-scr"><div class="h-v"><div class="h-in"><img alt=""><div data-hots></div></div></div><img class="h-tp" alt="" hidden><img class="h-bt" alt="" hidden><div class="h-ov"></div></div></div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="street">
+      <h2>Designed for the street, not a desk</h2>
+      <p class="lead tell">The place where people use this app shaped it more than anything else. Pick a moment to see what it changed.</p>
+      <div class="stage" id="p1">
+        <div class="a-qs" role="group" aria-label="Moments in the field"><button type="button" data-q="0">One free hand</button><button type="button" data-q="1">Bright sun</button><button type="button" data-q="2">No internet</button><button type="button" data-q="3">On the way there</button></div>
+        <div class="h-two"><div class="hold"><div class="phone"><div class="scr h-scr"><div class="h-v"><div class="h-in"><img alt=""><div data-hots></div></div></div><img class="h-tp" alt="" hidden><img class="h-bt" alt="" hidden><div class="h-ov"></div></div></div></div><div class="h-tx" aria-live="polite"></div></div>
+      </div>
+    </section>
+
+    <section class="blk" id="order">
+      <h2>One order, start to finish</h2>
+      <p class="lead tell">Order #1555 is a new meter in apartment 15. Take it yourself: tap what’s glowing, or cancel it at the third step and see what the office gets.</p>
+      <div class="stage hint" id="p2">
+        <ol class="m-rail" aria-label="Steps"><li>Pick it</li><li>Check it</li><li>Start it</li><li>Close it</li></ol>
+        <div class="h-two"><div class="hold"><div class="phone"><div class="scr h-scr"><div class="h-v"><div class="h-in"><img alt=""><div data-hots></div></div></div><img class="h-tp" alt="" hidden><img class="h-bt" alt="" hidden><div class="h-ov"></div></div></div></div><div class="h-tx"><div aria-live="polite"></div><button type="button" class="btn" hidden>Start over</button></div></div>
+      </div>
+      <p class="m-why"><b>The decision</b><span>Ask “What’s happening now?” instead of showing a list of statuses. Starting is the usual answer, so it’s the biggest button. Stopping an order always asks for a reason and a photo, so the office knows why without calling.</span></p>
+    </section>
+
+    <section class="blk" id="ops">
+      <h2>Ten commands, no manual</h2>
+      <p class="lead tell">“Disconnect relay” means something to an engineer. On someone’s first week, it’s a guess, and a wrong guess turns off a family’s power. So every command says what it does. Pick a problem and see where the answer is.</p>
+      <div class="stage d-play" id="p3">
+        <ul class="d-list" aria-label="Problems">
+          <li><button type="button" data-k="0"><b>“I paid, but my credit never came”</b><span>Resend missed payments. It sends the credit that never reached the meter.</span></button></li>
+          <li><button type="button" data-k="1"><b>“The power is still off”</b><span>Connect relay. The relay is the switch inside the meter, so this turns the power on.</span></button></li>
+          <li><button type="button" data-k="2"><b>“The meter shows the wrong time”</b><span>Set clock. It matches the meter to the real time.</span></button></li>
+          <li><button type="button" data-k="3"><b>A new software version is out</b><span>Firmware update sends it to the meter. Firmware activation, right below it, starts using it.</span></button></li>
+        </ul>
+        <div class="hold"><div class="phone"><div class="scr h-scr"><div class="h-v"><div class="h-in"><img alt=""><div data-hots></div></div></div><img class="h-tp" alt="" hidden><img class="h-bt" alt="" hidden><div class="h-ov"></div></div></div></div>
+      </div>
+      <p class="m-why"><b>The decision</b><span>Keep the technical names, because they’re the meter’s own words, and write what each one does right under it. Then group them by what they change: the power, the meter’s software, or the money.</span></p>
+    </section>
+
+    <section class="blk" id="retry">
+      <h2>When a meter goes quiet</h2>
+      <p class="lead tell">Sometimes the connection drops halfway. Then the worker has two worries: did I break something, and what do I do now? Read this meter and see.</p>
+      <div class="stage hint" id="p4"><div class="h-two"><div class="hold"><div class="phone"><div class="scr h-scr"><div class="h-v"><div class="h-in"><img alt=""><div data-hots></div></div></div><img class="h-tp" alt="" hidden><img class="h-bt" alt="" hidden><div class="h-ov"></div></div></div></div><div class="h-tx"><div aria-live="polite"></div><button type="button" class="btn" hidden>Start over</button></div></div></div>
+      <p class="m-why"><b>The decision</b><span>Make trying again a swipe, not a tap. This phone goes in and out of a pocket all day, and nobody should send a command to a client’s meter by accident.</span></p>
+    </section>
+
+    <section class="blk" id="camera">
+      <h2>A photo instead of typing</h2>
+      <p class="lead tell">Copying a number from a small gray screen is where mistakes come from. Here the phone reads it. Try it: hold the phone steady, then take the photo.</p>
+      <div class="stage" id="p5"><div class="h-two"><div class="hold"><div class="phone"><div class="scr h-scr"><div class="h-v"><div class="h-in"><img alt=""><div data-hots></div></div></div><img class="h-tp" alt="" hidden><img class="h-bt" alt="" hidden><div class="h-ov"></div></div></div></div><div class="h-tx"><div aria-live="polite"></div><label class="h-hold"><span><i>Shaky</i><i>Steady</i></span><input type="range" min="0" max="100" value="22" aria-label="How steady the phone is"></label><div class="h-btns"><button type="button" class="btn" data-b="wrong" hidden>What if it’s wrong?</button><button type="button" class="btn" data-b="again" hidden>Start over</button></div></div></div></div>
+      <p class="m-why"><b>The decision</b><span>The app reads the number, but the worker has the last word. The photo stays right above the digits so they can be compared, and after three tries the worker can type it. A scratched screen shouldn’t stop anyone’s day.</span></p>
+    </section>
+
+    <section class="blk" id="rest">
+      <h2>The rest of the app</h2>
+      <p class="lead tell">These are the screens around the job. They get less time than the meter does, but the day doesn’t run without them.</p>
+      <div class="stage" id="p6">
+        <div class="a-tabs" data-hs><div class="seg" role="group" aria-label="Screens"><button type="button" data-q="0" aria-pressed="true">Today’s summary</button><button type="button" data-q="1" aria-pressed="false">Notifications</button><button type="button" data-q="2" aria-pressed="false">The console</button><button type="button" data-q="3" aria-pressed="false">No internet</button><button type="button" data-q="4" aria-pressed="false">In Arabic</button></div></div>
+        <div class="h-two"><div class="hold"><div class="phone"><div class="scr h-scr"><div class="h-v"><div class="h-in"><img alt=""><div data-hots></div></div></div><img class="h-tp" alt="" hidden><img class="h-bt" alt="" hidden><div class="h-ov"></div></div></div></div><div class="h-tx h-say" aria-live="polite"></div></div>
+      </div>
+    </section>
+
+    <a class="next" href="qardy.html"><div><span>Next case study</span><b>Qardy Customer Portal</b></div><span>Business financing, app and web</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2027</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+(()=>{
+const A='../assets/img/pylon-handheld/',$=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// every screen: [what it shows, height, header image and height, bottom image and height]
+const S={home:['Home: 14 readings are waiting to be sent, 6 work orders today, and the four main places'],sent:['Home: all 14 readings are sent'],
+list:['Work orders for today: six orders, one finished and five pending',1834,'list-top',112,'nav',91],det:['Order 1555, meter installation, pending'],chg:['What’s happening now? Start working, cancel the order, or couldn’t be done'],work:['Order 1555 is now Working, with a Finish order button'],fin:['Order 1555 is finished. The next one is at 11:45 AM'],why:['Why cancel it? Four reasons, and a place for a photo'],photo:['The reason is chosen and a photo is added'],cancelled:['Order 1555 is cancelled: the client already has a working meter, 1 photo sent to the office'],
+ops:['Meter operations: ten commands in three groups, power, meter software and payments',1175,'ops-top',155,'nav',91],ask:['Read this meter? The phone will connect to the meter and get its numbers'],run:['Reading the meter. Stay next to it until this is done'],bad:['It didn’t work. Get closer and try again. Nothing on the meter was changed'],done:['Done: 32,827 kWh, with the credit left, the relay and the firmware'],console:['Console: every step the phone and the meter went through, with its time'],
+start:['Meter capturing: the apartment code and the meter number, then Start capturing'],calc:['Reading the number from the photo'],r1:['Is this what the meter says? 23949, under the photo'],r3:['Third try: the app read 28949, but the photo says 23949'],type:['The worker types the number on a keypad: 23949'],ok:['Reading captured: 23,949 kWh'],
+find:['Field visits: type the unit code'],visit:['A field visit form: what was found, the numbers and a note',1633,'visit-top',112,'nav-v',177],sum:['Today’s summary: orders, what to bring from the store and where to go',1103,'sum-top',112,'nav',91],notif:['Notifications: new work orders, today and yesterday',1258,'notif-top',112,'nav-n',91],offline:['Work orders: you’re offline, with a Refresh button'],arabic:['The sign in screen in Arabic']};
+const hot=(L,H)=>L.map(([x,y,w,h,k,l,m])=>`<button type="button" class="e-hot${m?' lead':''}" data-s="${k}" aria-label="${l}" style="left:${x/3.9}%;top:${y/H*100}%;width:${w/3.9}%;height:${h/H*100}%"></button>`).join('');
+const ring=(x,y,w,h,H)=>`<div class="h-ring" style="left:${x/3.9}%;top:${y/H*100}%;width:${w/3.9}%;height:${h/H*100}%"></div>`;
+// put a screen in a phone; inside: buttons on the page itself, over: things that stay put above it
+const phone=root=>{const v=$('.h-v',root),im=$('.h-in img',root),hs=$('[data-hots]',root),tp=$('.h-tp',root),bt=$('.h-bt',root),ov=$('.h-ov',root);let cur;
+  const P={get u(){return v.clientWidth/390},at:y=>v.scrollTo({top:y*P.u,behavior:calm?'auto':'smooth'}),v,ov,hs,
+  set(k,inside=[],over=[],xi='',xo=''){const [a,H=844,t,,n,nh]=S[k],had=hs.contains(document.activeElement)||ov.contains(document.activeElement);
+    im.src=A+k+'.webp';im.alt=a;im.style.aspectRatio='390/'+H;v.style.background='';v.style.setProperty('--nb',n?nh:0);
+    tp.hidden=!t;if(t)tp.src=A+t+'.webp';bt.hidden=!n;if(n)bt.src=A+n+'.webp';
+    hs.innerHTML=hot(inside,H)+xi;ov.innerHTML=hot(over,844)+xo;if(cur!==k)v.scrollTop=0;cur=k;
+    t?(v.tabIndex=0,v.setAttribute('role','group'),v.setAttribute('aria-label','Scroll the screen')):(v.removeAttribute('tabindex'),v.removeAttribute('role'),v.removeAttribute('aria-label'));
+    if(had){const f=$('button:not(:disabled)',hs)||$('button:not(:disabled)',ov);if(f)f.focus({preventScroll:true})}}};
+  const pre=()=>{Object.keys(S).forEach(k=>{new Image().src=A+k+'.webp'})};root.addEventListener('pointerover',pre,{once:true});return P};
+const press=(B,b)=>B.forEach(x=>x.setAttribute('aria-pressed',x===b));
+const BK=[16,51,46,46,'home','Back'];
+
+// what it does
+{const m=$('#p0'),p=phone(m),B=$$('.d-list button',m);
+const F={home:[[[16,369,358,84,'list','Work orders'],[16,465,173,128,'ops','Meter operations'],[201,465,173,128,'start','Meter capturing'],[16,605,173,128,'find','Field visits'],[32,295,326,46,'sent','Send readings']]],
+sent:[[[16,288,358,84,'list','Work orders'],[16,384,173,128,'ops','Meter operations'],[201,384,173,128,'start','Meter capturing'],[16,524,173,128,'find','Field visits']]],
+list:[[[247,134,125,44,'sum','Summary']],[BK]],sum:[[],[[16,51,46,46,'list','Back']]],ops:[[],[BK]],start:[[],[BK]],find:[[[34,316,322,56,'visit','Find unit',1],BK]],visit:[[],[[16,51,46,46,'find','Back']]]};
+const own={sum:'list',visit:'find'};
+const go=k=>{p.set(k,...F[k]);const o=own[k]||k;B.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===o))};
+B.forEach(b=>b.addEventListener('click',()=>go(b.dataset.k)));m.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)go(b.dataset.s)});go('home')}
+
+// made for the field
+{const m=$('#p1'),p=phone(m),B=$$('.a-qs button',m),t=$('.h-tx',m);
+const say=(h,x)=>{t.innerHTML=`<h3>${h}</h3><p>${x}</p>`};
+const sent=()=>{p.set('sent',[],[],ring(16,197,358,79,844));say('Sent, and it says so','“Nothing is waiting on this phone.” The worker can lock it and drive to the next client.')};
+const Q=[()=>{p.set('chg',[],[],ring(18,524,354,56,844));say('Big buttons, close to the thumb','The other hand is holding a tool or a meter door. So questions open from the bottom of the screen, where the thumb already is, and the main button is almost as wide as the phone.')},
+()=>{p.set('home',[],[],'','<div class="h-sun"></div>');say('Still readable when the screen washes out','Dark text on white, and only the most important thing gets a solid color. Even with the sun on the glass, you can find Work orders.')},
+()=>{p.set('home',[[32,295,326,46,'sent','Send readings',1]]);say('Work now, send later','Plenty of meters sit in basements. A reading taken with no internet stays on the phone, and Home keeps count until it’s sent. Tap Send readings.')},
+()=>{p.set('list',[],[],ring(28,636,334,68,1834));p.at(306);say('What you need before you ring the bell','The address, the parts to bring and the office’s note are on the list itself. This one asks to call the client ten minutes before arriving, so it’s in yellow.')}];
+m.addEventListener('click',e=>{if(e.target.closest('[data-s]'))sent()});
+B.forEach((b,i)=>b.addEventListener('click',()=>{press(B,b);m.classList.toggle('hint',i===2);Q[i]()}));press(B,B[0]);Q[0]()}
+
+// one order
+{const m=$('#p2'),p=phone(m),t=$('.h-tx>div',m),re=$('.h-tx .btn',m),R=$$('.m-rail li',m),b=(k)=>[16,51,46,46,k,'Back'];
+const F={list:[0,[[16,428,358,350,'det','Order 1555',1]],[],'Six orders, sorted by time','9:00 is finished, so 10:30 is next. Tap order #1555.'],
+det:[1,[[144,323,212,56,'chg','Change status',1],b('list')],[],'Everything about this visit','The time and the address come first. The parts, the client and the team open when they’re needed. Tap Change status.'],
+chg:[2,[[18,524,354,56,'work','Start working',1],[18,625,354,75,'why','Cancel the order']],[],'One question, three answers','The team has arrived. Tap Start working. Or try Cancel the order, to see what happens when a job goes wrong.'],
+work:[3,[[144,323,212,56,'fin','Finish order',1]],[],'Now the office knows','The order says Working, and the same button now finishes it. Install the meter, then tap Finish order.'],
+fin:[3,[],[],'Done, and here’s the next one','Closing an order points straight to the one after it: 11:45, a few buildings away.'],
+why:[2,[[18,672,354,62,'photo','Take a photo',1],[18,752,112,56,'chg','Back']],[],'“Cancelled” isn’t enough','The office will ask why, so the app asks first. The usual reasons are one tap each. This client already has a working meter: tap Take a photo to show it.'],
+photo:[2,[[140,752,232,56,'cancelled','Cancel the order',1],[18,752,112,56,'chg','Back']],[],'The photo is the proof','There’s the meter, already running. Now cancel the order.'],
+cancelled:[3,[],[],'The office gets the whole story','The reason and the photo stay on the order, so nobody has to call the team to ask what happened.']};
+const go=k=>{const [r,h,o,a,x]=F[k];p.set(k,h,o);t.innerHTML=`<h3>${a}</h3><p>${x}</p>`;re.hidden=k==='list';m.classList.toggle('used',k==='fin'||k==='cancelled');if(k==='list')p.at(306);
+  R.forEach((l,i)=>{l.classList.toggle('on',i<=r);i===r?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')})};
+m.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)go(b.dataset.s)});re.addEventListener('click',()=>go('list'));go('list')}
+
+// ten commands
+{const m=$('#p3'),p=phone(m),B=$$('.d-list button',m),Y=[1075,385,949,730];p.set('ops');
+B.forEach((b,i)=>b.addEventListener('click',()=>{press(B,b);p.set('ops',[],[],ring(22,Y[i],346,i===3?145:72,1175));p.at(Y[i]-360)}))}
+
+// a meter goes quiet
+{const m=$('#p4'),p=phone(m),t=$('.h-tx>div',m),re=$('.h-tx .btn',m);let T,n=0;
+const say=(h,x)=>{t.innerHTML=`<h3>${h}</h3><p>${x}</p>`;m.classList.remove('used')};
+const spin='<div class="h-spin" style="left:50%;top:45.62%;width:calc(72*var(--u));height:calc(72*var(--u));--a:#DCE6F5;--c:#1F6FEB;--g:#fff"></div>';
+const G={ops(){n=0;p.set('ops',[[16,249,358,86,'ask','Read meter',1]]);say('Start here','Read meter is the one big blue button. It only looks, it changes nothing. Tap it.')},
+ask(){p.set('ask',[[201,752,171,56,'run','Read meter',1],[18,752,173,56,'ops','Not now']]);say('First, what’s about to happen','One sentence, before anything is sent to the meter. Tap Read meter.')},
+run(){p.set('run',[],[],'',spin);say('Stay close','The phone needs to be next to the meter, so that’s what the message says.');T=setTimeout(()=>G[n++?'done':'bad'](),calm?900:1900)},
+bad(){p.set('bad',[[16,681,358,56,'console','Open console']],[],'','<div class="h-sw"><span>Swipe to try again</span><button type="button" aria-label="Swipe to try again"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>');swipe($('.h-sw',m),()=>G.run());say('Both worries, answered','“Nothing on it was changed.” And what to do next: get closer and try again. Drag the blue handle to the right.')},
+done(){p.set('done',[[16,681,358,56,'console','Open console',1]]);say('The number first','The reading is the biggest thing on the screen, and the rest of the meter’s health is under it. Open the console to see how the phone got it.')},
+console(){p.set('console',[[330,333,42,42,n?'done':'bad','Close']]);say('For the engineers','Every step, with its time. Most people never open it. When a meter keeps failing, it shows an engineer exactly where it stopped.');m.classList.add('used')}};
+const swipe=(w,ok)=>{const h=$('button',w);let x0=null,d=0;const max=()=>w.clientWidth-h.offsetWidth-2*h.offsetLeft;
+  const put=v=>{d=v;h.style.transform=`translateX(${v}px)`;$('span',w).style.opacity=1-Math.min(1,v/max()*1.6)};
+  h.addEventListener('pointerdown',e=>{x0=e.clientX;h.setPointerCapture(e.pointerId);w.classList.add('on');h.style.transition='none'});
+  h.addEventListener('pointermove',e=>{if(x0!==null)put(Math.max(0,Math.min(max(),e.clientX-x0)))});
+  const end=()=>{if(x0===null)return;x0=null;h.style.transition='transform .2s';if(d>max()*.72){put(max());setTimeout(ok,180)}else{put(0);w.classList.remove('on')}};
+  h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end);
+  h.addEventListener('keydown',e=>{if(['Enter',' ','ArrowRight'].includes(e.key)){e.preventDefault();w.classList.add('on');h.style.transition='transform .2s';put(max());setTimeout(ok,200)}});
+  h.addEventListener('click',e=>{if(e.detail===0&&!w.classList.contains('on')){w.classList.add('on');put(max());setTimeout(ok,200)}})};
+const go=k=>{clearTimeout(T);G[k]();re.hidden=k==='ops'};
+m.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)go(b.dataset.s)});re.addEventListener('click',()=>go('ops'));go('ops')}
+
+// the camera
+{const m=$('#p5'),p=phone(m),t=$('.h-tx>div',m),hd=$('.h-hold',m),rg=$('input',hd),wb=$('[data-b=wrong]',m),re=$('[data-b=again]',m);let T,wrong=false;
+const say=(h,x)=>{t.innerHTML=`<h3>${h}</h3><p>${x}</p>`};
+const show=(a,b,c)=>{hd.hidden=!a;hd.style.display=a?'':'none';wb.hidden=!b;re.hidden=!c};
+const spin='<div class="h-spin" style="left:50%;top:57.35%;width:calc(57*var(--u));height:calc(57*var(--u));border-width:calc(7*var(--u));--a:#2A3A60;--c:#7FB0F7;--g:#0A1530"></div>';
+const upd=()=>{const v=+rg.value,c=Math.round(18+v*.8),ok=c>=90,k=ok?'#5FE3A1':c>60?'#FFC25C':'#FF9A8F',w=$('.h-cam',m);if(!w)return;w.style.setProperty('--k',k);w.style.setProperty('--bl',ok?0:(1-c/92)*9);w.style.setProperty('--s',(1-v/100)*5);w.classList.toggle('shk',v<88);w.classList.toggle('rdy',ok);$('b',w).textContent=c+'%';$('.h-bar i',w).style.width=c+'%';$('p',w).textContent=ok?'Clear enough to capture':c>60?'Almost there':'Hold it steady';$('button',w).disabled=!ok};
+const cam=()=>{p.set('calc',[],[],'',`<div class="h-cam"><img src="${A}cam-top.webp" alt=""><div class="h-pic"><img src="${A}meter.webp" alt="The meter’s screen"><svg viewBox="0 0 334 258" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M2 36V14A12 12 0 0 1 14 2h22M298 2h22a12 12 0 0 1 12 12v22M332 222v22a12 12 0 0 1-12 12h-22M36 256H14A12 12 0 0 1 2 244v-22"/></svg></div><b></b><div class="h-bar"><i></i></div><p></p><button type="button" data-c><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></svg>Capture reading</button></div>`);
+  $('.h-in>img',m).alt='';wrong=false;rg.value=22;show(1,0,0);upd();say('The phone says when it’s ready','A blurry photo gives a wrong bill. So the button stays off until the picture is clear enough to trust. Steady the phone with the slider, then tap Capture reading.')};
+const G={calc(){p.set('calc',[],[],'',spin);show(0,0,0);say('Now it reads','This takes a few seconds, and the photo stays on screen while it works.');T=setTimeout(()=>G.r1(),calm?800:1700)},
+r1(){p.set('r1',[[201,681,173,56,'ok','Yes, it’s right',1]]);show(0,1,1);say('“Is this what the meter says?”','Five digits, right under the photo they came from. Checking them takes a second. If they match, tap Yes.')},
+r3(){p.set('r3',[[201,681,173,56,'type','Type it',1]]);show(0,0,1);say('Look at the second digit','The meter says 23949, but the app read 28949. It’s the third try, so the main button changes: tap Type it.')},
+type(){p.set('type',[[16,439,358,56,'ok','Confirm',1]]);show(0,0,1);say('The worker fixes one digit','The photo is still there to copy from. Only the wrong digit changes, from 8 to 3. Tap Confirm.')},
+ok(){p.set('ok');show(0,!wrong,1);say('Captured',wrong?'Read by the app, corrected by a person. It’s the right number either way.':'One photo and one tap, with no typing. But what happens when the app gets it wrong?')}};
+const go=k=>{clearTimeout(T);G[k]()};
+rg.addEventListener('input',upd);m.classList.add('hint');m.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)go(b.dataset.s);else if(e.target.closest('[data-c]'))go('calc')});
+wb.addEventListener('click',()=>{wrong=true;go('r3')});re.addEventListener('click',()=>{clearTimeout(T);cam()});cam()}
+
+// the rest
+{const m=$('#p6'),p=phone(m),B=$$('.seg button',m),t=$('.h-tx',m),Q=[['sum','Pack once, in the morning','It adds up the parts for all six orders, so the team takes everything from the store in one trip. The areas are listed too.'],['notif','New orders can’t be missed','Every new order says what it is, when and where. The ones nobody has read yet are in blue.'],['console','What the phone and the meter said','A plain log of every step, for the day a meter needs an engineer.'],['offline','It doesn’t pretend','With no internet the list can’t be trusted, so the app says so and offers one way out: Refresh.'],['arabic','The same app, right to left','A worker can sign in, and read the messages that matter, in Arabic.']];
+const go=i=>{press(B,B[i]);const [k,h,x]=Q[i];p.set(k);t.innerHTML=`<h3>${h}</h3><p>${x}</p>`};B.forEach((b,i)=>b.addEventListener('click',()=>go(i)));go(0)}
+})();
+</script>
+</body>
+</html>

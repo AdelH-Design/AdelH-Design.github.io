@@ -220,10 +220,12 @@
 
   // Copy email
   $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
-    const t = b.dataset.copy, label = b.textContent;
-    try { await navigator.clipboard.writeText(t); b.textContent = 'Copied'; }
-    catch (e) { b.textContent = t; }
-    setTimeout(() => { b.textContent = label; }, 1800);
+    const o = $('[data-lab]', b);
+    let ok = true;
+    try { await navigator.clipboard.writeText(b.dataset.copy); }
+    catch (e) { const r = document.createRange(); r.selectNodeContents($('b', b)); const s = getSelection(); s.removeAllRanges(); s.addRange(r); ok = document.execCommand('copy'); }
+    o.textContent = ok ? 'Copied' : 'Selected';
+    clearTimeout(b._t); b._t = setTimeout(() => { o.textContent = 'Copy'; }, 1800);
   }));
 
   // Home: the work canvas, drag to pan
@@ -523,7 +525,7 @@
   tt.addEventListener('click', () => { scrollTo({ top: 0 }); const h = $('.nav a'); if (h) h.focus({ preventScroll: true }); });
 
   const yr = $('#yr');
-  if (yr) yr.textContent = new Date().getFullYear();
+  if (yr) yr.textContent = Math.max(2027, new Date().getFullYear());
 }
 
 /* A hand taps the next pill, tab or row in a group until that group has been used once. */
