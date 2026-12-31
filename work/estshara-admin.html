@@ -299,10 +299,10 @@
     <section class="blk" id="live">
       <h2>Ask it what’s happening right now</h2>
       <p class="lead tell">The live monitor stays open all day, so it has to answer at a glance. Pick a question.</p>
-      <div class="stage" id="a2">
+      <div class="stage up" id="a2">
         <div class="a-qs" role="group" aria-label="Questions"><button type="button" data-q="-1">Everything</button><button type="button" data-q="0">How busy is it?</button><button type="button" data-q="1">Who’s waited longest?</button><button type="button" data-q="2">Who’s free?</button><button type="button" data-q="3">Did anything go wrong?</button></div>
-        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-mon"><img src="../assets/img/estshara-admin/live.webp" width="2000" height="1803" alt="Live monitor for Estshara doctors" loading="lazy"><svg viewBox="0 0 1440 1298" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg></div></div></div>
         <p class="a-say" aria-live="polite" id="a2say"></p>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-mon"><img src="../assets/img/estshara-admin/live.webp" width="2000" height="1803" alt="Live monitor for Estshara doctors" loading="lazy"><svg viewBox="0 0 1440 1298" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg></div></div></div>
       </div>
       <p class="m-why"><b>The decision</b><span>Answer all four questions on one page, not in four reports. They only make sense together: a long wait means one thing when a doctor is free, and another when nobody is.</span></p>
     </section>
@@ -325,7 +325,7 @@
       <h2>A refusal the doctor can fix</h2>
       <p class="lead tell">Before a doctor sees a patient, the team checks seven papers. Refusing one means saying what’s wrong, and the doctor reads those same words. Pick a paper on either side.</p>
       <div class="stage">
-        <div class="a-pair" id="a4">
+        <div class="a-pair" id="a4" data-guide="once" data-at=".e-hot[aria-pressed=false]">
           <figure><div class="a-panel"><div class="in"><img src="../assets/img/estshara-admin/papers.webp" width="1648" height="1468" alt="Seven papers: four accepted and three refused, each with a reason" loading="lazy"><div class="a-box"></div><button type="button" class="e-hot" data-s="0" aria-label="National ID, front" style="left:2.91%;top:12.26%;width:46.24%;height:25.48%"></button><button type="button" class="e-hot" data-s="1" aria-label="National ID, back" style="left:50.85%;top:12.26%;width:46.24%;height:25.48%"></button><button type="button" class="e-hot" data-s="2" aria-label="Master’s degree" style="left:2.91%;top:39.65%;width:46.24%;height:25.48%"></button></div></div><figcaption>The team decides</figcaption></figure>
           <figure><div class="phone"><div class="in"><img src="../assets/img/estshara-doctors/docs-again.webp" width="780" height="1560" alt="Doctors app: three documents to upload again, each with its reason" loading="lazy"><div class="a-box"></div><button type="button" class="e-hot" data-s="0" aria-label="National ID, front in the doctors app" style="left:4.87%;top:24.74%;width:90.26%;height:15.77%"></button><button type="button" class="e-hot" data-s="1" aria-label="National ID, back in the doctors app" style="left:4.87%;top:41.99%;width:90.26%;height:15.77%"></button><button type="button" class="e-hot" data-s="2" aria-label="Master’s degree in the doctors app" style="left:4.87%;top:59.17%;width:90.26%;height:15.77%"></button></div></div><figcaption>The doctor reads</figcaption></figure>
         </div>
@@ -337,16 +337,16 @@
     <section class="blk" id="phone">
       <h2>For the patient who calls instead</h2>
       <p class="lead tell">Not everyone opens the app. The team can book for them, and a phone number is enough to bring up the rest. Use the screen.</p>
-      <div class="stage hint" id="a5">
-        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-use"><img src="../assets/img/estshara-admin/call0.webp" width="2000" height="1488" alt="" loading="lazy"><div data-hots></div></div></div></div>
+      <div class="stage hint up" id="a5" data-guide="each">
         <div class="a-cap"><p aria-live="polite" id="a5say"></p><button type="button" class="btn" data-s="0" id="a5re">Start over</button></div>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-use"><img src="../assets/img/estshara-admin/call0.webp" width="2000" height="1488" alt="" loading="lazy"><div data-hots></div></div></div></div>
       </div>
     </section>
 
     <section class="blk" id="settings">
       <h2>Changing the app without a new release</h2>
       <p class="lead tell">The team decides which ways of talking are open. Turn one off here, and it’s gone from the patient’s phone. Try the switches.</p>
-      <div class="stage a-set" id="a6">
+      <div class="stage a-set" id="a6" data-guide="once" data-at="button.lead" data-x=".905">
         <figure><div class="a-panel a-card" style="aspect-ratio:520/350;background:url(../assets/img/estshara-admin/set-a.webp) 0 0/100% auto"></div><figcaption>The team’s settings</figcaption></figure>
         <figure><div class="phone"><div class="a-app"><img src="../assets/img/estshara-admin/p-base.webp" width="780" height="1640" alt="Patients app: consultation details" loading="lazy"><div class="a-opts" aria-live="polite"></div><div class="a-none" hidden></div></div></div><figcaption>The patient’s phone</figcaption></figure>
       </div>
@@ -356,9 +356,9 @@
     <section class="blk" id="numbers">
       <h2>Every number has a page behind it</h2>
       <p class="lead tell">The first page compares today with the target for this hour. When something falls behind, the next page shows where. Click a number, scroll, and come back.</p>
-      <div class="stage hint" id="a7">
-        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-view" tabindex="0" role="group" aria-label="Statistics, scrolls"><div class="a-use"><img src="../assets/img/estshara-admin/n-home.webp" width="2000" height="1422" alt="" loading="lazy"><div data-hots></div></div></div></div></div>
+      <div class="stage hint up" id="a7" data-guide="each" data-at=".e-hot.lead:not([data-s=home])">
         <div class="a-cap"><p aria-live="polite" id="a7say"></p></div>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-view" tabindex="0" role="group" aria-label="Statistics, scrolls"><div class="a-use"><img src="../assets/img/estshara-admin/n-home.webp" width="2000" height="1422" alt="" loading="lazy"><div data-hots></div></div></div></div></div>
       </div>
     </section>
 
@@ -406,7 +406,7 @@ const rr=([x,y,w,h],r=16)=>`M${x+r} ${y}h${w-2*r}a${r} ${r} 0 0 1 ${r} ${r}v${h-
 const plain=()=>{$('.dim',m).setAttribute('d','');$('.ring',m).innerHTML='';$('#a2say').innerHTML='<b>Doctors on top, patients below.</b> Patients move from left to right: waiting, with a doctor, then finished.';$$('.a-qs button',m).forEach(x=>x.setAttribute('aria-pressed',x.dataset.q==='-1'))};
 const ask=(i,user)=>{const[b,s]=QS[i],o=b.map(([x,y,w,h])=>[x-5,y-5,w+10,h+10]);$('.dim',m).setAttribute('d','M0 0H1440V1298H0z'+o.map(q=>rr(q)).join(''));$('.ring',m).innerHTML=o.map(q=>`<path d="${rr(q)}"/>`).join('');$('#a2say').innerHTML=s;
   $$('.a-qs button',m).forEach(x=>x.setAttribute('aria-pressed',+x.dataset.q===i));};
-$$('.a-qs button',m).forEach(b=>b.addEventListener('click',()=>+b.dataset.q<0?plain():ask(+b.dataset.q,true)));plain();
+$$('.a-qs button',m).forEach(b=>b.addEventListener('click',()=>+b.dataset.q<0?plain():ask(+b.dataset.q,true)));plain();keepTall($('#a2say'),[$('#a2say').innerHTML,...QS.map(x=>x[1])]);
 // a refused paper, on both sides
 const p=$('#a4'),bx=$$('.a-box',p),PB=[[[24,90,381,187],[419,90,381,187],[24,291,381,187]],[[38,386,704,246],[38,655,704,246],[38,923,704,246]]],PS=[[824,734],[780,1560]];
 const why=['<b>“The picture is blurry.”</b> The doctor takes a new photo, and the other papers stay as they were.','<b>“This isn’t the back of the ID.”</b> A wrong photo is an easy mistake to fix, once someone says so.','<b>“The picture is blurry.”</b> Four papers were accepted, so only three come back for a second look.'];
@@ -415,11 +415,11 @@ $$('.e-hot',p).forEach(h=>h.addEventListener('click',()=>paper(+h.dataset.s)));p
 // booking for a patient who calls
 const c=$('#a5'),ci=$('.a-use img',c),ch=$('[data-hots]',c);
 const CS=[['An empty booking form',[[300,275,354,46,1,'Type the phone number',1]],'<b>Start with the number they’re calling from.</b> Click the phone field.'],
-['Four patients whose number matches',[[307,347,406,56,2,'Choose Adel Haitham',1],[307,403,406,168,2,'Choose Adel Haitham']],'<b>Matches show up while typing.</b> Choose Adel.'],
+['Four patients whose number matches',[[307,347,406,56,2,'Choose Adel Haitham',1],[307,403,406,168,2,'Choose Adel Haitham']],'<b>Matches show up while typing.</b> Click Adel Haitham, the first match.'],
 ['Name, insurance and plan filled in',[],'<b>His insurance and what’s left of his plan are already there.</b> It can be free too, but only with a reason. This time, the last call dropped.']];
 [1,2].forEach(i=>{new Image().src=A+'call'+i+'.webp'});
 const call=(i,user)=>{const had=ch.contains(document.activeElement),[a,h,s]=CS[i];ci.src=A+'call'+i+'.webp';ci.alt=a;ch.innerHTML=hots(h,1440,1071);$('#a5say').innerHTML=s;$('#a5re').hidden=!i;if(user)c.classList.add('used');if(i<2&&!user)c.classList.remove('used');if(had)(ch.firstElementChild||$('#a5re')).focus({preventScroll:true})};
-c.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)call(+b.dataset.s,true)});call(0);
+c.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)call(+b.dataset.s,true)});keepTall($('#a5say'),CS.map(x=>x[2]),$('#a5re'));call(0);
 // switches that change the patient's phone
 const g=$('#a6'),cd=$('.a-card',g),W=[['chat','Chat',90,79],['call','Call',169,79],['video','Video',248,78]],on={chat:true,call:false,video:true},base={chat:'a',call:'b',video:'a'};
 cd.innerHTML=W.map(([k,l,y,h])=>`<div class="row" data-r="${k}" style="top:${y/3.5}%;height:${h/3.5}%"><button type="button" role="switch" data-t="${k}" aria-label="${l}"${k==='call'?' class="lead"':''}></button></div>`).join('');new Image().src=A+'set-b.webp';
@@ -429,7 +429,7 @@ $$('button',cd).forEach(b=>b.addEventListener('click',()=>{on[b.dataset.t]=!on[b
 // numbers, and the pages behind them
 const n=$('#a7'),ni=$('.a-use img',n),nh=$('[data-hots]',n),nv=$('.a-view',n);
 const bk=[276,100,40,40,'home','Back to today',1],card=(i,k,l,m)=>[276+288*(i%4),180+210*Math.floor(i/4),272,188,k,l,m],wide=(i,k,l)=>[276+576*(i%2),648+112*Math.floor(i/2),560,96,k,l];
-const NS={home:[1422,2000,1024,'Today’s numbers against their targets',[card(0,'cons','Consultations, 34% below target',1),card(1,'serv','Medical tests'),card(2,'serv','Radiology'),card(3,'serv','Pharmacy orders'),card(4,'pat','Active patients'),card(5,'cons','Average wait'),card(6,'cons','Rating'),card(7,'rev','Revenue'),wide(0,'cons','Estshara consultations'),wide(1,'free','Freelance doctors'),wide(2,'serv','Services'),wide(3,'rev','Revenue page'),wide(4,'pat','Patients and doctors'),wide(5,'comp','Companies')],'<b>Two numbers are red this morning.</b> Consultations are 34% below target, so start there.'],
+const NS={home:[1422,2000,1024,'Today’s numbers against their targets',[card(0,'cons','Consultations, 34% below target',1),card(1,'serv','Medical tests'),card(2,'serv','Radiology'),card(3,'serv','Pharmacy orders'),card(4,'pat','Active patients'),card(5,'cons','Average wait'),card(6,'cons','Rating'),card(7,'rev','Revenue'),wide(0,'cons','Estshara consultations'),wide(1,'free','Freelance doctors'),wide(2,'serv','Services'),wide(3,'rev','Revenue page'),wide(4,'pat','Patients and doctors'),wide(5,'comp','Companies')],'<b>Two numbers are red this morning.</b> Click Consultations, the first card. It’s 34% below target.'],
 cons:[3058,1800,2446,'Estshara consultations in detail',[bk],'<b>Scroll down to the ratings.</b> Nutrition has 2.8 while the rest are above 3.5, and it’s the only orange bar.'],
 free:[2322,1800,1858,'Freelance doctors in detail',[bk],'<b>Bookings that didn’t happen get their own color.</b> For a freelancer, that’s an hour they kept free.'],
 serv:[1447,1800,1157,'Services in detail',[bk],'<b>Tests, scans and medicines, side by side.</b> The same three colors, so the odd one out is easy to spot.'],
@@ -437,7 +437,7 @@ rev:[1307,1800,1045,'Revenue in detail',[bk],'<b>One total, split two ways.</b> 
 pat:[1608,1800,1286,'Patients and doctors in detail',[bk],'<b>The blue fades as people stop coming back.</b> A pale row is a day worth asking about.'],
 comp:[1450,1800,1160,'Companies in detail',[bk],'<b>One company at a time.</b> This is the page to open before a renewal meeting.']};
 const page=(k,user)=>{const[h,w,H,a,L,s]=NS[k],had=nh.contains(document.activeElement);set(ni,A+'n-'+k+'.webp',w,h,a);nh.innerHTML=hots(L,1440,H);nv.scrollTop=0;$('#a7say').innerHTML=s;if(user)n.classList.add('used');if(had)nh.firstElementChild.focus({preventScroll:true})};
-n.addEventListener('click',e=>{const b=e.target.closest('.e-hot');if(b)page(b.dataset.s,true)});page('home');
+n.addEventListener('click',e=>{const b=e.target.closest('.e-hot');if(b)page(b.dataset.s,true)});keepTall($('#a7say'),Object.values(NS).map(x=>x[5]));page('home');
 n.addEventListener('pointerover',()=>Object.keys(NS).forEach(k=>{new Image().src=A+'n-'+k+'.webp'}),{once:true});
 })();
 </script>

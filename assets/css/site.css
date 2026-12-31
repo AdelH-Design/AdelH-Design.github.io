@@ -260,3 +260,43 @@ body.skim .tell{display:none}
 /* the reason behind a screen */
 .m-why{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;margin-top:28px;font-size:17px;line-height:1.55;color:var(--ink2)}.m-why b{color:var(--ink);font-weight:560}.m-why span{max-width:40em}
 @media(max-width:700px){.m-why{grid-template-columns:minmax(0,1fr);margin-top:22px}}
+
+/* the header steps aside on the way down and comes back on the first scroll up */
+.nav{transition:transform .32s cubic-bezier(.4,0,.2,1)}
+.nav-up .nav{transform:translateY(calc(-100% - 30px));pointer-events:none}
+@media(max-width:960px){.toc{--nh:85px;transition:transform .32s cubic-bezier(.4,0,.2,1)}.nav-up .toc{transform:translateY(calc(var(--nh)*-1))}}
+@media(max-width:720px){.toc{--nh:67px}}
+@media(prefers-reduced-motion:reduce){.nav,.toc{transition:none}}
+@media(max-height:500px) and (max-width:960px) and (orientation:landscape){.nav-up :is(.nav,.toc){transform:none}}
+
+/* click-through screens: what to do sits above the screen, and a hand taps the control to click */
+[data-guide]{position:relative}
+.cue-hand.guide{z-index:5;transition:none}
+@media(prefers-reduced-motion:no-preference){
+.cue-hand.guide.on svg{animation:cuetap 1.8s ease-in-out .2s infinite}.cue-hand.guide.on::before{animation:cuering 1.8s ease-out .2s infinite}
+[data-guide] .e-hot.cue-at::after{animation:cueglow 1.8s ease-in-out infinite!important}
+}
+@keyframes cueglow{0%,100%{opacity:.25}50%{opacity:1}}
+@media(hover:hover){[data-guide]:has(.cue-at:hover) .cue-hand.guide{opacity:0}}
+[data-guide] .e-hot.look{background:rgb(39 39 255/.22)}[data-guide] .e-hot.look::after{opacity:1!important;animation:none!important}
+.stage.up .m-rail,.stage.up .a-qs{margin-bottom:16px}
+.stage.up :is(.m-say,.a-say){margin:0 0 16px}
+.stage.up .a-cap{flex-wrap:nowrap;align-items:flex-start;margin:0 0 16px}
+.stage.up .a-cap p{flex:1 1 auto;min-height:0}.stage.up .a-cap .btn{flex:none}
+@media(max-width:700px){
+.stage.up:has(.a-cap){display:flex;flex-direction:column}.stage.up .a-cap{display:contents}
+.stage.up .a-cap p{flex:none;margin:0 0 14px;padding-inline:10px;font-size:16.5px;color:var(--ink2);max-width:none}.stage.up .a-cap p b{color:var(--ink);font-weight:560}
+.stage.up:not(:has(.a-qs,.m-rail)) .a-cap p{padding-top:14px}
+.stage.up .a-cap .btn{order:1;align-self:flex-start;margin:16px 0 0 10px}
+}
+
+/* wide screens: on the way down the header shrinks to a pill around the logo, so home is always one click away */
+@media(min-width:961px){
+.nav .wrap{margin-inline:calc((100% - min(var(--w),100%))/2) 0}
+.nav.on .wrap{margin-left:calc((100% - min(var(--w),100%))/2 + var(--g))}
+.nav-up .nav{transform:none}.nav-up .nav .wrap{pointer-events:auto}
+.nav-up .nav.on .wrap{max-width:var(--lw,200px);padding-inline:22px;overflow:clip}
+.nav :is(.links,.cv){transition:opacity .22s .24s,visibility 0s .2s,color .15s,box-shadow .15s}
+.nav-up .nav :is(.links,.cv){opacity:0;visibility:hidden;transition:opacity .12s,visibility 0s .12s}
+}
+@media(prefers-reduced-motion:reduce){.nav .wrap,.nav :is(.links,.cv){transition:none!important}}

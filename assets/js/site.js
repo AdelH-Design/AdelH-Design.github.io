@@ -15,6 +15,22 @@
     onScroll();
 
     // Phones: the menu
+    // the header steps aside on the way down and comes back on the first scroll up
+    let last = Math.max(0, scrollY), run = 0;
+    const up = v => document.documentElement.classList.toggle('nav-up', v);
+    // wide screens keep the logo: the pill shrinks to its width
+    const brand = $('.brand', nav);
+    new ResizeObserver(() => nav.style.setProperty('--lw', brand.offsetWidth + 46 + 'px')).observe(brand);
+    addEventListener('scroll', () => {
+      const y = Math.min(Math.max(0, scrollY), document.documentElement.scrollHeight - innerHeight), d = y - last;
+      last = y;
+      if (!d) return;
+      run = Math.sign(d) === Math.sign(run) ? run + d : d;
+      if (y < 140 || nav.classList.contains('open')) up(false);
+      else if (run > 14) up(!nav.matches(':focus-within') || !nav.querySelector(':focus-visible'));
+      else if (run < -6) up(false);
+    }, { passive: true });
+    nav.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) up(false); });
     const mb = $('.mb', nav);
     const setMenu = o => { nav.classList.toggle('open', o); mb.setAttribute('aria-expanded', o); };
     mb.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
@@ -533,6 +549,7 @@
   const root = document.querySelector('.cs-main');
   if (!root) return;
   const groups = [...root.querySelectorAll('.seg, .a-qs, .k-ch, .n-q, .q-ch, .qs, .ls, .d-list, #heard ol, #ia ul, .xl')]
+    .filter(el => !el.closest('[data-own-hand]'))
     .map(el => ({ el, used: false }));
   if (!groups.length) return;
   const hand = document.createElement('div');
@@ -576,3 +593,51 @@
   setInterval(() => { if (!document.hidden) place(); }, 350);
   addEventListener('resize', place);
 })();
+
+/* The line above a screen keeps the height of its longest text, so the screen under it never jumps. */
+window.keepTall = (p, texts, btn) => {
+  const fit = () => {
+    const now = p.innerHTML, off = btn && btn.hidden;
+    if (btn) btn.hidden = false;
+    p.style.minHeight = '';
+    let h = btn && Math.abs(btn.offsetTop - p.offsetTop) < 4 ? btn.offsetHeight : 0;
+    texts.forEach(t => { p.innerHTML = t; h = Math.max(h, p.offsetHeight); });
+    p.innerHTML = now; if (btn) btn.hidden = off;
+    p.style.minHeight = h + 'px';
+  };
+  let w = innerWidth; fit();
+  addEventListener('resize', () => { if (innerWidth !== w) { w = innerWidth; fit(); } });
+  if (document.fonts) document.fonts.ready.then(fit);
+};
+
+/* Click-through screens: a hand taps the control to click. "each" shows it on every step, "once" until the first click. */
+document.querySelectorAll('[data-guide]').forEach(root => {
+  const hand = document.createElement('div'), once = root.dataset.guide === 'once', at = root.dataset.at || '.e-hot.lead';
+  hand.className = 'cue-hand guide'; hand.setAttribute('aria-hidden', 'true');
+  hand.innerHTML = '<svg viewBox="0 0 24 24" stroke="#16162B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#fff"><path d="M7 15l-1.8-1.8a2 2 0 0 0-2.8 2.8l3.6 3.7C7.5 21.1 9.2 22 12 22h2a8 8 0 0 0 8-8v-3a2 2 0 0 0-4 0v-1a2 2 0 0 0-4 0V9a2 2 0 0 0-4 0V4a2 2 0 0 0-4 0v10"/><path d="M10 9v2M14 10v1.5M18 11v1" fill="none"/></svg>';
+  root.append(hand);
+  let used = false, spot = null;
+  const place = () => {
+    let b = once && used ? null : root.querySelector(at);
+    const r = b && b.getBoundingClientRect(), v = b && b.closest('.a-view');
+    if (r && !r.width) b = null;
+    if (b && v) { const q = v.getBoundingClientRect(); if (r.top < q.top - 4 || r.bottom > q.bottom + 40) b = null; }
+    if (spot !== b) { if (spot) spot.classList.remove('cue-at'); if (b) b.classList.add('cue-at'); }
+    if (b) {
+      const o = root.getBoundingClientRect(), tall = r.height > 44;
+      hand.style.left = Math.round(r.left - o.left + r.width * (+root.dataset.x || (tall ? .62 : .6)) - 11) + 'px';
+      hand.style.top = Math.round(r.top - o.top + r.height * (tall ? .66 : r.width < 26 ? 1 : .8) - 3) + 'px';
+    }
+    hand.classList.toggle('on', !!b); spot = b;
+  };
+  new MutationObserver(m => { if (m.some(x => x.target !== hand && !(x.type === 'attributes' && x.attributeName === 'class' && x.target === spot))) place(); })
+    .observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ['src', 'aria-pressed', 'hidden'] });
+  new ResizeObserver(place).observe(root);
+  root.addEventListener('scroll', place, { capture: true, passive: true });
+  root.addEventListener('load', place, true);
+  root.addEventListener('click', e => {
+    if (e.target.closest('button')) { used = true; place(); }
+    else if (spot && e.target.tagName === 'IMG') { const b = spot; b.classList.add('look'); setTimeout(() => b.classList.remove('look'), 650); }
+  });
+  setTimeout(place, 0);
+});

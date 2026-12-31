@@ -309,10 +309,10 @@
     <section class="blk" id="tour">
       <h2>Four questions, one portal</h2>
       <p class="lead tell">Meet a paint factory in 6th October City. These are the questions its team asks all the time, and where the portal answers each one. Pick a question.</p>
-      <div class="stage" id="m0">
+      <div class="stage up" id="m0">
         <div class="a-qs" role="group" aria-label="Questions"><button type="button" data-q="0">What did we spend?</button><button type="button" data-q="1">Where does it go?</button><button type="button" data-q="2">Is anything wrong?</button><button type="button" data-q="3">What will we pay?</button></div>
-        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-mon"><img src="../assets/img/pylon-ems/overview.webp" width="2000" height="1333" alt="" loading="lazy"><svg viewBox="0 0 1440 960" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg></div></div></div>
         <p class="m-say" aria-live="polite" id="m0say"></p>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-mon"><img src="../assets/img/pylon-ems/overview.webp" width="2000" height="1333" alt="" loading="lazy"><svg viewBox="0 0 1440 960" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg></div></div></div>
       </div>
     </section>
 
@@ -328,10 +328,10 @@
     <section class="blk" id="oven">
       <h2>What happens when a machine goes wrong</h2>
       <p class="lead tell">Here are the same four answers in the real portal. It’s 2:30 PM, and the oven is using far more power than it should. Click through it the way the team would.</p>
-      <div class="stage hint" id="m1">
+      <div class="stage hint up" id="m1" data-guide="each">
         <ol class="m-rail" aria-label="Steps"><li>Notice it</li><li>Look closer</li><li>Find the reason</li><li>Take it on</li></ol>
-        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-use"><img src="../assets/img/pylon-ems/w-live.webp" width="2000" height="1422" alt="" loading="lazy"><div data-hots></div></div></div></div>
         <div class="a-cap"><p aria-live="polite" id="m1say"></p><button type="button" class="btn" data-s="0" id="m1re">Start over</button></div>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-use"><img src="../assets/img/pylon-ems/w-live.webp" width="2000" height="1422" alt="" loading="lazy"><div data-hots></div></div></div></div>
       </div>
       <p class="m-why"><b>The decision</b><span>Open the reason inside the same card, not on another page. The name and the live numbers stay in place while the chart changes under them, so nobody loses sight of the oven while finding out what’s wrong with it.</span></p>
     </section>
@@ -350,10 +350,10 @@
     <section class="blk" id="batch">
       <h2>The batch tracker</h2>
       <p class="lead tell">A batch is one run of paint, from the first mill to packing. Search for its number, and the tracker shows three things: what it cost, which machines used the most, and what held it up.</p>
-      <div class="stage" id="m4">
+      <div class="stage up" id="m4">
         <div class="a-qs" role="group" aria-label="What the batch tracker shows"><button type="button" data-q="0">What it cost</button><button type="button" data-q="1">What used the most</button><button type="button" data-q="2">What held it up</button></div>
-        <div class="m-batch"><div class="a-pan"><div class="a-use"><img src="../assets/img/pylon-ems/batch.webp" width="2000" height="1178" alt="Batch 219384: 50 tons of interior matt, 20,150 kWh, EGP 48,360, with a timeline of six machines" loading="lazy"><svg class="m-lit" viewBox="0 0 1136 669" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg><div data-hots></div></div></div></div>
         <p class="m-say" aria-live="polite" id="m4say"></p>
+        <div class="m-batch"><div class="a-pan"><div class="a-use"><img src="../assets/img/pylon-ems/batch.webp" width="2000" height="1178" alt="Batch 219384: 50 tons of interior matt, 20,150 kWh, EGP 48,360, with a timeline of six machines" loading="lazy"><svg class="m-lit" viewBox="0 0 1136 669" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg><div data-hots></div></div></div></div>
       </div>
       <p class="m-why"><b>The decision</b><span>Put the energy and the delays in one picture. The red block is a machine that stood still, and you can see everything after it waiting.</span></p>
     </section>
@@ -361,7 +361,7 @@
     <section class="blk" id="bill">
       <h2>Read the bill before it arrives</h2>
       <p class="lead tell">The portal works out the month’s bill the same way the electricity company does. This is April’s. One of these lines paid for electricity, and the other two are fines. Pick a line.</p>
-      <div class="stage hint m-calc" id="m6">
+      <div class="stage hint m-calc" id="m6" data-guide="once">
         <div class="a-use"><img src="../assets/img/pylon-ems/bill.webp" width="1344" height="974" alt="Expected bill for April: electricity EGP 2,463,200, power factor fine EGP 12,400, over your contract power EGP 28,900, total EGP 2,504,500" loading="lazy"><div data-hots></div></div>
         <p aria-live="polite" id="m6say"></p>
       </div>
@@ -371,9 +371,9 @@
     <section class="blk" id="spark">
       <h2>Or just ask</h2>
       <p class="lead tell">Not everyone knows which page to open, or what to look for in a chart. So they can ask Spark AI the way they’d ask a colleague.</p>
-      <div class="stage" id="m7">
-        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="k-app"><img src="../assets/img/pylon-ems/spark.webp" width="2000" height="1422" alt="The Energy by load page, behind the Spark AI chat" loading="lazy"><div class="k-pan"><div class="k-top"><span class="k-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.14 1.58a.5.5 0 0 1 0 .96L15.5 14.06a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0zM20 3v4M22 5h-4M4 17v2M5 18H3"/></svg></span><div><b>Spark AI</b><small>Knows your meters, batches and tariff</small></div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></div><div class="k-log" role="log" aria-label="Chat with Spark AI" tabindex="0"></div><div class="k-ch" role="group" aria-label="Questions to ask"></div><div class="k-in" aria-hidden="true"><div><span>Ask about your energy</span><u><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></svg></u></div><small>Check important numbers in Reports.</small></div></div></div></div>
+      <div class="stage up" id="m7">
         <div class="a-cap"><p id="m7say"></p><button type="button" class="btn" id="m7re" hidden>Start over</button></div>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="k-app"><img src="../assets/img/pylon-ems/spark.webp" width="2000" height="1422" alt="The Energy by load page, behind the Spark AI chat" loading="lazy"><div class="k-pan"><div class="k-top"><span class="k-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.14 1.58a.5.5 0 0 1 0 .96L15.5 14.06a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0zM20 3v4M22 5h-4M4 17v2M5 18H3"/></svg></span><div><b>Spark AI</b><small>Knows your meters, batches and tariff</small></div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></div><div class="k-log" role="log" aria-label="Chat with Spark AI" tabindex="0"></div><div class="k-ch" role="group" aria-label="Questions to ask"></div><div class="k-in" aria-hidden="true"><div><span>Ask about your energy</span><u><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></svg></u></div><small>Check important numbers in Reports.</small></div></div></div></div>
       </div>
       <p class="m-why"><b>The decision</b><span>Always show the numbers behind an answer, and link to the page they came from. An answer you can’t check is one you can’t act on.</span></p>
     </section>
@@ -405,13 +405,13 @@ const walk=(root,F,W,H,say,re,tick)=>{const i=$('.a-use img',root),hs=$('[data-h
   const go=(k,user)=>{const had=hs.contains(document.activeElement),[f,a,h,t]=F[k];i.src=A+f+'.webp';i.alt=a;hs.innerHTML=hots(h,W,H);say.innerHTML=t;re.hidden=!k;root.classList.toggle('used',!!k);if(tick)tick(k);
     if(had)(hs.firstElementChild||re).focus({preventScroll:true})};
   root.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)go(+b.dataset.s,true)});
-  root.addEventListener('pointerover',()=>F.forEach(x=>{new Image().src=A+x[0]+'.webp'}),{once:true});go(0)};
+  root.addEventListener('pointerover',()=>F.forEach(x=>{new Image().src=A+x[0]+'.webp'}),{once:true});keepTall(say,F.map(x=>x[3]),re);go(0)};
 const rail=$$('#m1 .m-rail li');
 walk($('#m1'),[
 ['w-live','Live monitoring: seven gauges, the oven’s is red at 523 kW',[[1139,251,274,209,1,'Open the oven',1]],'<b>Seven machines, and only one is red.</b> The color does the searching, so nobody has to read seven numbers. Click the oven.'],
 ['w-real','Real-time readings for the oven: steady near 340 kW, then up to 523 kW, with a See anomaly button on the chart',[[1151,496,135,36,2,'See anomaly',1]],'<b>It was fine for two hours, then it climbed.</b> The chart marks where it stopped being normal, and the way to the reason is right beside it. Click See anomaly.'],
-['w-why','The oven’s card now shows the anomaly: 523 kW, 31% over the 400 kW limit, since 2:18 PM',[[1234,891,135,41,3,'Go to alarm',1],[548,429,172,41,1,'Back to readings']],'<b>The reason opens right where you are.</b> Same page, same oven, and the way back is one click. The sentence under the chart is short enough to read out to maintenance over the phone. Click Go to alarm.'],
-['w-alarm','Alarms: three are waiting to be confirmed',[[1239,317,105,34,4,'Confirm the oven power alarm',1]],'<b>Someone has to say “I’ve got this”.</b> Confirm the first alarm.'],
+['w-why','The oven’s card now shows the anomaly: 523 kW, 31% over the 400 kW limit, since 2:18 PM',[[1234,891,135,41,3,'Go to alarm',1],[548,429,172,41,1,'Back to readings']],'<b>The reason opens right where you are.</b> It’s short enough to read out to maintenance over the phone. Click the Go to alarm button.'],
+['w-alarm','Alarms: three are waiting to be confirmed',[[1239,317,105,34,4,'Confirm the oven power alarm',1]],'<b>Someone has to say “I’ve got this”.</b> Click Confirm on the first alarm, the oven’s.'],
 ['w-done','Alarms: the oven power alarm is confirmed by Adel',[],'<b>Adel’s name is on it, so two people don’t run to the same oven.</b> It still says “Still going”, because confirming an alarm doesn’t fix a machine.']],1440,1024,$('#m1say'),$('#m1re'),k=>rail.forEach((l,i)=>{l.classList.toggle('on',i<=k);i===Math.min(k,3)?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')}));
 // a question lights up its answer
 {const m=$('#m0'),i=$('.a-mon img',m),B=$$('.a-qs button',m),Q=[
@@ -421,7 +421,7 @@ walk($('#m1'),[
 ['t-bill','Reports, the expected bill for April',[276,295,560,406],'<b>EGP 2,504,500 for April, line by line.</b> It’s worked out from the meters, so it’s there before the electricity company sends theirs.']];
 const rr=([x,y,w,h],r=16)=>`M${x+r} ${y}h${w-2*r}a${r} ${r} 0 0 1 ${r} ${r}v${h-2*r}a${r} ${r} 0 0 1 ${-r} ${r}h${2*r-w}a${r} ${r} 0 0 1 ${-r} ${-r}v${2*r-h}a${r} ${r} 0 0 1 ${r} ${-r}z`;
 const ask=k=>{const[f,a,[x,y,w,h],s]=Q[k],o=rr([x-6,y-6,w+12,h+12]);i.src=A+f+'.webp';i.alt=a;$('.dim',m).setAttribute('d','M0 0H1440V960H0z'+o);$('.ring',m).innerHTML=`<path d="${o}"/>`;$('#m0say').innerHTML=s;B.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.q===k))};
-m.addEventListener('pointerover',()=>Q.forEach(q=>{new Image().src=A+q[0]+'.webp'}),{once:true});B.forEach(b=>b.addEventListener('click',()=>ask(+b.dataset.q)));ask(0)}
+m.addEventListener('pointerover',()=>Q.forEach(q=>{new Image().src=A+q[0]+'.webp'}),{once:true});B.forEach(b=>b.addEventListener('click',()=>ask(+b.dataset.q)));keepTall($('#m0say'),Q.map(q=>q[3]));ask(0)}
 // a number becomes an answer
 {const c=$('#m8c'),B=$$('#m8 .n-q button'),arc=(p,s)=>{const t=Math.PI*(1-p);return `<path d="M20 120A100 100 0 0 1 ${(120+100*Math.cos(t)).toFixed(1)} ${(120-100*Math.sin(t)).toFixed(1)}" stroke="${s}"/>`};
 const S=['<b>523 of what?</b> Nobody can do anything with this yet.','<b>It’s the oven, on line A.</b> People know their machines by name, so the serial number goes away.','<b>Yes. Its limit is 400.</b> Next to a limit, the number finally means something, so it can turn red.','<b>For 12 minutes.</b> That tells you if it’s a blip or a real problem, and where to look first.','<b>Adel is.</b> It’s the same 523 the meter sent, and now it’s being dealt with.'];
@@ -465,7 +465,7 @@ const show=k=>{const[b,s]=A3[k],o=b.map(v=>rr(v));dim.setAttribute('d','M0 0H113
 const pick=i=>{const q=Q[i];if(!q)return show(2);dim.setAttribute('d','');ring.innerHTML='';qs.forEach(x=>x.setAttribute('aria-pressed',false));bars(i);say.innerHTML=`<b>${q[0]} spent EGP ${q[6]}.</b> It ran for ${q[4]} and took ${q[7]}% of this batch’s energy.`};
 const rest=()=>{dim.setAttribute('d','');ring.innerHTML='';bars(-1);qs.forEach(x=>x.setAttribute('aria-pressed',false));say.innerHTML='<b>This is one batch, 50 tons of interior matt paint.</b> Pick one of the three, or any bar, to see what the tracker says about it.'};
 qs.forEach(b=>b.addEventListener('click',()=>b.getAttribute('aria-pressed')==='true'?rest():show(+b.dataset.q)));
-h.addEventListener('click',e=>{const b=e.target.closest('.e-hot');if(b)pick(+b.dataset.s,true)});rest()}
+h.addEventListener('click',e=>{const b=e.target.closest('.e-hot');if(b)pick(+b.dataset.s,true)});rest();keepTall(say,[say.innerHTML,...A3.map(x=>x[1])])}
 // asking Spark AI: a small chat that really answers
 {const m=$('#m7'),log=$('.k-log',m),ch=$('.k-ch',m),inp=$('.k-in',m),tx=$('span',inp),say=$('#m7say'),re=$('#m7re'),SP=$('.k-i',m).innerHTML;let t=[],done=[],busy=false;
 const wait=(f,n)=>calm?f():t.push(setTimeout(f,n));

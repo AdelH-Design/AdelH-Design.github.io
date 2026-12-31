@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khazenly Admin Portal, case study by Adel Haitham</title>
+<meta name="description" content="Khazenly Admin Portal: one portal for a whole fulfillment company, designed end to end from interviews with every team. Case study by Adel Haitham.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Khazenly Admin Portal, case study by Adel Haitham">
+<meta property="og:description" content="Khazenly Admin Portal: one portal for a whole fulfillment company, designed end to end from interviews with every team. Case study by Adel Haitham.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://adelhaitham.com/work/khazenly.html">
+<meta property="og:url" content="https://adelhaitham.com/work/khazenly.html">
+<meta property="og:image" content="https://adelhaitham.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>.q-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.q-sum h2{font-size:16px;font-weight:600}
+.q-sum p{margin-top:6px;font-size:16px;color:var(--ink2);line-height:1.55}
+@media(max-width:760px){.q-sum{grid-template-columns:minmax(0,1fr)}.q-trio .phone:nth-child(3){display:none}.q-trio .phone:nth-child(2){transform:none}}
+.e-hot{position:absolute;border:0;background:none;padding:0;border-radius:6px;cursor:pointer}
+.e-hot::after{content:"";position:absolute;inset:-3px;border-radius:9px;border:2.5px solid var(--blue);opacity:0;transition:opacity .15s}
+.e-hot:hover::after,.e-hot[aria-pressed=true]::after{opacity:1}
+.e-hot[aria-pressed=true]{background:rgb(39 39 255/.1)}
+.e-hot.big{border-radius:999px}.e-hot.big::after{border-radius:999px}
+@media(prefers-reduced-motion:no-preference){.e-pair:not(.used) .e-hot::after{animation:ehot 1.8s ease-in-out infinite}}
+@keyframes ehot{0%,100%{opacity:.15}50%{opacity:.8}}
+.e-say{margin:24px auto 0;font-size:16.5px;color:var(--ink2);max-width:36em;text-align:center;min-height:1.6em}
+.e-say b{color:var(--ink);font-weight:560}
+@media(prefers-reduced-motion:no-preference){.hint:not(.used) .e-hot.lead::after{animation:ehot 1.8s ease-in-out infinite}}.d-link{color:var(--blue)}.m-hero{position:relative;padding-bottom:clamp(14px,3%,34px)}
+.m-hero .browser{width:90%}.m-hero .shot{aspect-ratio:1440/940;overflow:hidden}.m-hero .shot img{width:100%;height:auto}
+.m-pop{position:absolute;right:0;bottom:0;width:29%;border-radius:clamp(8px,1.4vw,18px);overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgb(214 57 62/.3),0 22px 44px -16px rgb(22 22 43/.45)}
+.m-pop img{display:block;width:100%;height:auto}
+@media(max-width:720px){.m-hero .browser{width:100%}.m-hero{padding-bottom:18%}.m-pop{width:44%;right:4%}}
+.a-use{position:relative}.a-use img{display:block;width:100%;height:auto}
+.a-use .e-hot::after{border-radius:10px;inset:-2px}
+@media(max-width:700px){.stage:has(.a-pan){padding:8px 8px 20px}.stage:has(.a-pan) :is(.a-qs,.a-say,.a-cap,.m-say){padding-inline:10px}.stage:has(.a-pan) .a-qs{padding-top:12px}
+.a-use .e-hot::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+#m4 .a-use{overflow:hidden}#m4 .e-hot::before{width:200vw;height:128%}#m4 .e-hot.lead::before{width:max(100%,36px)}}
+.a-cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-top:20px;font-size:16.5px;color:var(--ink2)}.a-cap p{max-width:42em;flex:1 1 20em;min-height:3.1em}.a-cap b,.m-say b{color:var(--ink);font-weight:560}
+.m-say{margin-top:20px;font-size:16.5px;color:var(--ink2);max-width:44em;min-height:3.1em}
+.a-mon{position:relative}.a-mon img{display:block;width:100%;height:auto;aspect-ratio:1440/960;object-fit:cover;object-position:top}.a-mon svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.a-mon .dim{fill:#181D2E;fill-opacity:.58}.a-mon .ring{fill:none;stroke:var(--blue);stroke-width:4}
+/* where you are in the walk */
+.m-rail{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 20px;padding:0}.m-rail li{border-top:4px solid var(--line2);padding-top:9px;font-size:15px;color:var(--mute);line-height:1.35;transition:border-color .2s,color .2s}
+.m-rail li.on{border-color:var(--blue);color:var(--ink)}.m-rail li[aria-current]{font-weight:560}
+@media(max-width:700px){.m-rail{padding:12px 10px 0;margin-bottom:14px}.m-rail li{font-size:13.5px}}
+/* the reason behind it */
+.m-why{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;margin-top:22px;font-size:17px;line-height:1.55;color:var(--ink2)}.m-why b{color:var(--ink);font-weight:560}.m-why span{max-width:40em}
+@media(max-width:700px){.m-why{grid-template-columns:minmax(0,1fr)}}
+/* the rest */
+.a-tabs{display:flex;margin-bottom:20px;overflow-x:auto;scrollbar-width:none}.a-tabs::-webkit-scrollbar{display:none}.a-tabs .seg{flex:none}
+.m-modal{background:#55576F;border-radius:10px;display:grid;place-items:center;aspect-ratio:1440/930;padding:3%}.m-modal img{height:100%;min-height:0;width:auto;max-width:100%;object-fit:contain;border-radius:12px}
+/* asking */
+.a-qs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.a-qs button{border:1px solid var(--line2);background:var(--card);border-radius:999px;min-height:44px;padding:0 18px;font-size:15.5px;color:var(--ink2);transition:border-color .15s,color .15s,background .15s}
+.a-qs button:hover{border-color:var(--ink);color:var(--ink)}.a-qs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.m-hero .shot{aspect-ratio:1440/900}.m-pop{width:22%;box-shadow:0 0 0 1px rgb(22 22 43/.06),0 22px 44px -16px rgb(22 22 43/.45)}
+@media(max-width:720px){.m-pop{width:36%}.m-hero{padding-bottom:24%}}
+.kz{--b:#0075FF;--i:#1F1F1F;--m:#6B6B6B;--l:#F0F0F0;font-family:Inter,var(--sans),system-ui,sans-serif;letter-spacing:0;color:var(--i)}
+.a-qs button{padding:0 16px}
+@media(max-width:700px){.a-qs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(clamp(18px,3.5vw,48px)*-1);padding-inline:clamp(18px,3.5vw,48px)}.a-qs::-webkit-scrollbar{display:none}.a-qs button{flex:none}.stage:has(.a-pan) .a-qs{margin-inline:0}}
+/* one store, six teams */
+.z-map{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:clamp(12px,1.6vw,20px) clamp(14px,2vw,26px)}
+.z-names{display:grid;grid-template-rows:repeat(6,58px)}
+.z-names button{border:0;background:none;text-align:left;padding:0 8px 0 0;font-size:15.5px;color:var(--ink);transition:opacity .2s,color .15s}.z-names button:hover{color:var(--blue)}
+.z-names button[aria-pressed=true]{color:var(--blue);font-weight:560}
+.z-lanes{position:relative;height:348px}
+.z-lanes::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 57px,var(--line) 57px 58px);-webkit-mask-image:linear-gradient(#000 calc(100% - 2px),transparent 0);mask-image:linear-gradient(#000 calc(100% - 2px),transparent 0)}
+.z-lanes svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.z-lanes path{fill:none;stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.z-lanes .all{stroke:var(--line2)}.z-lanes .run{stroke:var(--blue);transition:stroke-dashoffset .5s cubic-bezier(.5,0,.3,1)}
+.z-run{transition:clip-path .5s cubic-bezier(.5,0,.3,1)}.z-n{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:2px solid var(--line2);background:var(--card);font-size:14px;font-weight:560;color:var(--ink2);padding:0;display:grid;place-items:center;transition:background .2s,border-color .2s,color .2s,transform .2s,opacity .2s}
+.z-n::before{content:"";position:absolute;inset:-7px}
+.z-n:hover{border-color:var(--ink);color:var(--ink)}.z-n.was{border-color:var(--blue);color:var(--blue)}.z-n[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff;transform:scale(1.16)}.z-n.dim{color:#B9B3A6;border-color:var(--line)}
+.z-say{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 28px;align-items:center;margin-top:22px;min-height:5.6em}
+.z-say h3{font-size:19px;font-weight:600;line-height:1.3}.z-say p{font-size:16.5px;color:var(--ink2);margin-top:4px;max-width:40em}.z-say small{display:inline-block;margin-top:8px;font-size:14.5px;color:var(--ink2)}.z-say small b{font-weight:560;color:var(--ink)}
+@media(max-width:700px){.z-map{grid-template-columns:minmax(0,1fr);padding:10px 14px 12px}.z-names{position:absolute;left:14px;top:10px;z-index:2;grid-template-rows:repeat(6,72px);width:auto}.z-names button{align-self:start;font-size:13.5px;min-height:22px;padding:0 5px 0 0;background:var(--card);justify-self:start}.z-lanes{height:432px}.z-lanes::before{background:repeating-linear-gradient(transparent 0 71px,var(--line) 71px 72px)}.z-n{width:24px;height:24px;margin:-12px 0 0 -12px;font-size:12px}.z-say{grid-template-columns:minmax(0,1fr);min-height:13em;align-content:start}.z-say .btn{justify-self:start}}
+/* what I heard, what I studied, what I made */
+.z-res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,3vw,44px);align-items:center}
+.z-res ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.z-res li{position:relative;padding:0 0 26px 30px}.z-res li::before{content:"";position:absolute;left:0;top:5px;width:13px;height:13px;border-radius:50%;border:3px solid var(--blue);background:var(--stage)}.z-res li:last-child{padding-bottom:0}.z-res li:last-child::before{background:var(--blue)}
+.z-res li:not(:last-child)::after{content:"";position:absolute;left:5.5px;top:22px;bottom:-1px;width:2px;background:var(--line2)}
+.z-res li span{font-size:15px;color:var(--ink2)}.z-res li p{font-size:18px;line-height:1.45;color:var(--ink);margin-top:3px;min-height:4.35em}
+.z-res figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);background:#fff}.z-res figure img{width:100%}
+@media(prefers-reduced-motion:no-preference){.z-in{animation:zin .35s ease-out}}@keyframes zin{from{opacity:0;transform:translateY(8px)}}
+@media(max-width:820px){.z-res{grid-template-columns:minmax(0,1fr)}.z-res li p{font-size:17px;min-height:0}}
+/* a journey */
+#k2 .m-rail{display:flex}#k2 .m-rail li{flex:1 1 0}#k2 .a-qs{margin-bottom:22px}
+#k2 .a-cap,#k6 .a-cap{align-items:flex-start;flex-wrap:nowrap;margin:0 0 16px}#k2 .a-cap .btn,#k6 .a-cap .btn{flex:none}#k2 .m-rail,#k6 .m-rail{margin-bottom:16px}#k5 .m-say{margin:0 0 16px;min-height:3.1em}#k5 .a-qs{margin-bottom:16px}
+@media(max-width:700px){#k2,#k6{display:flex;flex-direction:column}#k2 .a-cap,#k6 .a-cap{display:contents}#k2 .a-cap p,#k6 .a-cap p{flex:none;margin:0 0 14px;padding-inline:10px;font-size:16.5px;color:var(--ink2)}#k2 .a-cap p b,#k6 .a-cap p b{color:var(--ink);font-weight:560}#k2 .a-cap .btn,#k6 .a-cap .btn{order:1;align-self:flex-start;margin:16px 0 0 10px}#k5 .m-say{min-height:6.2em}#k2 .m-rail li{font-size:0;min-height:32px;white-space:nowrap}#k2 .m-rail li[aria-current]{font-size:13.5px}#k2 .m-rail li:last-child[aria-current]{text-align:right;direction:rtl}}
+/* the price */
+.z-price{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.z-ctl{display:grid;gap:22px}.z-ctl fieldset{border:0;margin:0;padding:0}.z-ctl legend,.z-ctl .lg{font-size:15px;color:var(--ink2);padding:0;margin-bottom:8px;display:flex;justify-content:space-between;width:100%}.z-ctl .lg b{font-weight:560;color:var(--ink)}
+.z-op{display:flex;flex-wrap:wrap;gap:8px}.z-op button{border:1px solid var(--line2);background:var(--card);border-radius:999px;min-height:42px;padding:0 15px;font-size:15px;color:var(--ink2)}.z-op button:hover{border-color:var(--ink);color:var(--ink)}.z-op button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.z-ctl input{width:100%;height:44px;margin:-6px 0;accent-color:var(--blue);cursor:grab}
+.z-tier{background:#fff;border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.z-tier header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:17px 24px;font-size:16px;font-weight:600}.z-tier header b{font-weight:600}.z-tier header span{font-weight:400;font-size:14.5px;color:var(--m)}
+.z-tier table{width:100%;border-collapse:collapse;font-size:14.5px;font-variant-numeric:tabular-nums}.z-tier th{background:#FAFAFA;font-weight:600;text-align:left}.z-tier th,.z-tier td{padding:12px 12px;border-top:1px solid var(--l);transition:background .2s,color .2s}.z-tier th:first-child,.z-tier td:first-child{padding-left:24px}.z-tier td small{color:var(--m);font-size:13px;margin-left:8px}
+.z-tier tr.on td{background:#E6F6FF}.z-tier td.hit{color:var(--b);font-weight:600}
+.z-sum{display:grid;gap:7px;padding:18px 24px 20px;border-top:1px solid var(--l);font-size:15px}.z-sum div{display:flex;justify-content:space-between;gap:16px;font-variant-numeric:tabular-nums}.z-sum div span{color:var(--m)}.z-sum .tot{font-size:24px;font-weight:600;padding-top:8px;margin-top:3px;border-top:1px solid var(--l);align-items:baseline}.z-sum .tot span{font-size:15px;font-weight:400}.z-sum .none{opacity:.45}
+@media(max-width:820px){.z-price{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.z-tier td small{display:none}.z-tier th,.z-tier td{padding:11px 8px}.z-tier th:first-child,.z-tier td:first-child{padding-left:16px}.z-tier header,.z-sum{padding-inline:16px}.z-tier table{font-size:14px}}
+/* fifty-six facts */
+.z-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;margin-bottom:20px}.z-top p{font-size:16.5px;color:var(--ink2);max-width:36em}.z-top p b{color:var(--ink);font-weight:560}
+.z-wall{background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:clamp(14px,2vw,24px);min-height:430px}
+.z-f{display:inline-block;font-size:14px;line-height:1.3;padding:7px 11px;border-radius:7px;background:#F4F6FA;color:#3C4354;white-space:nowrap}
+.z-all{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.z-g{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.z-g>*{grid-column:span 2}.z-g .q:nth-child(n+4){grid-column:span 3}.z-g section{border:1px solid var(--l);border-radius:10px;padding:16px}.z-g h4{font-size:16.5px;font-weight:600;letter-spacing:0;margin-bottom:12px;line-height:1.3}.z-g h4 small{font-weight:400;font-size:14px;color:var(--m);margin-left:8px}
+.z-g .q>div{display:flex;flex-wrap:wrap;gap:8px}.z-g .q .z-f{background:#E6F6FF;color:#0958D9}
+.z-g .c>div{display:flex;flex-wrap:wrap;gap:4px}.z-g .c .z-f{font-size:0;padding:0;width:26px;height:7px;border-radius:4px;background:#D5DBE6}.z-g .c h4{display:flex;justify-content:space-between}
+.z-g .sp{grid-column:1/-1;font-size:14.5px;color:var(--m);margin-top:6px}
+@media(max-width:760px){.z-g{grid-template-columns:minmax(0,1fr)}.z-g>*,.z-g .q:nth-child(n+4){grid-column:1/-1}.z-f{font-size:13px;padding:6px 9px}.z-all{gap:6px}.z-g section{padding:13px}}
+#k5 .a-mon img{aspect-ratio:1440/1300}#k5{margin-top:28px}
+/* statuses */
+.z-st{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3.4vw,48px);align-items:center}
+.z-li{list-style:none;margin:0;padding:0;background:#fff;border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.z-li button{width:100%;display:grid;grid-template-columns:150px minmax(0,1fr) 24px;gap:12px;align-items:center;text-align:left;border:0;border-top:1px solid var(--l);background:none;min-height:46px;padding:0 20px;font-size:14.5px;transition:background .15s}.z-li li:first-child button{border-top:0}.z-li button:hover{background:#FAFAFA}
+.z-li button>span:first-child{color:var(--b)}.z-t{justify-self:start;font-size:13.5px;line-height:22px;padding:1px 8px;border-radius:5px;transition:background .3s,color .3s}
+.on-c .z-t{background:var(--tb);color:var(--tc)}.z-li i{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;opacity:0;background:#CF1322;color:#fff}.z-li i svg{width:12px;height:12px}.z-li .got i{opacity:1}.z-li .no{animation:zno .3s}
+@keyframes zno{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.z-lg h3{font-size:21px;font-weight:600;line-height:1.3}.z-lg p{margin-top:8px;font-size:16.5px;color:var(--ink2)}.z-lg .btn{margin-top:18px}
+.z-lg ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:11px}.z-lg li{display:grid;grid-template-columns:13px minmax(0,1fr) auto;gap:12px;align-items:baseline;font-size:16px;color:var(--ink2)}.z-lg li b{color:var(--ink);font-weight:560}.z-lg li::before{content:"";width:13px;height:13px;border-radius:4px;background:var(--tc);transform:translateY(1px)}.z-lg li span:last-child{color:var(--mute);font-variant-numeric:tabular-nums}
+@media(max-width:820px){.z-st{grid-template-columns:minmax(0,1fr)}.z-lg{order:-1}.z-li button{grid-template-columns:max-content minmax(0,1fr) 20px;padding:0 11px;gap:9px;font-size:12.5px}.z-t{font-size:13px}}
+.z-hw{position:relative;--bar:28px}.cue-hand.z-hand{z-index:3;left:calc(var(--x)*1% - 11px);top:calc(var(--bar) + (100% - var(--bar))*var(--y)/100 - 3px);transition:none}
+@media(prefers-reduced-motion:no-preference){.cue-hand.z-hand.on svg{animation:cuetap 1.8s ease-in-out .2s infinite}.cue-hand.z-hand.on::before{animation:cuering 1.8s ease-out .2s infinite}}
+@media(hover:hover){.z-hw:has(.e-hot:hover) .z-hand{opacity:0}}
+.z-hw .e-hot::before{transition:background .15s}.e-hot.look{background:rgb(39 39 255/.22)}.e-hot.look::after{opacity:1!important;animation:none!important}
+.m-modal img{border-radius:12px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adel Haitham, home"><svg class="mk" viewBox="0 0 41 43" aria-hidden="true"><g class="lv"><path d="M27.6393 0.580191C35.6259 5.24074 24.6686 15.6394 21.0618 18.7655C20.4342 19.3094 19.5281 19.3094 18.9005 18.7655C15.2937 15.6394 4.33638 5.24075 12.323 0.580232C16.696 -1.97154 19.9812 4.72049 19.9812 4.72049C19.9812 4.72049 23.2664 -1.97156 27.6393 0.580191Z"/><path d="M0.653522 16.906C2.76845 8.04712 15.4927 15.6265 19.4049 18.2023C20.0856 18.6505 20.3377 19.5115 20.0062 20.256C18.1007 24.535 11.4728 37.7797 4.91431 31.46C1.32336 27.9998 6.63649 23.0551 6.63649 23.0551C6.63649 23.0551 -0.50445 21.7564 0.653522 16.906Z"/><path d="M39.4103 16.9053C37.2948 8.04663 24.5711 15.6268 20.659 18.2029C19.9783 18.6511 19.7263 19.5122 20.0579 20.2567C21.9637 24.5355 28.5925 37.7798 35.1505 31.4597C38.7412 27.9993 33.4278 23.0549 33.4278 23.0549C33.4278 23.0549 40.5686 21.7557 39.4103 16.9053Z"/></g><path d="M19.945 22.0713L19.945 28.3976C19.945 32.4779 18.7615 36.4705 16.5379 39.8916L15.8803 40.9034" fill="none" stroke="currentColor" stroke-width="4.14289" stroke-linecap="round"/></svg><span class="wm" aria-hidden="true">Adel <i>Haitham</i></span></a>
+    <button class="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <div class="menu" id="menu"><div>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#process">Approach</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <a class="cv" href="../assets/adel-haitham-resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </div></div>
+  </div>
+</header>
+
+<main class="wrap cs">
+  <aside class="toc" aria-label="Case study sections">
+    <a class="back" href="../index.html#work"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>All work</span></a>
+    <div class="seg" role="group" aria-label="Reading mode"><button type="button" data-mode="read" aria-pressed="true">Read</button><button type="button" data-mode="skim" aria-pressed="false">Skim</button></div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#teams">One store, six teams</a></li>
+      <li><a href="#research">Learning the business</a></li>
+      <li><a href="#journeys">Every team’s journey</a></li>
+      <li><a href="#price">The price of one box</a></li>
+      <li><a href="#facts">56 facts about an order</a></li>
+      <li><a href="#status">23 statuses</a></li>
+      <li><a href="#bulk">420 orders at once</a></li>
+      <li><a href="#rest">The rest of the portal</a></li>
+    </ol>
+  </aside>
+
+  <article class="cs-main">
+    <header class="cs-title" id="overview">
+      <h1>Khazenly Admin Portal</h1>
+      <p class="sub">The portal a whole fulfillment company works from, from the day a store signs to the day it gets paid.</p>
+      <p class="intro tell">Online stores send Khazenly their products. Khazenly keeps them, packs them, ships them, collects the money and sends it back. All of that ran on Salesforce. I led the research and the design for moving it to a platform of its own, starting with this portal, where every team in the company does its job.</p>
+      <dl class="facts">
+        <div><dt>Company</dt><dd>Khazenly, fulfillment</dd></div>
+        <div><dt>Role</dt><dd>Senior Product Designer</dd></div>
+        <div><dt>When</dt><dd>September 2024 to September 2025</dd></div>
+        <div><dt>Scope</dt><dd>Research and end-to-end design</dd></div>
+        <div><dt>Platform</dt><dd>Web</dd></div>
+      </dl>
+      <div class="stage"><div class="m-hero">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img class=zoomable src="../assets/img/khazenly/orders.webp" width="2000" height="1250" alt="Sales orders: ten orders, each with a colored status, and the menu with every part of the company"></div></div>
+        <div class="m-pop"><img src="../assets/img/khazenly/timeline.webp" width="624" height="1160" alt="Status timeline of one order, from New order to In transit to delivery hub"></div>
+      </div></div>
+      <div class="q-sum">
+        <div><h2>The problem</h2><p>Six teams do six different jobs on the same data. One order alone holds 56 pieces of information, and nobody needs all of them at once.</p></div>
+        <div><h2>The decision</h2><p>Learn each team’s job before designing for it. Then show people what they need for the next step, and keep everything else one click away.</p></div>
+        <div><h2>The result</h2><p>Twelve parts of the business in one portal, all built the same way. Learn one page, and you already know how the others work.</p></div>
+      </div>
+    </header>
+
+    <section class="blk" id="teams">
+      <h2>One store, six teams</h2>
+      <p class="lead tell">Meet COOLB, a clothing store that just signed with Khazenly. The line is COOLB moving through the company, and every number is a job someone has to do. Follow it, or pick a team.</p>
+      <div class="stage" id="k0">
+        <div class="z-map"><div class="z-names"><button type="button" data-t="0" aria-pressed="false">Sales</button><button type="button" data-t="1" aria-pressed="false">Success managers</button><button type="button" data-t="2" aria-pressed="false">Operations</button><button type="button" data-t="3" aria-pressed="false">Last mile</button><button type="button" data-t="4" aria-pressed="false">Support</button><button type="button" data-t="5" aria-pressed="false">Finance</button></div><div class="z-lanes"><svg viewBox="0 0 1200 348" preserveAspectRatio="none" aria-hidden="true"><path class="all"/><path class="run"/></svg></div></div>
+        <div class="z-say"><div aria-live="polite"></div><button type="button" class="btn">Next step</button></div>
+      </div>
+    </section>
+
+    <section class="blk" id="research">
+      <h2>First, I learned the business</h2>
+      <p class="lead tell">I designed the portal one team at a time, and each part started the same way. I interviewed the people who do the job. Then I studied how other products handle that same flow, looking for the best practice that gets the task done in the least time. Pick a team to see where that led.</p>
+      <div class="stage" id="k1">
+        <div class="a-qs" role="group" aria-label="Teams"><button type="button" data-q="0" aria-pressed="false">Sales</button><button type="button" data-q="1" aria-pressed="false">Success managers</button><button type="button" data-q="2" aria-pressed="false">Operations</button><button type="button" data-q="3" aria-pressed="false">Last mile</button><button type="button" data-q="4" aria-pressed="false">Support</button><button type="button" data-q="5" aria-pressed="false">Finance</button></div>
+        <div class="z-res"><ol aria-live="polite"><li><span>From the interviews</span><p></p></li><li><span>From the competition</span><p></p></li><li><span>In the design</span><p></p></li></ol><figure><img width="1200" height="750" alt=""></figure></div>
+      </div>
+      <p class="m-why"><b>The decision</b><span>Interview a team right before designing its part, instead of interviewing everyone at the start. What people said was still fresh when I drew the first screen, and I could go back to the same people with it.</span></p>
+    </section>
+
+    <section class="blk" id="journeys">
+      <h2>Same portal, six journeys</h2>
+      <p class="lead tell">Everyone gets the same menu, but no two teams take the same way through it. Pick a team and do its job yourself. The next thing to click is glowing.</p>
+      <div class="stage hint" id="k2" data-own-hand>
+        <div class="a-qs" role="group" aria-label="Teams"><button type="button" data-q="0" aria-pressed="false">Sales</button><button type="button" data-q="1" aria-pressed="false">Success managers</button><button type="button" data-q="2" aria-pressed="false">Operations</button><button type="button" data-q="3" aria-pressed="false">Last mile</button><button type="button" data-q="4" aria-pressed="false">Support</button><button type="button" data-q="5" aria-pressed="false">Finance</button></div>
+        <ol class="m-rail" aria-label="Steps"></ol>
+        <div class="a-cap"><p aria-live="polite"></p><button type="button" class="btn" hidden></button></div>
+        <div class="z-hw"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-use"><img alt="" width="2000" height="1250"><div data-hots></div></div></div></div><div class="cue-hand z-hand" aria-hidden="true"></div></div>
+      </div>
+      <p class="m-why"><b>The decision</b><span>One portal for everyone, not a tool for each team. A lost parcel goes from Support to Finance in one afternoon, so both teams have to be looking at the same order. What changes is the way in.</span></p>
+    </section>
+
+    <section class="blk" id="price">
+      <h2>What does it cost to ship one box?</h2>
+      <p class="lead tell">In logistics, even a simple question has a complicated answer. It depends on where the box is going, how heavy it is, how fast it has to get there and how much the store ships. Change them and watch the price list.</p>
+      <div class="stage"><div class="z-price kz" id="k3">
+        <div class="z-ctl">
+          <fieldset><legend>From Cairo to</legend><div class="z-op" data-c="z"><button type="button" data-v="0">Cairo or Giza</button><button type="button" data-v="1">Alexandria</button><button type="button" data-v="2">The Delta</button><button type="button" data-v="3">The Canal</button></div></fieldset>
+          <label><span class="lg">Weight<b></b></span><input type="range" min="1" max="20" value="8"></label>
+          <fieldset><legend>Orders the store ships a month</legend><div class="z-op" data-c="t"><button type="button" data-v="0">500</button><button type="button" data-v="1">2,000</button><button type="button" data-v="2">7,000</button></div></fieldset>
+          <fieldset><legend>Delivery</legend><div class="z-op" data-c="d"><button type="button" data-v="0">Normal</button><button type="button" data-v="1">Same day</button></div></fieldset>
+        </div>
+        <div class="z-tier"><header><b></b><span></span></header><table><thead><tr><th>To</th><th>Shipping</th><th>Extra kilo</th><th>Same day</th></tr></thead><tbody></tbody></table><div class="z-sum" aria-live="polite"></div></div>
+      </div></div>
+      <p class="m-why"><b>The decision</b><span>Keep the prices in a plain table, the way a price list looks on paper, and let the portal do the math. Anyone can check a row. Nobody should have to learn a formula.</span></p>
+    </section>
+
+    <section class="blk" id="facts">
+      <h2>Fifty-six facts about one box</h2>
+      <p class="lead tell">This is what the portal knows about a single order. Every fact is there for a reason, but nobody can work from a wall like this. So I sorted it by the questions people come with.</p>
+      <div class="stage" id="k4">
+        <div class="z-top"><div class="seg" role="group" aria-label="How the facts are shown"><button type="button" data-v="0" aria-pressed="true">All of it</button><button type="button" data-v="1" aria-pressed="false">Sorted by question</button></div><p aria-live="polite"></p></div>
+        <div class="z-wall kz"></div>
+      </div>
+      <p class="lead tell" style="margin-top:44px">And this is the page it became. Ask it something.</p>
+      <div class="stage" id="k5">
+        <div class="a-qs" role="group" aria-label="Questions about the order"><button type="button" data-q="0" aria-pressed="false">Where is it?</button><button type="button" data-q="1" aria-pressed="false">Is it late?</button><button type="button" data-q="2" aria-pressed="false">How did it get there?</button><button type="button" data-q="3" aria-pressed="false">What’s inside?</button><button type="button" data-q="4" aria-pressed="false">Who’s it for?</button><button type="button" data-q="5" aria-pressed="false">What else is there?</button></div>
+        <p class="m-say" aria-live="polite"></p>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-mon"><img src="../assets/img/khazenly/order.webp" width="2000" height="1806" alt="Sales order KH-COOLB-430682" loading="lazy"><svg viewBox="0 0 1440 1300" aria-hidden="true"><path class="dim" fill-rule="evenodd"/><g class="ring"></g></svg></div></div></div>
+        </div>
+      <p class="m-why"><b>The decision</b><span>The first screen answers the questions people came with. The rest sits below it in panels that open and close. It’s there for the person who needs it, and out of everyone else’s way.</span></p>
+    </section>
+
+    <section class="blk" id="status">
+      <h2>Twenty-three statuses, six colors</h2>
+      <p class="lead tell">An order moves through 23 different statuses, and each one has an official name. Try finding what matters when they’re only words.</p>
+      <div class="stage"><div class="z-st kz-w" id="k7"><ul class="z-li kz"></ul><div class="z-lg"><div aria-live="polite"></div><button type="button" class="btn">Turn on the colors</button></div></div></div>
+      <p class="m-why"><b>The decision</b><span>Keep the official names, because every team already uses them, and let the color carry the meaning. It’s the same six colors on every page, and red always means something went wrong.</span></p>
+    </section>
+
+    <section class="blk" id="bulk">
+      <h2>420 orders in one sheet</h2>
+      <p class="lead tell">Big stores don’t type their orders one by one. They send a sheet, and sheets have mistakes in them. Upload this one and see what happens to the mistakes.</p>
+      <div class="stage hint" id="k6">
+        <ol class="m-rail" aria-label="Steps"><li>Upload</li><li>Check</li><li>Decide</li><li>Done</li></ol>
+        <div class="a-cap"><p aria-live="polite"></p><button type="button" class="btn" hidden>Start over</button></div>
+        <div class="z-hw"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="a-pan"><div class="a-use"><img alt="" width="2000" height="1250"><div data-hots></div></div></div></div><div class="cue-hand z-hand" aria-hidden="true"></div></div>
+      </div>
+      <p class="m-why"><b>The decision</b><span>Don’t send back a whole sheet because of 35 bad rows. The 385 good orders go out today, and only the bad ones wait.</span></p>
+    </section>
+
+    <section class="blk" id="rest">
+      <h2>The rest of the portal</h2>
+      <p class="lead tell">Behind the journeys are the pages that hold everything together: search, lists, permissions, packages, zones and the connections to shipping companies.</p>
+      <div class="stage" data-tabs>
+        <div class="a-tabs" data-hs><div class="seg" role="tablist" aria-label="Pages"><button type="button" role="tab" id="rt0" aria-controls="rp0" aria-selected="true">Search</button><button type="button" role="tab" id="rt1" aria-controls="rp1" aria-selected="false" tabindex=-1>Your own list</button><button type="button" role="tab" id="rt2" aria-controls="rp2" aria-selected="false" tabindex=-1>Who sees what</button><button type="button" role="tab" id="rt3" aria-controls="rp3" aria-selected="false" tabindex=-1>Packages</button><button type="button" role="tab" id="rt4" aria-controls="rp4" aria-selected="false" tabindex=-1>Zones</button><button type="button" role="tab" id="rt5" aria-controls="rp5" aria-selected="false" tabindex=-1>Courier connections</button></div></div><div role="tabpanel" id="rp0" aria-labelledby="rt0"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/khazenly/results.webp" width="2000" height="1250" alt="Search results for COOLB: sales orders, consignees, webhooks and more" loading="lazy"></div><p class="m-say"><b>One word, every answer.</b> Results are grouped by what they are, so an order never gets mixed up with a customer who has the same name.</p></div><div role="tabpanel" id="rp1" aria-labelledby="rt1" hidden><div class="m-modal"><img class=zoomable src="../assets/img/khazenly/own-list.webp" width="1440" height="1352" alt="Clone list: a name, two filters and the columns to show" loading="lazy"></div><p class="m-say"><b>Every list can become yours.</b> Pick the columns and the filters once, give the list a name, and it’s there every morning. Subscriptions alone have 70 columns to choose from.</p></div><div role="tabpanel" id="rp2" aria-labelledby="rt2" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/khazenly/roles.webp" width="2000" height="1250" alt="The Operations role: what it can create, read, update and delete, down to single fields" loading="lazy"></div><p class="m-say"><b>Six teams, one portal, and nobody sees too much.</b> What each role can open or change is set here, down to a single field.</p></div><div role="tabpanel" id="rp3" aria-labelledby="rt3" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/khazenly/package.webp" width="2000" height="1250" alt="The Starter package: what’s included and what each extra costs" loading="lazy"></div><p class="m-say"><b>What Khazenly sells.</b> A package says how much is included and what every extra costs. Sales starts from one of these when a new store signs.</p></div><div role="tabpanel" id="rp4" aria-labelledby="rt4" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/khazenly/egypt.webp" width="2000" height="1250" alt="Egypt, divided into zones, with the cities in each" loading="lazy"></div><p class="m-say"><b>A country, cut into zones.</b> Shipping prices are set by zone, so this page decides which city belongs to which.</p></div><div role="tabpanel" id="rp5" aria-labelledby="rt5" hidden><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img class=zoomable src="../assets/img/khazenly/integ.webp" width="2000" height="1250" alt="The Aramex integration: its address and its headers" loading="lazy"></div><p class="m-say"><b>How the portal talks to a shipping company.</b> A developer sets it up here once, and shipping labels are created without anyone leaving the portal.</p></div>
+      </div>
+    </section>
+
+    <a class="next" href="estshara.html"><div><span>Next case study</span><b>Estshara Patients App</b></div><span>Online healthcare</span></a>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>© <span id="yr">2027</span> Adel Haitham</span><span><a href="mailto:adelhaitham864@yahoo.com">adelhaitham864@yahoo.com</a></span></div>
+</footer>
+<script src="../assets/js/site.js"></script>
+<script>
+(()=>{
+const A='../assets/img/khazenly/',$=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const TEAMS=['Sales','Success managers','Operations','Last mile','Support','Finance'];
+const press=(L,k)=>L.forEach((b,i)=>b.setAttribute('aria-pressed',i===k));
+/* one store, six teams */
+{const r=$('#k0'),L=$('.z-lanes',r),say=$('.z-say>div',r),next=$('.z-say .btn',r),names=$$('.z-names button',r);
+const S=[[0,'Sign the store','COOLB sells clothes online and wants someone else to pack and ship them.','Accounts'],
+[0,'Agree on the prices','How many orders a month, how much space, and what each delivery costs.','Subscriptions'],
+[1,'Add the products','53 of them, each with its size, its weight and its barcode number.','Accounts, inventory'],
+[2,'Put the stock on the shelves','The boxes arrive at two warehouses and get counted.','Warehouses'],
+[2,'Pack the first orders','A customer buys a jacket, and an hour later it’s in a box.','Sales orders'],
+[3,'Hand them to a courier','Each courier covers different cities at different prices.','Couriers'],
+[4,'Answer “Where’s my order?”','A customer calls. One parcel never reached the delivery hub.','Search'],
+[4,'Ask for the money back','The courier confirms it’s lost, so COOLB should be paid for it.','Sales orders'],
+[5,'Approve it','The request is already in Finance’s list, with the order attached.','Compensations'],
+[1,'Warn the store','The jacket is selling fast, and stock is getting low.','Accounts, stock details'],
+[5,'Send the invoice','A month of storage, packing and shipping on one page.','Invoices'],
+[5,'Pay the store','The cash couriers collected at the door goes back to COOLB.','Payment orders']];
+const JOB=['Sales brings the store in and agrees on what it pays.','Success managers look after the store, from its first product to its last box in stock.','Operations runs the warehouses. Nothing leaves without them.','Last mile picks who drives the parcel to the door, and what that costs.','Support talks to the customers, and fixes what went wrong.','Finance makes sure that everyone gets paid.'];
+const X=i=>45+i*(1110/(S.length-1)),Y=t=>29+58*t;
+const d=S.map((s,i)=>i?`H${(X(i-1)+X(i))/2}V${Y(s[0])}H${X(i)}`:`M${X(0)} ${Y(s[0])}`).join('');
+$('.all',r).setAttribute('d',d);
+const top=$('svg',L).cloneNode(true);$('.all',top).remove();$('.run',top).setAttribute('d',d);$('.run',$('svg',L)).remove();top.classList.add('z-run');L.append(top);
+S.forEach((s,i)=>L.insertAdjacentHTML('beforeend',`<button type="button" class="z-n" data-i="${i}" aria-label="Step ${i+1}, ${TEAMS[s[0]]}: ${s[1]}" style="left:${X(i)/12}%;top:${(s[0]+.5)/6*100}%">${i+1}</button>`));
+const N=$$('.z-n',L);let k=0;
+const go=i=>{k=i;N.forEach((b,j)=>{b.setAttribute('aria-pressed',j===i);b.classList.toggle('was',j<i);b.classList.remove('dim')});top.style.clipPath=`inset(-9px ${100-X(i)/12}% -9px 0)`;press(names,S[i][0]);const s=S[i];
+ say.innerHTML=`<h3>${s[1]}</h3><p>${s[2]}</p><small><b>${TEAMS[s[0]]}</b> does it in ${s[3]}</small>`;next.textContent=i===S.length-1?'Start over':'Next step'};
+const team=t=>{press(names,t);N.forEach((b,j)=>{b.classList.toggle('dim',S[j][0]!==t);b.classList.remove('was');b.setAttribute('aria-pressed',S[j][0]===t)});top.style.clipPath='inset(-9px 100% -9px 0)';const m=S.map((s,i)=>[s,i]).filter(([s])=>s[0]===t);
+ say.innerHTML=`<h3>${TEAMS[t]}</h3><p>${JOB[t]}</p><small>${m.map(([s,i])=>`<b>${i+1}</b> ${s[1]}`).join(', &nbsp;')}</small>`;k=m[0][1]-1;next.textContent='Follow the store'};
+next.addEventListener('click',()=>go((k+1)%S.length));N.forEach((b,i)=>b.addEventListener('click',()=>go(i)));names.forEach((b,i)=>b.addEventListener('click',()=>team(i)));go(0)}
+/* research */
+{const r=$('#k1'),B=$$('.a-qs button',r),P=$$('.z-res li p',r),im=$('figure img',r),box=$('.z-res',r);
+const D=[['One deal covers storage, prices and legal papers. It’s a lot to fill in, and easy to miss a part.','A long form gets done faster in short steps, with a ready-made plan to start from.','Four steps. Pick a package, then change only what this store agreed on.','r-sales','New subscription, step 2: the package and its numbers'],
+['When a store calls, it’s usually about stock: how many are left, and which warehouse has them.','Good stock pages lead with what can still be sold, not with everything on the shelf.','Five numbers at the top, a “Low stock” tag, then the same stock by warehouse.','r-stock','Stock details: 500 orderable with a low stock tag, 120 reserved, 4 damaged'],
+['They work in batches. Going into orders one at a time eats up the morning.','Pick many, act once. It’s the fastest way through a long list.','Tick the orders and open Actions. Ten orders move together.','r-ops','Ten orders selected, with the Actions menu open'],
+['Every courier has its own price for every zone, and the prices keep changing.','Price tables work best when they behave like a spreadsheet.','Import a file, or copy the last row and change one number.','r-fees','Courier fees by zone, with Import CSV and Duplicate last row'],
+['The customer is on the phone, and all they have is part of an order number.','One search box for everything, with results while you type.','Search is on every page. Four letters bring up the order.','r-search','Searching COOL shows orders and accounts right away'],
+['Nobody reads a whole invoice. They want to know what’s still owed.','Billing tools put what’s left to pay first.','The remaining amount is at the top, and it stays red until it’s zero.','r-money','Paid EGP 11,220, remaining EGP 2,011.64 in red']];
+const go=k=>{press(B,k);P.forEach((p,i)=>p.textContent=D[k][i]);im.src=A+D[k][3]+'.webp';im.alt=D[k][4];box.classList.remove('z-in');void box.offsetWidth;box.classList.add('z-in')};
+B.forEach((b,i)=>b.addEventListener('click',()=>go(i)));r.addEventListener('pointerover',()=>D.forEach(x=>{new Image().src=A+x[3]+'.webp'}),{once:true});go(0)}
+/* walks through the real screens */
+const hots=(L,W,H)=>L.map(([x,y,w,h,k,l])=>`<button type="button" class="e-hot lead" data-s="${k}" aria-label="${l}" style="left:${x/W*100}%;top:${y/H*100}%;width:${w/W*100}%;height:${h/H*100}%"></button>`).join('');
+const stage=(root,after)=>{const im=$('.a-use img',root),hs=$('[data-hots]',root),say=$('.a-cap p',root),re=$('.a-cap .btn',root),rail=$('.m-rail',root),box=$('.z-hw',root),hand=$('.z-hand',root);let F=[];
+ hand.innerHTML='<svg viewBox="0 0 24 24" stroke="#16162B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#fff"><path d="M7 15l-1.8-1.8a2 2 0 0 0-2.8 2.8l3.6 3.7C7.5 21.1 9.2 22 12 22h2a8 8 0 0 0 8-8v-3a2 2 0 0 0-4 0v-1a2 2 0 0 0-4 0V9a2 2 0 0 0-4 0V4a2 2 0 0 0-4 0v10"/><path d="M10 9v2M14 10v1.5M18 11v1" fill="none"/></svg>';
+ // the hand sits on the control to click, and a click anywhere else lights that control up
+ const point=h=>{hand.classList.remove('on');if(!h)return;const[x,y,w,H]=h,tall=H>60;box.style.setProperty('--bar',$('.bar',root).offsetHeight+'px');hand.style.setProperty('--x',(x+w*(tall?.62:.6))/14.4);hand.style.setProperty('--y',(y+H*(tall?.68:w<40?1:.8))/9);void hand.offsetWidth;hand.classList.add('on')};
+ im.addEventListener('click',()=>{const b=$('.e-hot',hs);if(b){b.classList.add('look');setTimeout(()=>b.classList.remove('look'),650)}});
+ const go=k=>{const had=hs.contains(document.activeElement),[f,a,h,t]=F[k];im.src=A+f+'.webp';im.alt=a;hs.innerHTML=hots(h,1440,900);say.innerHTML=t;point(h[0]);
+  [...rail.children].forEach((l,i)=>{l.classList.toggle('on',i<=k);i===k?l.setAttribute('aria-current','step'):l.removeAttribute('aria-current')});after(k,F.length-1,re,go);if(had)(hs.firstElementChild||re).focus({preventScroll:true})};
+ root.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)go(+b.dataset.s)});
+ const fit=()=>{const t=say.innerHTML,h=re.hidden,b=re.textContent;re.hidden=false;say.style.minHeight='';let m=re.offsetTop===say.offsetTop?re.offsetHeight:0;F.forEach((f,i)=>{re.textContent=root.id==='k2'&&i===F.length-1?'Next: Success managers':'Start over';say.innerHTML=f[3];m=Math.max(m,say.offsetHeight)});say.innerHTML=t;re.hidden=h;re.textContent=b;say.style.minHeight=m+'px'};
+ let W=innerWidth;addEventListener('resize',()=>{if(innerWidth!==W){W=innerWidth;fit()}});document.fonts&&document.fonts.ready.then(fit);
+ return{go,set:x=>{F=x;fit();x.forEach(y=>{new Image().src=A+y[0]+'.webp'})}}};
+{const r=$('#k2'),B=$$('.a-qs button',r),rail=$('.m-rail',r),re=$('.a-cap .btn',r);
+const J=[
+[['General','Fulfillment','Transportation','Documents','Live'],[
+['contract','New subscription, step 1: COOLB, Egypt, B2C, one-year contract',[[1354,500,62,32,1,'Next']],'<b>COOLB just said yes.</b> Sales starts with the contract: who, where, and until when. Click Next.'],
+['pack','Step 2: the Small business package, 300 orders a month',[[905,168,170,36,2,'Transportation']],'<b>300 orders a month, 25 bins, EGP 3,500.</b> Sales only changes what this store agreed on. Click Transportation, step 3 at the top of the form.'],
+['tiers','Step 3: three shipping tiers',[[1353,562,63,32,3,'Save']],'<b>The more a store ships, the less each box costs.</b> Each tier has its own price list, closed until someone needs it. Click Save, under the tiers.'],
+['docs','Step 4: IDs, commercial register, tax card and signed contract',[[1268,110,148,32,4,'Save subscription']],'<b>The papers go in with the deal.</b> This is the last step, so Save subscription turns blue. Click it.'],
+['live','COOLB’s account, with an active subscription',[],'<b>COOLB is live, and Sales is done.</b> The account now belongs to a success manager.']]],
+[['The store','Its products','One product','Its stock'],[
+['store','COOLB’s account page',[[338,158,66,36,1,'Inventory']],'<b>COOLB calls. Do they need to send more jackets?</b> Everything about the store is on this one page. Click the Inventory tab, next to General.'],
+['products','Inventory: 53 products',[[271,333,36,22,2,'CS-1']],'<b>All 53 products, with what’s left of each.</b> Click CS-1, the black jacket at the top of the list.'],
+['jacket','Product CS-1, reorder level 600',[[338,158,92,36,3,'Stock details']],'<b>COOLB wants to hear about it below 600.</b> That’s the reorder level. Now click the Stock details tab.'],
+['stock','Stock details: 500 orderable, low stock',[],'<b>500 left, so yes, send more.</b> The tag says it before anyone does the math, and the table shows which warehouse to send them to.']]],
+[['New orders','Pick them','New status','Done'],[
+['op1','New orders, first ten of the list',[[269,244,24,24,1,'Select all']],'<b>Ten new orders just came in.</b> The warehouse is about to start on them. Tick the first box to select them all.'],
+['op2','Ten orders selected, Actions menu open',[[1077,187,192,32,2,'Update status']],'<b>All ten, and the menu with what can be done to them.</b> Click Update status.'],
+['op3','Update status popup, set to Being prepared',[[875,553,64,34,3,'Save']],'<b>One change for ten orders.</b> The date can stay empty, and then it means today. Click Save.'],
+['op4','Orders updated',[],'<b>Ten orders moved at once.</b> The stores can see that their orders are being packed.']]],
+[['Couriers','Prices','Zones','Ready'],[
+['cour3','Couriers: Bosta, Aramex and Ajex',[[1283,80,133,32,1,'New courier']],'<b>A new shipping company joins today.</b> Click New courier.'],
+['fees','New courier: PDC and its fees by zone',[[1215,168,182,36,2,'Logistics settings']],'<b>What PDC charges from every zone to every other zone.</b> It works like a spreadsheet. Click Logistics settings, step 2 at the top of the form.'],
+['zones2','Logistics settings: which city is in which zone',[[1303,110,113,32,3,'Save courier']],'<b>Which city belongs to which zone.</b> Every company draws the map its own way. Click Save courier, at the top right.'],
+['cour4','Courier created: PDC is first in the list',[],'<b>PDC can take orders.</b> The next time an order ships, it’s one of the choices.']]],
+[['Search','The order','What to do','The request','Handed over'],[
+['search','Search results for COOL',[[482,98,476,38,1,'KH-COOLB-430682']],'<b>A customer is on the phone. Where’s the parcel?</b> Four letters were enough. Click the first result.'],
+['order-a','Order KH-COOLB-430682, in transit, past SLA',[[1384,110,32,32,2,'More']],'<b>It’s late, and it’s red.</b> The parcel left the sorting center and never arrived at the hub. The courier says it’s lost. Click the three dots.'],
+['order-menu','More menu on the order',[[1176,184,236,32,3,'Submit compensation request']],'<b>The next step starts from the order itself.</b> Nobody has to know which page it lives on. Click Submit compensation request.'],
+['lost','New compensation for EGP 4,420',[[1256,110,160,32,4,'Save compensation']],'<b>Which order, how much, and why.</b> That’s all Support has to write. Click Save compensation.'],
+['handed','Compensations, the new request is first',[],'<b>It’s on Finance’s list, first row.</b> No email, and nobody types the order number again.']]],
+[['Invoices','What’s owed','Payments','Add it','Paid'],[
+['invoices','Invoices with their payment status',[[271,294,96,24,1,'INV-0003266']],'<b>COOLB sent the rest of its payment.</b> Its invoice is first, and the list already shows what’s left. Click its number, INV-0003266.'],
+['invoice','Invoice INV-0003266, EGP 2,011.64 remaining',[[257,700,1158,190,2,'Scroll down to the payments']],'<b>EGP 2,011.64 to go.</b> It’s the only red number on the page. Click the lower part to scroll down to the payments.'],
+['invoice-low','Invoice items and invoice payments',[[1312,836,82,33,3,'Add payment']],'<b>Every line and every payment, on the same page.</b> Click Add, next to Invoice payments.'],
+['invoice-pay','Add payment popup',[[913,611,62,36,4,'Save']],'<b>The amount, the date, and a note.</b> Click Save.'],
+['paid','The invoice is paid, remaining EGP 0.00',[],'<b>Zero left, so red becomes green.</b> The status changed by itself.']]]];
+let t=0;const w=stage(r,(k,n,b)=>{b.hidden=!k;b.textContent=k===n&&t<5?'Next: '+TEAMS[t+1]:'Start over';b.dataset.n=k===n&&t<5?1:''});
+const team=i=>{t=i;press(B,i);rail.innerHTML=J[i][0].map(x=>`<li>${x}</li>`).join('');w.set(J[i][1]);w.go(0)};
+re.addEventListener('click',()=>re.dataset.n?team(t+1):w.go(0));B.forEach((b,i)=>b.addEventListener('click',()=>team(i)));team(0)}
+/* 420 orders */
+{const r=$('#k6'),re=$('.a-cap .btn',r);let tm;const w=stage(r,(k,n,b,go)=>{clearTimeout(tm);b.hidden=k<2;if(k===1)tm=setTimeout(()=>go(2),1700)});
+w.set([['bulk1','Bulk upload popup: drop a CSV file',[[482,384,476,158,1,'Upload the sheet']],'<b>COOLB sent 420 orders after a sale.</b> Click the box to upload the sheet.'],
+['bulk2','The sheet is uploading',[],'<b>Checking all 420 rows.</b> It happens before a single order is created.'],
+['bad','385 valid records, 35 with errors, each with its reason',[[1175,110,241,32,3,'Continue with 385 valid records']],'<b>385 are fine, 35 aren’t.</b> Every bad row says what’s wrong with it, in words the store will understand. Export those to send back, and continue with the rest.'],
+['bulk4','385 orders created',[],'<b>385 orders are on their way to the warehouse.</b> The 35 with mistakes wait for the store to fix them, and nobody else does.']]);
+re.addEventListener('click',()=>w.go(0));w.go(0)}
+/* the price of a box */
+{const r=$('#k3'),Z=['Cairo or Giza','Alexandria','The Delta','The Canal'],T=[[55,'1 to 1,000'],[50,'1,001 to 5,000'],[45,'5,001 to 10,000']],ADD=[0,5,15,25],s={z:2,t:0,d:0,w:8},rg=$('input',r);
+const line=(a,b,off)=>`<div${off?' class="none"':''}><span>${a}</span><b style="font-weight:500">${b}</b></div>`;
+const draw=()=>{const f=T[s.t][0]+ADD[s.z],x=Math.max(0,s.w-5),q=x*5,sd=s.d?30:0;
+$$('.z-op',r).forEach(o=>press($$('button',o),s[o.dataset.c]));$('.lg b',r).textContent=s.w+' kg';
+$('.z-tier header b',r).textContent='Shipping tier '+(s.t+1);$('.z-tier header span',r).textContent=T[s.t][1]+' orders a month';
+$('tbody',r).innerHTML=Z.map((n,i)=>{const v=T[s.t][0]+ADD[i],on=i===s.z;return `<tr${on?' class="on"':''}><td>${n}</td><td${on&&!s.d?' class="hit"':''}>${v}</td><td${on&&x?' class="hit"':''}>5</td><td${on&&s.d?' class="hit"':''}>${v+30}</td></tr>`}).join('');
+$('.z-sum',r).innerHTML=line(`${s.d?'Same day shipping':'Shipping'} to ${Z[s.z].replace('The','the')}`,'EGP '+(f+sd))+line(x?`${x} extra kilo${x>1?'s':''}, EGP 5 each`:'First 5 kilos are included','EGP '+q,!x)+`<div class="tot"><span>One box costs</span>EGP ${f+q+sd}</div>`};
+r.addEventListener('click',e=>{const b=e.target.closest('.z-op button');if(b){s[b.parentNode.dataset.c]=+b.dataset.v;draw()}});rg.addEventListener('input',()=>{s.w=+rg.value;draw()});draw()}
+/* fifty-six facts */
+{const r=$('#k4'),B=$$('.seg button',r),W=$('.z-wall',r),say=$('.z-top p',r);
+const M='Account name*4|Order type*4|Order status*0|Sales order number|Merchant order number|Order source*4|Order status date*0|Subscription|Consignee|Payment type*2|Payment status*2|Currency|Offer start date|Delivery period*1|On hold reason*1|Additional notes|Price of items*2|Discount|Subtotal|Merchant shipping fees*2|Tax amount|Invoice amount*2|Planned COD amount|Recipient name*3|Phone*3|Second phone|Country|City*3|Neighborhood|Address line 1*3|Address line 2|Address line 3'.split('|'),
+SH='AWB number*0|Courier*0|AWB source|Shipping attempts*1|Shipping fees|Volumetric weight|Delivery period|Length|Height|Courier note|Sorting code'.split('|'),
+AD='LMD base cost|LMD COD cost|LMD excess weight cost|LMD total cost|LMD base charge|LMD COD charge|LMD excess weight charge|Fulfillment extra charge|Courier cost|About|Action taken|Reason|Feedback comment'.split('|');
+const Q=['Where is it?','Is it late?','What did it cost?','Who’s it for?','Whose order is it?'],f=x=>`<span class="z-f">${x.split('*')[0]}</span>`,ALL=[...M,...SH,...AD],nq=ALL.filter(x=>x.includes('*')).length;
+const rest=(n,L)=>{const l=L.filter(x=>!x.includes('*'));return `<section class="c"><h4>${n}<small>${l.length} more</small></h4><div aria-hidden="true">${l.map(f).join('')}</div></section>`};
+const show=v=>{press(B,v);W.innerHTML=v?`<div class="z-g z-in">${Q.map((q,i)=>`<section class="q"><h4>${q}</h4><div>${ALL.filter(x=>x.endsWith('*'+i)).map(f).join('')}</div></section>`).join('')}<p class="sp">Everything else, one click away</p>${rest('Main info',M)}${rest('Shipping info',SH)}${rest('Additional',AD)}</div>`:`<div class="z-all">${ALL.map(f).join('')}</div>`;
+say.innerHTML=v?`<b>Five questions need ${nq} of the ${ALL.length}.</b> The rest can wait.`:'<b>Quick, is this order late?</b> The answer is in there somewhere.'};
+B.forEach((b,i)=>b.addEventListener('click',()=>show(i)));show(0)}
+/* ask the order */
+{const m=$('#k5'),B=$$('.a-qs button',m);
+const Q=[[[[257,163,1158,112]],'<b>On its way to the delivery hub.</b> Four stages cover the whole trip, so you can tell how far it got without knowing 23 statuses.'],
+[[[646,176,220,82],[257,293,264,152]],'<b>This part of the trip is late. The order isn’t, yet.</b> The warehouse did its part in time, so there’s still a chance to save it. And it’s clear who to call.'],
+[[[1105,293,310,520]],'<b>Every move, with its time.</b> The newest is on top, and a small bubble means that someone left a note.'],
+[[[257,463,830,280],[822,293,265,152]],'<b>Four pieces, EGP 4,420 with shipping.</b> The items are right under the summary, because that’s what people check after the status.'],
+[[[1105,831,310,402]],'<b>A name, a phone number and an address.</b> They stay on the side, so Support can read them out while looking at the rest.'],
+[[[257,761,830,532]],'<b>The other facts, in panels.</b> Main info, shipping info and the extra costs. Each one opens when it’s needed.']];
+const rr=([x,y,w,h],r=14)=>{x-=5;y-=5;w+=10;h+=10;return `M${x+r} ${y}h${w-2*r}a${r} ${r} 0 0 1 ${r} ${r}v${h-2*r}a${r} ${r} 0 0 1 ${-r} ${r}h${2*r-w}a${r} ${r} 0 0 1 ${-r} ${-r}v${2*r-h}a${r} ${r} 0 0 1 ${r} ${-r}z`};
+const ask=k=>{const o=Q[k][0].map(x=>rr(x)).join('');$('.dim',m).setAttribute('d','M0 0H1440V1300H0z'+o);$('.ring',m).innerHTML=`<path d="${o}"/>`;$('.m-say',m).innerHTML=Q[k][1];press(B,k)};
+B.forEach((b,i)=>b.addEventListener('click',()=>ask(i)));ask(0)}
+/* statuses */
+{const r=$('#k7'),ul=$('.z-li',r),box=$('.z-lg>div',r),btn=$('.z-lg .btn',r);
+const C={p:['#0958D9','#E6F4FF'],t:['#D46B08','#FFF7E6'],d:['#389E0D','#F6FFED'],x:['#CF1322','#FFF1F0'],b:['#531DAB','#F9F0FF'],a:['#434343','#F0F0F0']};
+const O=[['Being prepared','p'],['Reached sorting center','t'],['Return receiving in progress','b'],['Delivery failed','x'],['Ready for final dispatch','t'],['Delivered','d'],['Lost','x'],['On hold','a'],['Returned to fulfillment center','b'],['Damaged','x'],['Out for delivery','t']],G=[['p','In the warehouse',3],['t','On the way',7],['d','Finished',2],['x','Went wrong',5],['b','Coming back',3],['a','Paused or removed',3]];
+let on=0,got=new Set;
+ul.innerHTML=O.map(([s,c],i)=>`<li><button type="button" data-i="${i}" style="--tc:${C[c][0]};--tb:${C[c][1]}"><span>KH-COOLB-${430700-i*7}</span><span class="z-t">${s}</span><i aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2.5 6.3 5 8.7l4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></button></li>`).join('');
+const draw=()=>{ul.classList.toggle('on-c',!!on);const n=got.size,done=n===3;
+box.innerHTML=`<h3>${done?(on?'Now you can see them without reading.':'Found them. You had to read every row, though.'):'Three of these orders went wrong. Which ones?'}</h3><p>${done&&!on?'Turn on the colors and look again.':done?'All 23 statuses fall into these six groups.':n?`${n} of 3 found.`:'Click them in the list.'}</p>`+(on?`<ul>${G.map(([c,t,k])=>`<li style="--tc:${C[c][0]}"><b>${t}</b><span>${k} statuses</span></li>`).join('')}</ul>`:'');btn.textContent=on?'Turn off the colors':'Turn on the colors'};
+ul.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;if(O[i][1]==='x'){got.add(i);b.classList.add('got');b.setAttribute('aria-label','Went wrong: '+O[i][0]);draw()}else{b.classList.remove('no');void b.offsetWidth;b.classList.add('no')}});
+btn.addEventListener('click',()=>{on^=1;draw()});draw()}
+})();
+
+</script>
+</body>
+</html>
